@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "packId": "connections-core-001",
+  "game": "connections",
+  "title": "Connections — Core Pack 1",
+  "language": "en",
+  "items": [
+    {
+      "id": "cx-music-0001",
+      "category": "music",
+      "difficulty": 2,
+      "terms": [
+        "Tristan chord",
+        "Liebestod",
+        "Leitmotif",
+        "Bayreuth"
+      ],
+      "options": [
+        "Richard Wagner",
+        "Giuseppe Verdi",
+        "Anton Bruckner",
+        "Gustav Mahler"
+      ],
+      "correctIndex": 0,
+      "explanation": "Each belongs to Wagner: the ambiguous opening harmony of Tristan und Isolde, Isolde's closing 'love-death', his system of recurring motifs, and the festival theatre he built for the Ring."
+    },
+    {
+      "id": "cx-history-0001",
+      "category": "history",
+      "difficulty": 3,
+      "terms": [
+        "Hagia Sophia",
+        "Theodora",
+        "Corpus Juris Civilis",
+        "Belisarius"
+      ],
+      "options": [
+        "The reign of Justinian the First",
+        "The Fourth Crusade",
+        "The reign of Constantine the Great",
+        "The Ottoman conquest of 1453"
+      ],
+      "correctIndex": 0,
+      "explanation": "Justinian rebuilt Hagia Sophia, ruled alongside the empress Theodora, codified Roman law, and sent Belisarius to reconquer North Africa and Italy."
+    },
+    {
+      "id": "cx-philosophy-0001",
+      "category": "philosophy",
+      "difficulty": 3,
+      "terms": [
+        "Hamartia",
+        "Anagnorisis",
+        "Peripeteia",
+        "Catharsis"
+      ],
+      "options": [
+        "Concepts from Aristotle's Poetics",
+        "Virtues in Stoic ethics",
+        "Figures of speech in Cicero's rhetoric",
+        "Stages of the Platonic ascent"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aristotle's analysis of tragedy: the hero's error, the moment of recognition, the reversal of fortune, and the purgation of pity and fear."
+    },
+    {
+      "id": "cx-science-0001",
+      "category": "science",
+      "difficulty": 4,
+      "terms": [
+        "Yttrium",
+        "Ytterbium",
+        "Terbium",
+        "Erbium"
+      ],
+      "options": [
+        "Elements named after the Swedish village of Ytterby",
+        "Elements first isolated by Marie Curie",
+        "The noble gases",
+        "Elements predicted by Mendeleev"
+      ],
+      "correctIndex": 0,
+      "explanation": "A single feldspar quarry at Ytterby, near Stockholm, yielded the minerals from which these four rare earths were identified, and lent its name to all of them."
+    },
+    {
+      "id": "cx-literature-0001",
+      "category": "literature",
+      "difficulty": 3,
+      "terms": [
+        "Swann",
+        "The madeleine",
+        "Combray",
+        "Albertine"
+      ],
+      "options": [
+        "Proust's In Search of Lost Time",
+        "Flaubert's Sentimental Education",
+        "Balzac's Human Comedy",
+        "Zola's Rougon-Macquart cycle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Charles Swann, the cake dipped in lime-blossom tea that unlocks involuntary memory, the narrator's childhood town, and his elusive beloved all belong to Proust's novel."
+    }
+  ]
+}

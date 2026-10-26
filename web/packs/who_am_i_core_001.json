@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "packId": "who-am-i-core-001",
+  "game": "who_am_i",
+  "title": "Who Am I? — Core Pack 1",
+  "language": "en",
+  "items": [
+    {
+      "id": "wa-science-0001",
+      "category": "science",
+      "difficulty": 3,
+      "clues": [
+        "I was born in London in 1815 and never knew my celebrated father.",
+        "My mother steered me toward mathematics, hoping to subdue any poetic temperament.",
+        "In 1843 I translated an Italian engineer's paper on a calculating machine, and my notes were three times its length.",
+        "My Note G sets out a procedure for computing Bernoulli numbers on the Analytical Engine.",
+        "I was the only legitimate child of Lord Byron."
+      ],
+      "options": [
+        "Ada Lovelace",
+        "Mary Somerville",
+        "Caroline Herschel",
+        "Émilie du Châtelet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ada, Countess of Lovelace, collaborated with Charles Babbage; her notes on Menabrea's paper contain what is often called the first published computer program."
+    },
+    {
+      "id": "wa-music-0001",
+      "category": "music",
+      "difficulty": 4,
+      "clues": [
+        "I was offered to the Church as a child in the Rhineland at the end of the eleventh century.",
+        "I founded a convent at Rupertsberg and corresponded with popes and emperors.",
+        "My visions are recorded in a book called Scivias.",
+        "I wrote a sung morality play, the Ordo Virtutum, and a large body of liturgical chant.",
+        "In 2012 I was canonised and named a Doctor of the Church."
+      ],
+      "options": [
+        "Hildegard of Bingen",
+        "Julian of Norwich",
+        "Catherine of Siena",
+        "Héloïse"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hildegard of Bingen, Benedictine abbess, mystic, naturalist and composer, is one of the earliest composers whose name and substantial body of work survive."
+    },
+    {
+      "id": "wa-science-0002",
+      "category": "science",
+      "difficulty": 3,
+      "clues": [
+        "My mother was tried for witchcraft, and I conducted her defence.",
+        "I inherited the meticulous observations of a Danish nobleman who died in Prague.",
+        "I served as Imperial Mathematician to Rudolf the Second.",
+        "In Harmonices Mundi I sought the music of the spheres.",
+        "My three laws describe the elliptical orbits of the planets."
+      ],
+      "options": [
+        "Johannes Kepler",
+        "Tycho Brahe",
+        "Galileo Galilei",
+        "Nicolaus Copernicus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kepler used Tycho Brahe's data to show that Mars moves in an ellipse; his mother Katharina was acquitted in 1621."
+    }
+  ]
+}

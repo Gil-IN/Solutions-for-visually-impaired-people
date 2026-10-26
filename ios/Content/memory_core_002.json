@@ -1,0 +1,1619 @@
+{
+  "schemaVersion": 1,
+  "packId": "memory-core-002",
+  "game": "memory",
+  "title": "Core Pack 2",
+  "language": "en",
+  "items": [
+    {
+      "id": "mm-literature-1001",
+      "category": "literature",
+      "difficulty": 3,
+      "theme": "Russian novelists and their novels",
+      "instructions": "Pair each novelist with one of their novels.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Leo Tolstoy",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Anna Karenina",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Fyodor Dostoevsky",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Idiot",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ivan Turgenev",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Fathers and Sons",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ivan Goncharov",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Oblomov",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Mikhail Lermontov",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "A Hero of Our Time",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Mikhail Bulgakov",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Master and Margarita",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-visual_arts-1001",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "theme": "Painters and their masterpieces",
+      "instructions": "Pair each painter with one of their paintings.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Johannes Vermeer",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Girl with a Pearl Earring",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Sandro Botticelli",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Birth of Venus",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Georges Seurat",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "A Sunday on La Grande Jatte",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Édouard Manet",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Olympia",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Pieter Bruegel the Elder",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Hunters in the Snow",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Caspar David Friedrich",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Wanderer above the Sea of Fog",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-science-1001",
+      "category": "science",
+      "difficulty": 3,
+      "theme": "Scientists and their discoveries",
+      "instructions": "Pair each scientist with a discovery.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Michael Faraday",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Electromagnetic induction",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "William Harvey",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The circulation of the blood",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Edwin Hubble",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The expanding universe",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Gregor Mendel",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The laws of heredity",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ernest Rutherford",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The atomic nucleus",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Alfred Wegener",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Continental drift",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-architecture-1001",
+      "category": "architecture",
+      "difficulty": 2,
+      "theme": "Cities and their landmarks",
+      "instructions": "Pair each city with a building that stands there.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Granada",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Alhambra",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Agra",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Taj Mahal",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Istanbul",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Hagia Sophia",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Kyoto",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Golden Pavilion",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Barcelona",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Sagrada Família",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Saint Petersburg",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Winter Palace",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-music-1001",
+      "category": "music",
+      "difficulty": 3,
+      "theme": "Operas and their composers",
+      "instructions": "Pair each opera with its composer.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Fidelio",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Ludwig van Beethoven",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Rigoletto",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Giuseppe Verdi",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Tosca",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Giacomo Puccini",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Der Rosenkavalier",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Richard Strauss",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Wozzeck",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Alban Berg",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Pelléas and Mélisande",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Claude Debussy",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-philosophy-1001",
+      "category": "philosophy",
+      "difficulty": 3,
+      "theme": "Philosophers and their ideas",
+      "instructions": "Pair each philosopher with an idea associated with them.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Heraclitus",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Everything flows",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "René Descartes",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "I think, therefore I am",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Immanuel Kant",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The categorical imperative",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Jeremy Bentham",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The greatest happiness principle",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Gottfried Wilhelm Leibniz",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The best of all possible worlds",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Jean-Paul Sartre",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Existence precedes essence",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-mythology-1001",
+      "category": "mythology",
+      "difficulty": 2,
+      "theme": "Greek gods and their Roman counterparts",
+      "instructions": "Pair each Greek god with the Roman equivalent.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Zeus",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Jupiter",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Hera",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Juno",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ares",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Mars",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Hermes",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Mercury",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Artemis",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Diana",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Hephaestus",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Vulcan",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-mythology-1002",
+      "category": "mythology",
+      "difficulty": 3,
+      "theme": "The Muses and their arts",
+      "instructions": "Pair each Muse with the art she inspires.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Clio",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "History",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Urania",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Astronomy",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Terpsichore",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Dance",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Melpomene",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Tragedy",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Thalia",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Comedy",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Calliope",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Epic poetry",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-literature-1002",
+      "category": "literature",
+      "difficulty": 3,
+      "theme": "Romantic poets and their poems",
+      "instructions": "Pair each poet with one of their poems.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Samuel Taylor Coleridge",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Kubla Khan",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "John Keats",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Ode on a Grecian Urn",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Percy Bysshe Shelley",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Ozymandias",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "William Wordsworth",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Tintern Abbey",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "William Blake",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Tyger",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Lord Byron",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Don Juan",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-architecture-1002",
+      "category": "architecture",
+      "difficulty": 3,
+      "theme": "Modern architects and their buildings",
+      "instructions": "Pair each architect with a building they designed.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Jørn Utzon",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Sydney Opera House",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ludwig Mies van der Rohe",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Barcelona Pavilion",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Le Corbusier",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Villa Savoye",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "I. M. Pei",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The glass pyramid of the Louvre",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Norman Foster",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The dome of the Reichstag",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Frank Lloyd Wright",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Guggenheim Museum in New York",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-history-1001",
+      "category": "history",
+      "difficulty": 3,
+      "theme": "Battles and their wars",
+      "instructions": "Pair each battle with the war in which it was fought.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Gettysburg",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The American Civil War",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Stalingrad",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Second World War",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Verdun",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The First World War",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Blenheim",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The War of the Spanish Succession",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Salamis",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Greco-Persian Wars",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Zama",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Second Punic War",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-history-1002",
+      "category": "history",
+      "difficulty": 2,
+      "theme": "Explorers and their achievements",
+      "instructions": "Pair each explorer with what they achieved.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Roald Amundsen",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "First to the South Pole",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Vasco da Gama",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "A sea route from Europe to India",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "James Cook",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Charting the east coast of Australia",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Edmund Hillary and Tenzing Norgay",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The summit of Everest",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Samuel de Champlain",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Founding Quebec City",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ibn Battuta",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Travels from Morocco to China",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-film-1001",
+      "category": "film",
+      "difficulty": 3,
+      "theme": "Film directors and their films",
+      "instructions": "Pair each director with one of their films.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Federico Fellini",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Eight and a Half",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Andrei Tarkovsky",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Solaris",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "François Truffaut",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Four Hundred Blows",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Jean Renoir",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Rules of the Game",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Yasujirō Ozu",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Tokyo Story",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Alfred Hitchcock",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Vertigo",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-music-1002",
+      "category": "music",
+      "difficulty": 2,
+      "theme": "Composers and their homelands",
+      "instructions": "Pair each composer with the country most associated with them.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Jean Sibelius",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Finland",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Edvard Grieg",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Norway",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Manuel de Falla",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Spain",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Edward Elgar",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "England",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Heitor Villa-Lobos",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Brazil",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Béla Bartók",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Hungary",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-science-1002",
+      "category": "science",
+      "difficulty": 3,
+      "theme": "Scientists and the units named after them",
+      "instructions": "Pair each scientist with the quantity measured in the unit that bears their name.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Isaac Newton",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Force",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "James Prescott Joule",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Energy",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Blaise Pascal",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Pressure",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Heinrich Hertz",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Frequency",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Charles-Augustin de Coulomb",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Electric charge",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Lord Kelvin",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Temperature",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-theatre-1001",
+      "category": "theatre",
+      "difficulty": 3,
+      "theme": "Shakespeare's plays and their settings",
+      "instructions": "Pair each play with the place where it is mainly set.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Hamlet",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Elsinore in Denmark",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Othello",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Cyprus",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Romeo and Juliet",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Verona",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Macbeth",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Scotland",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Twelfth Night",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Illyria",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Much Ado About Nothing",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Messina",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-literature-1003",
+      "category": "literature",
+      "difficulty": 4,
+      "theme": "Novelists and their heroines",
+      "instructions": "Pair each novelist with one of their heroines.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Gustave Flaubert",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Emma Bovary",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Thomas Hardy",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Tess Durbeyfield",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Henry James",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Isabel Archer",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Theodor Fontane",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Effi Briest",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Jane Austen",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Anne Elliot",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Edith Wharton",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Lily Bart",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-literature-1004",
+      "category": "literature",
+      "difficulty": 2,
+      "theme": "Legendary lovers",
+      "instructions": "Pair each lover with their beloved.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Orpheus",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Eurydice",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Pyramus",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Thisbe",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Tristan",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Isolde",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Abelard",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Héloïse",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Majnun",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Layla",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Leander",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Hero",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-religion-1001",
+      "category": "religion",
+      "difficulty": 2,
+      "theme": "Traditions and their scriptures",
+      "instructions": "Pair each tradition with a sacred text.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Sikhism",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Guru Granth Sahib",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Zoroastrianism",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Avesta",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Islam",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Quran",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Daoism",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Tao Te Ching",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Confucianism",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Analects",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Hinduism",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Vedas",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-history-1003",
+      "category": "history",
+      "difficulty": 3,
+      "theme": "Leaders and the nations they shaped",
+      "instructions": "Pair each leader with the nation or cause they led.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Giuseppe Garibaldi",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The unification of Italy",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Mustafa Kemal Atatürk",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Republic of Turkey",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Toussaint Louverture",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Haitian Revolution",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Sun Yat-sen",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Republic of China",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Simón Bolívar",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The independence of northern South America",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Kwame Nkrumah",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The independence of Ghana",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-geography-1001",
+      "category": "geography",
+      "difficulty": 2,
+      "theme": "Rivers and the cities they flow through",
+      "instructions": "Pair each river with a city on its banks.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "The Seine",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Paris",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "The Tiber",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Rome",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "The Vltava",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Prague",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "The Neva",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Saint Petersburg",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "The Tagus",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Lisbon",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "The Hudson",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "New York",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-visual_arts-1002",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "theme": "Sculptors and their works",
+      "instructions": "Pair each sculptor with one of their works.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Auguste Rodin",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Thinker",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Donatello",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The bronze David",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Antonio Canova",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Psyche Revived by Cupid's Kiss",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Constantin Brâncuși",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Bird in Space",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Camille Claudel",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Waltz",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Benvenuto Cellini",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Perseus with the Head of Medusa",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-linguistics-1001",
+      "category": "linguistics",
+      "difficulty": 3,
+      "theme": "Words and the languages English borrowed them from",
+      "instructions": "Pair each English word with its language of origin.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Algebra",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Arabic",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Kindergarten",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "German",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Tycoon",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Japanese",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Pyjamas",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Persian, by way of Hindi and Urdu",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Ketchup",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Chinese, by way of Malay",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Chocolate",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Nahuatl",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    }
+  ]
+}

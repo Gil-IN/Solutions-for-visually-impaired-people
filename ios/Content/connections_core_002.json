@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": 1,
+  "packId": "connections-core-002",
+  "game": "connections",
+  "title": "Core Pack 2",
+  "language": "en",
+  "items": [
+    {
+      "id": "cx-science-1001",
+      "category": "science",
+      "difficulty": 3,
+      "terms": [
+        "Europa",
+        "Ganymede",
+        "Callisto",
+        "Io"
+      ],
+      "options": [
+        "Sea nymphs of Greek myth",
+        "Moons of Saturn",
+        "Daughters of Atlas",
+        "Moons discovered by Galileo"
+      ],
+      "correctIndex": 3,
+      "explanation": "Galileo found these four moons of Jupiter in January 1610. Fittingly, all four also bear the names of lovers of Zeus, the Greek Jupiter."
+    },
+    {
+      "id": "cx-mythology-1001",
+      "category": "mythology",
+      "difficulty": 2,
+      "terms": [
+        "Thalia",
+        "Erato",
+        "Urania",
+        "Clio"
+      ],
+      "options": [
+        "Fates",
+        "Graces",
+        "Muses",
+        "Furies"
+      ],
+      "correctIndex": 2,
+      "explanation": "They preside over history, comedy, love poetry and astronomy. Thalia is unusual in also being the name of one of the three Graces."
+    },
+    {
+      "id": "cx-literature-1001",
+      "category": "literature",
+      "difficulty": 2,
+      "terms": [
+        "Villanelle",
+        "Sestina",
+        "Pantoum",
+        "Sonnet"
+      ],
+      "options": [
+        "Baroque musical forms",
+        "Types of medieval manuscript",
+        "Renaissance dances",
+        "Fixed forms of verse"
+      ],
+      "correctIndex": 3,
+      "explanation": "Each has strict rules: the villanelle has two refrains, the sestina rotates six end-words, and the pantoum repeats whole lines from stanza to stanza."
+    },
+    {
+      "id": "cx-architecture-1001",
+      "category": "architecture",
+      "difficulty": 1,
+      "terms": [
+        "Tuscan",
+        "Corinthian",
+        "Ionic",
+        "Doric"
+      ],
+      "options": [
+        "Classical orders of architecture",
+        "Musical modes",
+        "Dialects of ancient Greek",
+        "Schools of Greek sculpture"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Tuscan is a plain Roman variant of the Doric. Together with the Composite they make the five classical orders."
+    },
+    {
+      "id": "cx-music-1001",
+      "category": "music",
+      "difficulty": 3,
+      "terms": [
+        "Lydian",
+        "Phrygian",
+        "Dorian",
+        "Mixolydian"
+      ],
+      "options": [
+        "Kingdoms of ancient Anatolia",
+        "Musical modes",
+        "Orders of architecture",
+        "Schools of Greek philosophy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Phrygia and Lydia were indeed ancient kingdoms, which makes this tempting, but no people or kingdom was called Mixolydian."
+    },
+    {
+      "id": "cx-music-1002",
+      "category": "music",
+      "difficulty": 3,
+      "terms": [
+        "Invention",
+        "Canon",
+        "Round",
+        "Fugue"
+      ],
+      "options": [
+        "Movements of a sonata",
+        "Types of operatic aria",
+        "Movements of a dance suite",
+        "Imitative forms of counterpoint"
+      ],
+      "correctIndex": 3,
+      "explanation": "In each, voices enter in turn imitating one another. Bach wrote fifteen two-part Inventions for teaching keyboard."
+    },
+    {
+      "id": "cx-music-1003",
+      "category": "music",
+      "difficulty": 3,
+      "terms": [
+        "Sarabande",
+        "Gigue",
+        "Courante",
+        "Allemande"
+      ],
+      "options": [
+        "Positions in classical ballet",
+        "Parts of the Latin Mass",
+        "Movements of a Baroque dance suite",
+        "French regional cheeses"
+      ],
+      "correctIndex": 2,
+      "explanation": "This is the standard core of the suite, as in Bach's Cello Suites, with optional dances such as the minuet inserted before the gigue."
+    },
+    {
+      "id": "cx-music-1004",
+      "category": "music",
+      "difficulty": 2,
+      "terms": [
+        "Credo",
+        "Gloria",
+        "Kyrie",
+        "Agnus Dei"
+      ],
+      "options": [
+        "Gregorian psalm tones",
+        "Books of the Vulgate",
+        "Sections of the Ordinary of the Mass",
+        "Hymns of Hildegard of Bingen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Together with the Sanctus they form the five sung parts that composers from Machaut to Stravinsky set to music."
+    },
+    {
+      "id": "cx-science-1002",
+      "category": "science",
+      "difficulty": 1,
+      "terms": [
+        "Helium",
+        "Krypton",
+        "Argon",
+        "Neon"
+      ],
+      "options": [
+        "Alkali metals",
+        "Noble gases",
+        "Lanthanides",
+        "Halogens"
+      ],
+      "correctIndex": 1,
+      "explanation": "They have full outer electron shells and rarely react. Argon makes up nearly one percent of the air."
+    },
+    {
+      "id": "cx-science-1003",
+      "category": "science",
+      "difficulty": 3,
+      "terms": [
+        "Einsteinium",
+        "Fermium",
+        "Curium",
+        "Mendelevium"
+      ],
+      "options": [
+        "Elements named after scientists",
+        "Elements discovered by the Curies",
+        "Elements found in meteorites",
+        "Elements used in nuclear fuel"
+      ],
+      "correctIndex": 0,
+      "explanation": "They honour Marie and Pierre Curie, Einstein, Enrico Fermi and Dmitri Mendeleev. Einsteinium and fermium were first found in the debris of the first hydrogen bomb test."
+    },
+    {
+      "id": "cx-mythology-1002",
+      "category": "mythology",
+      "difficulty": 2,
+      "terms": [
+        "Cerberus",
+        "The Erymanthian Boar",
+        "The Hydra",
+        "The Nemean Lion"
+      ],
+      "options": [
+        "Guardians of the underworld",
+        "Monsters slain by Perseus",
+        "The labours of Heracles",
+        "Children of Medusa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Heracles strangled the lion, beheaded the Hydra, captured the boar alive and carried Cerberus up from Hades."
+    },
+    {
+      "id": "cx-theatre-1001",
+      "category": "theatre",
+      "difficulty": 2,
+      "terms": [
+        "Paris",
+        "Benvolio",
+        "Mercutio",
+        "Tybalt"
+      ],
+      "options": [
+        "Characters in Twelfth Night",
+        "Characters in The Merchant of Venice",
+        "Characters in Othello",
+        "Characters in Romeo and Juliet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mercutio and Tybalt are both killed in the fight that leads to Romeo's banishment; Paris dies at Juliet's tomb."
+    },
+    {
+      "id": "cx-theatre-1002",
+      "category": "theatre",
+      "difficulty": 2,
+      "terms": [
+        "Kent",
+        "Goneril",
+        "Regan",
+        "Cordelia"
+      ],
+      "options": [
+        "Characters in Macbeth",
+        "Characters in King Lear",
+        "Characters in Cymbeline",
+        "Characters in Hamlet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lear divides his kingdom between his flattering elder daughters and banishes Cordelia and the faithful Earl of Kent."
+    },
+    {
+      "id": "cx-literature-1002",
+      "category": "literature",
+      "difficulty": 2,
+      "terms": [
+        "Raskolnikov",
+        "Porfiry",
+        "Sonya",
+        "Svidrigailov"
+      ],
+      "options": [
+        "Characters in Crime and Punishment",
+        "Characters in Dead Souls",
+        "Characters in Fathers and Sons",
+        "Characters in War and Peace"
+      ],
+      "correctIndex": 0,
+      "explanation": "Porfiry Petrovich, the investigating magistrate, slowly draws a confession from Raskolnikov, while Sonya offers him redemption."
+    },
+    {
+      "id": "cx-literature-1003",
+      "category": "literature",
+      "difficulty": 2,
+      "terms": [
+        "Prince Andrei",
+        "Kutuzov",
+        "Pierre",
+        "Natasha"
+      ],
+      "options": [
+        "Characters in Doctor Zhivago",
+        "Characters in Eugene Onegin",
+        "Characters in War and Peace",
+        "Characters in Anna Karenina"
+      ],
+      "correctIndex": 2,
+      "explanation": "Field Marshal Kutuzov is a historical figure whom Tolstoy portrays as wiser than the brilliant Napoleon."
+    },
+    {
+      "id": "cx-literature-1004",
+      "category": "literature",
+      "difficulty": 2,
+      "terms": [
+        "Heathcliff",
+        "Nelly Dean",
+        "Catherine Earnshaw",
+        "Mr Lockwood"
+      ],
+      "options": [
+        "Characters in Wuthering Heights",
+        "Characters in Middlemarch",
+        "Characters in Jane Eyre",
+        "Characters in The Tenant of Wildfell Hall"
+      ],
+      "correctIndex": 0,
+      "explanation": "Lockwood, a tenant, hears most of the story from the housekeeper Nelly Dean, giving the novel its nested narration."
+    },
+    {
+      "id": "cx-theatre-1003",
+      "category": "theatre",
+      "difficulty": 2,
+      "terms": [
+        "Aeschylus",
+        "Aristophanes",
+        "Euripides",
+        "Sophocles"
+      ],
+      "options": [
+        "Kings of Sparta",
+        "Pre-Socratic philosophers",
+        "Historians of the Persian Wars",
+        "Athenian dramatists of the fifth century before the Common Era"
+      ],
+      "correctIndex": 3,
+      "explanation": "The first three wrote tragedy; Aristophanes wrote comedy and mocked Euripides in The Frogs."
+    },
+    {
+      "id": "cx-philosophy-1001",
+      "category": "philosophy",
+      "difficulty": 3,
+      "terms": [
+        "Heraclitus",
+        "Thales",
+        "Anaximander",
+        "Parmenides"
+      ],
+      "options": [
+        "Hellenistic astronomers",
+        "Athenian lawgivers",
+        "Pre-Socratic philosophers",
+        "Disciples of Plato"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thales held that all is water, Heraclitus that all is flux, and Parmenides that change is an illusion."
+    },
+    {
+      "id": "cx-visual_arts-1001",
+      "category": "visual_arts",
+      "difficulty": 1,
+      "terms": [
+        "Renoir",
+        "Monet",
+        "Degas",
+        "Pissarro"
+      ],
+      "options": [
+        "Post-Impressionist painters",
+        "The Nabis",
+        "Fauvist painters",
+        "Impressionist painters"
+      ],
+      "correctIndex": 3,
+      "explanation": "All four showed at the first Impressionist exhibition in 1874. Pissarro was the only artist to exhibit at all eight."
+    },
+    {
+      "id": "cx-visual_arts-1002",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "terms": [
+        "Vlaminck",
+        "Matisse",
+        "Dufy",
+        "Derain"
+      ],
+      "options": [
+        "Members of Die Brücke",
+        "The Nabis",
+        "Fauvist painters",
+        "Cubist painters"
+      ],
+      "correctIndex": 2,
+      "explanation": "A critic at the Salon d'Automne of 1905 called them fauves, wild beasts, for their violent colour."
+    },
+    {
+      "id": "cx-visual_arts-1003",
+      "category": "visual_arts",
+      "difficulty": 5,
+      "terms": [
+        "Bleyl",
+        "Kirchner",
+        "Schmidt-Rottluff",
+        "Heckel"
+      ],
+      "options": [
+        "Founders of Die Brücke",
+        "Founders of the Vienna Secession",
+        "Masters of the Bauhaus",
+        "Members of Der Blaue Reiter"
+      ],
+      "correctIndex": 0,
+      "explanation": "Four architecture students founded Die Brücke, the Bridge, in Dresden in 1905, a cornerstone of German Expressionism."
+    },
+    {
+      "id": "cx-visual_arts-1004",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "terms": [
+        "Gabriele Münter",
+        "Kandinsky",
+        "August Macke",
+        "Franz Marc"
+      ],
+      "options": [
+        "Founders of Die Brücke",
+        "Members of Der Blaue Reiter",
+        "Members of the Vienna Secession",
+        "Bauhaus teachers"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Blue Rider group formed in Munich in 1911. Marc and Macke were both killed in the First World War."
+    },
+    {
+      "id": "cx-visual_arts-1005",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "terms": [
+        "Sérusier",
+        "Vuillard",
+        "Maurice Denis",
+        "Bonnard"
+      ],
+      "options": [
+        "The Nabis",
+        "The Pont-Aven Impressionists",
+        "The Fauves",
+        "The Section d'Or"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nabi is Hebrew for prophet. Denis wrote that a picture is essentially a flat surface covered with colours in a certain order."
+    },
+    {
+      "id": "cx-history-1001",
+      "category": "history",
+      "difficulty": 3,
+      "terms": [
+        "Sluys",
+        "Poitiers",
+        "Agincourt",
+        "Crécy"
+      ],
+      "options": [
+        "Battles of the Wars of the Roses",
+        "Battles of the Hundred Years' War",
+        "Battles of the Napoleonic Wars",
+        "Battles of the Thirty Years' War"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sluys, in 1340, was a naval battle; the other three were great English victories won largely by longbowmen."
+    },
+    {
+      "id": "cx-history-1002",
+      "category": "history",
+      "difficulty": 2,
+      "terms": [
+        "Thermopylae",
+        "Plataea",
+        "Marathon",
+        "Salamis"
+      ],
+      "options": [
+        "Battles of the Peloponnesian War",
+        "Battles of the Greco-Persian Wars",
+        "Battles of Alexander the Great",
+        "Battles of the Punic Wars"
+      ],
+      "correctIndex": 1,
+      "explanation": "Salamis, in 480 before the Common Era, was the naval victory that turned back Xerxes' invasion."
+    },
+    {
+      "id": "cx-history-1003",
+      "category": "history",
+      "difficulty": 3,
+      "terms": [
+        "Trebia",
+        "Lake Trasimene",
+        "Cannae",
+        "Zama"
+      ],
+      "options": [
+        "Battles of Pyrrhus",
+        "Battles of the Second Punic War",
+        "Battles of the Social War",
+        "Battles of Julius Caesar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hannibal won the first three; Scipio defeated him at Zama in North Africa in 202 before the Common Era."
+    },
+    {
+      "id": "cx-history-1004",
+      "category": "history",
+      "difficulty": 2,
+      "terms": [
+        "Jena",
+        "Borodino",
+        "Austerlitz",
+        "Wagram"
+      ],
+      "options": [
+        "Battles of the Crimean War",
+        "Battles of the Franco-Prussian War",
+        "Battles of Frederick the Great",
+        "Battles of Napoleon"
+      ],
+      "correctIndex": 3,
+      "explanation": "Austerlitz, in 1805, is often called Napoleon's masterpiece; Borodino, in 1812, opened the road to Moscow."
+    },
+    {
+      "id": "cx-history-1005",
+      "category": "history",
+      "difficulty": 1,
+      "terms": [
+        "Stuart",
+        "Tudor",
+        "Hanover",
+        "Windsor"
+      ],
+      "options": [
+        "Royal houses of Britain",
+        "Royal houses of France",
+        "English public schools",
+        "English cathedral cities"
+      ],
+      "correctIndex": 0,
+      "explanation": "The House of Windsor took its name in 1917, replacing the German-sounding Saxe-Coburg and Gotha."
+    },
+    {
+      "id": "cx-history-1006",
+      "category": "history",
+      "difficulty": 2,
+      "terms": [
+        "Carolingian",
+        "Capetian",
+        "Merovingian",
+        "Valois"
+      ],
+      "options": [
+        "Dukes of Burgundy",
+        "Royal dynasties of France",
+        "Holy Roman imperial dynasties",
+        "Royal dynasties of Spain"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Valois were themselves a branch of the Capetians, as were the Bourbons who followed them."
+    },
+    {
+      "id": "cx-history-1007",
+      "category": "history",
+      "difficulty": 3,
+      "terms": [
+        "Umayyad",
+        "Ottoman",
+        "Fatimid",
+        "Abbasid"
+      ],
+      "options": [
+        "Berber dynasties of North Africa",
+        "Dynasties that claimed the caliphate",
+        "Persian imperial dynasties",
+        "Dynasties of Mughal India"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Ottoman claim to the caliphate ended only in 1924, when the Turkish Republic abolished it."
+    },
+    {
+      "id": "cx-history-1008",
+      "category": "history",
+      "difficulty": 1,
+      "terms": [
+        "Song",
+        "Tang",
+        "Ming",
+        "Han"
+      ],
+      "options": [
+        "Vietnamese dynasties",
+        "Japanese shogunates",
+        "Korean kingdoms",
+        "Chinese imperial dynasties"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Han gave its name to the majority ethnic group of China, and the Tang is often seen as a golden age of poetry."
+    },
+    {
+      "id": "cx-science-1004",
+      "category": "science",
+      "difficulty": 1,
+      "terms": [
+        "Mitochondrion",
+        "Ribosome",
+        "Golgi apparatus",
+        "Lysosome"
+      ],
+      "options": [
+        "Structures within a cell",
+        "Layers of the skin",
+        "Bones of the inner ear",
+        "Parts of the brain"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Golgi apparatus is named after Camillo Golgi, who described it in 1898."
+    },
+    {
+      "id": "cx-science-1005",
+      "category": "science",
+      "difficulty": 2,
+      "terms": [
+        "Ampere",
+        "Mole",
+        "Kelvin",
+        "Candela"
+      ],
+      "options": [
+        "Units named after scientists",
+        "Base units of the International System",
+        "Units of electrical resistance",
+        "Units of energy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Only the kelvin and the ampere are named after scientists; the candela measures luminous intensity and the mole an amount of substance."
+    },
+    {
+      "id": "cx-science-1006",
+      "category": "science",
+      "difficulty": 2,
+      "terms": [
+        "Ohm",
+        "Watt",
+        "Henry",
+        "Volt"
+      ],
+      "options": [
+        "Units named after scientists",
+        "Units of length",
+        "Units of temperature",
+        "Base units of the International System"
+      ],
+      "correctIndex": 0,
+      "explanation": "They honour Georg Ohm, Alessandro Volta, James Watt and Joseph Henry. None of them is a base unit."
+    },
+    {
+      "id": "cx-science-1007",
+      "category": "science",
+      "difficulty": 2,
+      "terms": [
+        "Sirius",
+        "Vega",
+        "Canopus",
+        "Arcturus"
+      ],
+      "options": [
+        "Moons of Neptune",
+        "Among the brightest stars of the night sky",
+        "Constellations of the zodiac",
+        "Comets of the twentieth century"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sirius, in Canis Major, is the brightest; Canopus is second and is used by spacecraft for navigation."
+    },
+    {
+      "id": "cx-science-1008",
+      "category": "science",
+      "difficulty": 3,
+      "terms": [
+        "Ariel",
+        "Oberon",
+        "Miranda",
+        "Titania"
+      ],
+      "options": [
+        "Asteroids",
+        "Moons of Uranus",
+        "Moons of Neptune",
+        "Comets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Most moons of Uranus are named after characters from Shakespeare, a few after Pope's The Rape of the Lock."
+    },
+    {
+      "id": "cx-geography-1001",
+      "category": "geography",
+      "difficulty": 3,
+      "terms": [
+        "The Dardanelles",
+        "The Bosporus",
+        "The Golden Horn",
+        "The Sea of Marmara"
+      ],
+      "options": [
+        "Waters of the Turkish Straits",
+        "Lagoons of the Adriatic",
+        "Gulfs of the Aegean",
+        "The Danish straits"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Bosporus and Dardanelles connect the Black Sea to the Mediterranean, with the Sea of Marmara between them; the Golden Horn is Istanbul's inlet."
+    },
+    {
+      "id": "cx-geography-1002",
+      "category": "geography",
+      "difficulty": 2,
+      "terms": [
+        "Euphrates",
+        "Nile",
+        "Tigris",
+        "Jordan"
+      ],
+      "options": [
+        "Rivers of Anatolia",
+        "Rivers flowing into the Persian Gulf",
+        "Rivers of Africa",
+        "Rivers of the Fertile Crescent"
+      ],
+      "correctIndex": 3,
+      "explanation": "The crescent of fertile land arcs from Egypt through the Levant to Mesopotamia, where farming first flourished."
+    },
+    {
+      "id": "cx-religion-1001",
+      "category": "religion",
+      "difficulty": 3,
+      "terms": [
+        "Godavari",
+        "Yamuna",
+        "Narmada",
+        "Ganges"
+      ],
+      "options": [
+        "Tributaries of the Brahmaputra",
+        "Rivers of Pakistan",
+        "Rivers of Sri Lanka",
+        "Sacred rivers of Hinduism"
+      ],
+      "correctIndex": 3,
+      "explanation": "They are among the seven rivers traditionally invoked in Hindu ritual bathing."
+    },
+    {
+      "id": "cx-mythology-1003",
+      "category": "mythology",
+      "difficulty": 1,
+      "terms": [
+        "Isis",
+        "Thoth",
+        "Osiris",
+        "Ra"
+      ],
+      "options": [
+        "Babylonian deities",
+        "Hittite deities",
+        "Phoenician deities",
+        "Egyptian deities"
+      ],
+      "correctIndex": 3,
+      "explanation": "Thoth, god of writing and wisdom, was depicted with the head of an ibis."
+    },
+    {
+      "id": "cx-mythology-1004",
+      "category": "mythology",
+      "difficulty": 1,
+      "terms": [
+        "Baldr",
+        "Tyr",
+        "Frigg",
+        "Odin"
+      ],
+      "options": [
+        "Finnish gods",
+        "Celtic gods",
+        "Norse gods",
+        "Slavic gods"
+      ],
+      "correctIndex": 2,
+      "explanation": "The weekdays Tuesday, Wednesday and Friday are named after Tyr, Odin and Frigg."
+    },
+    {
+      "id": "cx-religion-1002",
+      "category": "religion",
+      "difficulty": 2,
+      "terms": [
+        "Hanuman",
+        "Ravana",
+        "Lakshmana",
+        "Sita"
+      ],
+      "options": [
+        "Figures of the Mahabharata",
+        "Hindu gods of the Vedas",
+        "Figures of the Ramayana",
+        "Sikh Gurus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ravana, the demon king of Lanka, abducts Sita; Hanuman leaps across the sea to find her."
+    },
+    {
+      "id": "cx-religion-1003",
+      "category": "religion",
+      "difficulty": 2,
+      "terms": [
+        "Draupadi",
+        "Arjuna",
+        "Krishna",
+        "Bhishma"
+      ],
+      "options": [
+        "Buddhist saints",
+        "Figures of the Mahabharata",
+        "Mughal emperors",
+        "Figures of the Ramayana"
+      ],
+      "correctIndex": 1,
+      "explanation": "Krishna's counsel to Arjuna before the battle forms the Bhagavad Gita."
+    },
+    {
+      "id": "cx-literature-1005",
+      "category": "literature",
+      "difficulty": 2,
+      "terms": [
+        "Hrothgar",
+        "Beowulf",
+        "Grendel",
+        "Wiglaf"
+      ],
+      "options": [
+        "Figures of the Old English epic Beowulf",
+        "Figures of the Nibelungenlied",
+        "Characters in the Icelandic sagas",
+        "Figures of the Arthurian legend"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wiglaf is the only warrior who stands by the old king Beowulf in his last fight against the dragon."
+    },
+    {
+      "id": "cx-literature-1006",
+      "category": "literature",
+      "difficulty": 4,
+      "terms": [
+        "Hagen",
+        "Brunhild",
+        "Siegfried",
+        "Kriemhild"
+      ],
+      "options": [
+        "Characters in Wagner's Ring cycle",
+        "Characters in Parzival",
+        "Characters in the Nibelungenlied",
+        "Characters in the Kalevala"
+      ],
+      "correctIndex": 2,
+      "explanation": "Wagner's Ring shares Siegfried, Hagen and Brünnhilde, but not Kriemhild, who in Wagner becomes Gutrune."
+    },
+    {
+      "id": "cx-literature-1007",
+      "category": "literature",
+      "difficulty": 1,
+      "terms": [
+        "Percival",
+        "Lancelot",
+        "Galahad",
+        "Gawain"
+      ],
+      "options": [
+        "Knights of the Round Table",
+        "Paladins of Charlemagne",
+        "Knights Templar",
+        "Heroes of the Crusades"
+      ],
+      "correctIndex": 0,
+      "explanation": "Galahad, the son of Lancelot, is the purest knight and the one who achieves the Holy Grail."
+    },
+    {
+      "id": "cx-literature-1008",
+      "category": "literature",
+      "difficulty": 2,
+      "terms": [
+        "Haiku",
+        "Renga",
+        "Tanka",
+        "Haibun"
+      ],
+      "options": [
+        "Japanese poetic forms",
+        "Persian verse forms",
+        "Chinese calligraphy styles",
+        "Korean musical genres"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haibun combines prose and haiku, as in Bashō's travel journal The Narrow Road to the Deep North."
+    },
+    {
+      "id": "cx-literature-1009",
+      "category": "literature",
+      "difficulty": 4,
+      "terms": [
+        "Ghazal",
+        "Rubai",
+        "Qasida",
+        "Masnavi"
+      ],
+      "options": [
+        "Styles of Islamic calligraphy",
+        "Types of Persian carpet",
+        "Forms of Persian and Arabic poetry",
+        "Modes of Arabic music"
+      ],
+      "correctIndex": 2,
+      "explanation": "Omar Khayyam is famous for his rubais, quatrains; Rumi's great Masnavi is written in rhyming couplets."
+    },
+    {
+      "id": "cx-theatre-1004",
+      "category": "theatre",
+      "difficulty": 2,
+      "terms": [
+        "Kabuki",
+        "Bunraku",
+        "Kyōgen",
+        "Noh"
+      ],
+      "options": [
+        "Japanese martial arts",
+        "Types of Japanese poetry",
+        "Forms of Japanese theatre",
+        "Schools of Japanese painting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bunraku is puppet theatre, with each large puppet worked by three visible puppeteers."
+    },
+    {
+      "id": "cx-theatre-1005",
+      "category": "theatre",
+      "difficulty": 1,
+      "terms": [
+        "King Lear",
+        "Hamlet",
+        "Macbeth",
+        "Othello"
+      ],
+      "options": [
+        "Shakespeare's history plays",
+        "Shakespeare's four great tragedies",
+        "Shakespeare's late romances",
+        "Shakespeare's Roman plays"
+      ],
+      "correctIndex": 1,
+      "explanation": "The grouping was popularised by the critic A. C. Bradley in his lectures of 1904."
+    },
+    {
+      "id": "cx-visual_arts-1006",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "terms": [
+        "Simone Martini",
+        "Duccio",
+        "Cimabue",
+        "Giotto"
+      ],
+      "options": [
+        "Mannerist painters",
+        "Baroque painters of Rome",
+        "Venetian painters of the High Renaissance",
+        "Italian painters of the late thirteenth and fourteenth centuries"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vasari told of Cimabue discovering the shepherd boy Giotto drawing sheep on a rock."
+    },
+    {
+      "id": "cx-visual_arts-1007",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "terms": [
+        "Titian",
+        "Tintoretto",
+        "Giorgione",
+        "Veronese"
+      ],
+      "options": [
+        "Painters of the Spanish Golden Age",
+        "Painters of the Venetian Renaissance",
+        "Painters of the Florentine Renaissance",
+        "Painters of the Northern Renaissance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Venetian painters were celebrated for colour, colorito, in contrast to Florentine design, disegno."
+    },
+    {
+      "id": "cx-visual_arts-1008",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "terms": [
+        "Rosso Fiorentino",
+        "Pontormo",
+        "Bronzino",
+        "Parmigianino"
+      ],
+      "options": [
+        "Caravaggisti",
+        "Bolognese academic painters",
+        "Painters of the Early Renaissance",
+        "Mannerist painters"
+      ],
+      "correctIndex": 3,
+      "explanation": "Parmigianino's Madonna with the Long Neck is an emblem of Mannerism's elegant distortion."
+    },
+    {
+      "id": "cx-music-1005",
+      "category": "music",
+      "difficulty": 3,
+      "terms": [
+        "Rimsky-Korsakov",
+        "Cui",
+        "Mussorgsky",
+        "Balakirev"
+      ],
+      "options": [
+        "The Belyayev circle",
+        "The Second Viennese School",
+        "Les Six",
+        "Members of The Five, the Mighty Handful"
+      ],
+      "correctIndex": 3,
+      "explanation": "The fifth member was Borodin. They sought a distinctly Russian music free of German academic models."
+    },
+    {
+      "id": "cx-music-1006",
+      "category": "music",
+      "difficulty": 4,
+      "terms": [
+        "Honegger",
+        "Milhaud",
+        "Poulenc",
+        "Auric"
+      ],
+      "options": [
+        "Members of the Schola Cantorum",
+        "Students of Nadia Boulanger",
+        "Members of Les Six",
+        "The Five"
+      ],
+      "correctIndex": 2,
+      "explanation": "The other two were Germaine Tailleferre and Louis Durey. Jean Cocteau was their spokesman."
+    },
+    {
+      "id": "cx-music-1007",
+      "category": "music",
+      "difficulty": 3,
+      "terms": [
+        "Schoenberg",
+        "Zemlinsky",
+        "Webern",
+        "Berg"
+      ],
+      "options": [
+        "Composers of fin-de-siècle Vienna",
+        "Composers of the Darmstadt School",
+        "Romantic composers of Leipzig",
+        "Composers of Les Six"
+      ],
+      "correctIndex": 0,
+      "explanation": "Schoenberg, Berg and Webern formed the Second Viennese School; Zemlinsky was Schoenberg's teacher and brother-in-law."
+    },
+    {
+      "id": "cx-linguistics-1001",
+      "category": "linguistics",
+      "difficulty": 2,
+      "terms": [
+        "Persian",
+        "Lithuanian",
+        "Sanskrit",
+        "Latin"
+      ],
+      "options": [
+        "Semitic languages",
+        "Extinct languages",
+        "Uralic languages",
+        "Indo-European languages"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lithuanian is famous for preserving many archaic Indo-European features, close to those of Sanskrit."
+    },
+    {
+      "id": "cx-linguistics-1002",
+      "category": "linguistics",
+      "difficulty": 2,
+      "terms": [
+        "Arabic",
+        "Aramaic",
+        "Amharic",
+        "Hebrew"
+      ],
+      "options": [
+        "Turkic languages",
+        "Indo-European languages",
+        "Semitic languages",
+        "Languages written only in Arabic script"
+      ],
+      "correctIndex": 2,
+      "explanation": "Amharic, the main language of Ethiopia, has its own script descended from that of ancient Ge'ez."
+    },
+    {
+      "id": "cx-linguistics-1003",
+      "category": "linguistics",
+      "difficulty": 3,
+      "terms": [
+        "Nahuatl",
+        "Guarani",
+        "Quechua",
+        "Mapudungun"
+      ],
+      "options": [
+        "Languages of the Caucasus",
+        "Indigenous languages of the Americas",
+        "Languages of the Pacific Islands",
+        "Creole languages"
+      ],
+      "correctIndex": 1,
+      "explanation": "English owes Nahuatl the words chocolate, tomato and avocado."
+    },
+    {
+      "id": "cx-medicine-1001",
+      "category": "medicine",
+      "difficulty": 2,
+      "terms": [
+        "Erythromycin",
+        "Streptomycin",
+        "Tetracycline",
+        "Penicillin"
+      ],
+      "options": [
+        "Vaccines",
+        "Antibiotics",
+        "Anaesthetics",
+        "Painkillers"
+      ],
+      "correctIndex": 1,
+      "explanation": "Streptomycin, discovered in 1943, was the first effective treatment for tuberculosis."
+    },
+    {
+      "id": "cx-religion-1004",
+      "category": "religion",
+      "difficulty": 3,
+      "terms": [
+        "The Peshitta",
+        "The Septuagint",
+        "The Vulgate",
+        "The King James Version"
+      ],
+      "options": [
+        "Early Christian creeds",
+        "Gnostic gospels",
+        "Collections of Church law",
+        "Translations of the Bible"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Septuagint, a Greek translation of the Hebrew scriptures, was made in Alexandria for its Jewish community."
+    },
+    {
+      "id": "cx-religion-1005",
+      "category": "religion",
+      "difficulty": 2,
+      "terms": [
+        "Midrash",
+        "Talmud",
+        "Mishnah",
+        "Torah"
+      ],
+      "options": [
+        "Texts of the Jewish tradition",
+        "Buddhist scriptures",
+        "Islamic legal schools",
+        "Books of the New Testament"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Mishnah was compiled around the year 200; the Talmud adds the Gemara, centuries of rabbinic discussion of it."
+    },
+    {
+      "id": "cx-religion-1006",
+      "category": "religion",
+      "difficulty": 2,
+      "terms": [
+        "Mahayana",
+        "Theravada",
+        "Vajrayana",
+        "Zen"
+      ],
+      "options": [
+        "Branches of Jainism",
+        "Traditions of Buddhism",
+        "Schools of Hindu philosophy",
+        "Orders of Sufism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zen developed within the Mahayana tradition, from the Chinese Chan school."
+    },
+    {
+      "id": "cx-religion-1007",
+      "category": "religion",
+      "difficulty": 2,
+      "terms": [
+        "Anglican",
+        "Lutheran",
+        "Anabaptist",
+        "Calvinist"
+      ],
+      "options": [
+        "Traditions born of the Reformation",
+        "Eastern Orthodox churches",
+        "Early Christian heresies",
+        "Catholic monastic orders"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Anabaptists rejected infant baptism; the Amish and Mennonites descend from them."
+    },
+    {
+      "id": "cx-philosophy-1002",
+      "category": "philosophy",
+      "difficulty": 2,
+      "terms": [
+        "Cynicism",
+        "Epicureanism",
+        "Scepticism",
+        "Stoicism"
+      ],
+      "options": [
+        "Hellenistic schools of philosophy",
+        "Medieval scholastic movements",
+        "Enlightenment movements",
+        "Schools of Indian philosophy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stoicism takes its name from the Stoa Poikile, the painted porch in Athens where Zeno taught."
+    },
+    {
+      "id": "cx-philosophy-1003",
+      "category": "philosophy",
+      "difficulty": 2,
+      "terms": [
+        "Francis Bacon",
+        "Berkeley",
+        "Hume",
+        "Locke"
+      ],
+      "options": [
+        "Cambridge Platonists",
+        "Continental rationalists",
+        "British empiricists",
+        "The Scottish Common Sense school"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hume was Scottish, which makes the last option tempting, but the Common Sense school arose largely in reaction to him."
+    },
+    {
+      "id": "cx-philosophy-1004",
+      "category": "philosophy",
+      "difficulty": 3,
+      "terms": [
+        "Descartes",
+        "Leibniz",
+        "Spinoza",
+        "Malebranche"
+      ],
+      "options": [
+        "Continental rationalists",
+        "British empiricists",
+        "German idealists",
+        "French encyclopaedists"
+      ],
+      "correctIndex": 0,
+      "explanation": "They held that reason, rather than the senses, is the chief source of knowledge."
+    },
+    {
+      "id": "cx-philosophy-1005",
+      "category": "philosophy",
+      "difficulty": 3,
+      "terms": [
+        "Horkheimer",
+        "Marcuse",
+        "Adorno",
+        "Walter Benjamin"
+      ],
+      "options": [
+        "Structuralist anthropologists",
+        "Thinkers of the Frankfurt School",
+        "Members of the Vienna Circle",
+        "French existentialists"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adorno and Horkheimer wrote Dialectic of Enlightenment in exile in California."
+    },
+    {
+      "id": "cx-philosophy-1006",
+      "category": "philosophy",
+      "difficulty": 4,
+      "terms": [
+        "Carnap",
+        "Neurath",
+        "Gödel",
+        "Schlick"
+      ],
+      "options": [
+        "Members of the Bloomsbury Group",
+        "Thinkers of the Frankfurt School",
+        "Figures associated with the Vienna Circle",
+        "Students of Husserl"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gödel attended the Circle's meetings as a young man, though his own views were quite different."
+    },
+    {
+      "id": "cx-architecture-1002",
+      "category": "architecture",
+      "difficulty": 2,
+      "terms": [
+        "Nave",
+        "Apse",
+        "Transept",
+        "Narthex"
+      ],
+      "options": [
+        "Parts of a church",
+        "Parts of a ship",
+        "Parts of a Greek temple",
+        "Parts of a medieval castle"
+      ],
+      "correctIndex": 0,
+      "explanation": "The transept crosses the nave to give the cruciform plan; the narthex is the entrance porch."
+    },
+    {
+      "id": "cx-architecture-1003",
+      "category": "architecture",
+      "difficulty": 2,
+      "terms": [
+        "Rib vault",
+        "Pointed arch",
+        "Rose window",
+        "Flying buttress"
+      ],
+      "options": [
+        "Features of Islamic architecture",
+        "Features of Gothic architecture",
+        "Features of Baroque architecture",
+        "Features of Romanesque architecture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abbot Suger's rebuilding of Saint-Denis, near Paris, in the 1140s is often seen as the birth of Gothic."
+    },
+    {
+      "id": "cx-architecture-1004",
+      "category": "architecture",
+      "difficulty": 4,
+      "terms": [
+        "Minaret",
+        "Minbar",
+        "Mihrab",
+        "Iwan"
+      ],
+      "options": [
+        "Elements of Islamic architecture",
+        "Parts of a Buddhist stupa",
+        "Parts of a Hindu temple",
+        "Elements of Byzantine churches"
+      ],
+      "correctIndex": 0,
+      "explanation": "The mihrab is the niche indicating the direction of Mecca; the iwan is a vaulted hall open at one end."
+    },
+    {
+      "id": "cx-history-1009",
+      "category": "history",
+      "difficulty": 2,
+      "terms": [
+        "Cosquer",
+        "Lascaux",
+        "Chauvet",
+        "Altamira"
+      ],
+      "options": [
+        "Neolithic tombs",
+        "Roman villas",
+        "Caves with Palaeolithic paintings",
+        "Celtic hill forts"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Cosquer cave can be entered only by diving, its entrance now well below sea level."
+    },
+    {
+      "id": "cx-medicine-1002",
+      "category": "medicine",
+      "difficulty": 1,
+      "terms": [
+        "Hippocampus",
+        "Cerebellum",
+        "Amygdala",
+        "Thalamus"
+      ],
+      "options": [
+        "Bones of the ear",
+        "Parts of the heart",
+        "Parts of the brain",
+        "Muscles of the hand"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hippocampus means seahorse in Greek, from its curved shape."
+    },
+    {
+      "id": "cx-medicine-1003",
+      "category": "medicine",
+      "difficulty": 1,
+      "terms": [
+        "Femur",
+        "Fibula",
+        "Tibia",
+        "Patella"
+      ],
+      "options": [
+        "Bones of the skull",
+        "Bones of the leg",
+        "Bones of the arm",
+        "Bones of the spine"
+      ],
+      "correctIndex": 1,
+      "explanation": "The femur is the longest and strongest bone in the human body."
+    },
+    {
+      "id": "cx-medicine-1004",
+      "category": "medicine",
+      "difficulty": 3,
+      "terms": [
+        "Cochlea",
+        "Stapes",
+        "Incus",
+        "Malleus"
+      ],
+      "options": [
+        "Parts of the inner and middle ear",
+        "Bones of the wrist",
+        "Chambers of the heart",
+        "Parts of the larynx"
+      ],
+      "correctIndex": 0,
+      "explanation": "The stapes, or stirrup, is the smallest bone in the human body."
+    },
+    {
+      "id": "cx-film-1001",
+      "category": "film",
+      "difficulty": 3,
+      "terms": [
+        "Rohmer",
+        "Godard",
+        "Chabrol",
+        "Truffaut"
+      ],
+      "options": [
+        "Italian neorealist directors",
+        "German Expressionist directors",
+        "Directors of the French New Wave",
+        "Directors of Poetic Realism"
+      ],
+      "correctIndex": 2,
+      "explanation": "All four began as critics for the magazine Cahiers du cinéma."
+    },
+    {
+      "id": "cx-film-1002",
+      "category": "film",
+      "difficulty": 4,
+      "terms": [
+        "De Santis",
+        "De Sica",
+        "Rossellini",
+        "Visconti"
+      ],
+      "options": [
+        "Directors of the spaghetti western",
+        "Directors of Italian futurist cinema",
+        "Directors of Italian neorealism",
+        "Directors of the French New Wave"
+      ],
+      "correctIndex": 2,
+      "explanation": "De Sica's Bicycle Thieves, of 1948, used non-professional actors on the streets of Rome."
+    },
+    {
+      "id": "cx-economics-1001",
+      "category": "economics",
+      "difficulty": 3,
+      "terms": [
+        "Smith",
+        "Malthus",
+        "Ricardo",
+        "Mill"
+      ],
+      "options": [
+        "Marxist economists",
+        "Classical economists",
+        "Keynesian economists",
+        "Austrian school economists"
+      ],
+      "correctIndex": 1,
+      "explanation": "John Stuart Mill's Principles of Political Economy of 1848 was the leading textbook for half a century."
+    },
+    {
+      "id": "cx-mathematics-1001",
+      "category": "mathematics",
+      "difficulty": 3,
+      "terms": [
+        "The golden ratio",
+        "Pi",
+        "The square root of two",
+        "e"
+      ],
+      "options": [
+        "Integers",
+        "Perfect numbers",
+        "Prime numbers",
+        "Irrational numbers"
+      ],
+      "correctIndex": 3,
+      "explanation": "The irrationality of the square root of two was known to the Pythagoreans; that of pi was proved only in 1761."
+    },
+    {
+      "id": "cx-mathematics-1002",
+      "category": "mathematics",
+      "difficulty": 3,
+      "terms": [
+        "Apollonius",
+        "Archimedes",
+        "Euclid",
+        "Diophantus"
+      ],
+      "options": [
+        "Medieval Arab mathematicians",
+        "Roman engineers",
+        "Mathematicians of ancient Alexandria and Syracuse",
+        "Pre-Socratic philosophers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Archimedes worked in Syracuse but corresponded with the scholars of Alexandria, where the others taught."
+    },
+    {
+      "id": "cx-geography-1003",
+      "category": "geography",
+      "difficulty": 2,
+      "terms": [
+        "Namib",
+        "Kalahari",
+        "Sahara",
+        "Danakil"
+      ],
+      "options": [
+        "Deserts of Australia",
+        "Deserts of Asia",
+        "Deserts of the Americas",
+        "Deserts of Africa"
+      ],
+      "correctIndex": 3,
+      "explanation": "The Danakil Depression in Ethiopia is among the hottest places on Earth."
+    },
+    {
+      "id": "cx-geography-1004",
+      "category": "geography",
+      "difficulty": 3,
+      "terms": [
+        "Monte Rosa",
+        "Matterhorn",
+        "Eiger",
+        "Mont Blanc"
+      ],
+      "options": [
+        "Peaks of the Apennines",
+        "Peaks of the Caucasus",
+        "Peaks of the Pyrenees",
+        "Peaks of the Alps"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mont Blanc is the highest peak in the Alps, on the border of France and Italy."
+    }
+  ]
+}

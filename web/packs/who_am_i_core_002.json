@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "packId": "who-am-i-core-002",
+  "game": "who_am_i",
+  "title": "Core Pack 2",
+  "language": "en",
+  "items": [
+    {
+      "id": "wa-mathematics-1001",
+      "category": "mathematics",
+      "difficulty": 3,
+      "clues": [
+        "I taught in Alexandria at the turn of the fifth century.",
+        "My father Theon edited Euclid's Elements, and I worked beside him.",
+        "I lectured on Plato and Plotinus to pagans and Christians alike.",
+        "I was caught up in the bitter conflict between the city's prefect and its bishop, Cyril.",
+        "In the year 415 a Christian mob murdered me."
+      ],
+      "options": [
+        "Diotima",
+        "Hypatia",
+        "Aspasia",
+        "Theano"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hypatia became a symbol of reason destroyed by fanaticism, though modern historians see her death as chiefly political."
+    },
+    {
+      "id": "wa-history-1001",
+      "category": "history",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Tangier in 1304 and trained as a judge in Islamic law.",
+        "I left home at twenty-one to make the pilgrimage to Mecca, and did not return for decades.",
+        "I served as a judge in Delhi and in the Maldives.",
+        "I reached China, and later crossed the Sahara to the empire of Mali.",
+        "My travels were written down by the scholar Ibn Juzayy in a book known as the Rihla."
+      ],
+      "options": [
+        "Ibn Khaldun",
+        "Ibn Battuta",
+        "Al-Idrisi",
+        "Leo Africanus"
+      ],
+      "correctIndex": 1,
+      "explanation": "His journeys covered far more ground than those of Marco Polo, across nearly thirty years."
+    },
+    {
+      "id": "wa-visual_arts-1001",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Rome in 1593, the daughter of a painter who followed Caravaggio.",
+        "At seventeen I endured a public trial after accusing my teacher of rape.",
+        "I was the first woman admitted to the Academy of the Arts of Drawing in Florence.",
+        "I worked for the Medici, and later in Naples and London.",
+        "My most famous canvases show Judith beheading Holofernes."
+      ],
+      "options": [
+        "Sofonisba Anguissola",
+        "Elisabetta Sirani",
+        "Artemisia Gentileschi",
+        "Lavinia Fontana"
+      ],
+      "correctIndex": 2,
+      "explanation": "Artemisia was largely forgotten for centuries and is now celebrated as one of the most accomplished painters of the Baroque."
+    },
+    {
+      "id": "wa-music-1001",
+      "category": "music",
+      "difficulty": 3,
+      "clues": [
+        "I was a child prodigy at the piano, trained relentlessly by my father in Leipzig.",
+        "My father fought in court to stop my marriage, and lost.",
+        "For decades I was among the most admired concert pianists in Europe.",
+        "Johannes Brahms was my lifelong friend.",
+        "My husband Robert composed some of the greatest Romantic songs, and I edited his works after his death."
+      ],
+      "options": [
+        "Cécile Chaminade",
+        "Fanny Mendelssohn",
+        "Pauline Viardot",
+        "Clara Schumann"
+      ],
+      "correctIndex": 3,
+      "explanation": "Clara was also a fine composer; her Piano Trio in G minor is often performed today."
+    },
+    {
+      "id": "wa-medicine-1001",
+      "category": "medicine",
+      "difficulty": 3,
+      "clues": [
+        "I was born near Bukhara in the year 980.",
+        "By eighteen I claimed to have mastered all the sciences of my day.",
+        "I served as vizier to a Buyid ruler in Hamadan.",
+        "My Book of Healing is a vast encyclopedia of philosophy and science.",
+        "My Canon of Medicine was taught in Europe for centuries, where I was known as Avicenna."
+      ],
+      "options": [
+        "Ibn Rushd",
+        "Al-Biruni",
+        "Ibn Sina",
+        "Al-Razi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ibn Sina's floating man thought experiment, imagining a person suspended without sensation, anticipates Descartes."
+    },
+    {
+      "id": "wa-literature-1001",
+      "category": "literature",
+      "difficulty": 3,
+      "clues": [
+        "I served as a lady-in-waiting to the Empress Shōshi at the Heian court.",
+        "My diary records court life and my sharp opinion of my rival Sei Shōnagon.",
+        "My name at court derived partly from a character I created.",
+        "I wrote in the Japanese script at a time when educated men wrote in Chinese.",
+        "My Tale of Genji is often called the world's first novel."
+      ],
+      "options": [
+        "Murasaki Shikibu",
+        "Ono no Komachi",
+        "Sei Shōnagon",
+        "Izumi Shikibu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Her real name is unknown; Murasaki is the name of the heroine of her tale."
+    },
+    {
+      "id": "wa-visual_arts-1002",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Nuremberg in 1471, the son of a goldsmith.",
+        "I travelled twice to Venice, where I admired the old painter Giovanni Bellini.",
+        "I painted a self-portrait in 1500 that deliberately resembles Christ.",
+        "I made a famous woodcut of a rhinoceros I had never seen.",
+        "My engraving Melencolia the First has been interpreted endlessly."
+      ],
+      "options": [
+        "Hans Holbein the Younger",
+        "Albrecht Dürer",
+        "Matthias Grünewald",
+        "Lucas Cranach the Elder"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dürer's rhinoceros, based on a sketch and a letter, remained the standard European image of the animal for two centuries."
+    },
+    {
+      "id": "wa-science-1001",
+      "category": "science",
+      "difficulty": 1,
+      "clues": [
+        "I was born in Warsaw in 1867 and studied at a clandestine university for Poles.",
+        "I moved to Paris and took degrees in physics and mathematics.",
+        "I coined the word radioactivity.",
+        "I am the only person to have won Nobel Prizes in two different sciences.",
+        "I discovered polonium and radium with my husband Pierre."
+      ],
+      "options": [
+        "Lise Meitner",
+        "Dorothy Hodgkin",
+        "Irène Joliot-Curie",
+        "Marie Curie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Her notebooks are still radioactive and are kept in lead-lined boxes in Paris."
+    },
+    {
+      "id": "wa-visual_arts-1003",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "clues": [
+        "I was born in Coyoacán, near Mexico City, in 1907.",
+        "A bus accident at eighteen left me in pain for the rest of my life.",
+        "I married the muralist Diego Rivera, twice.",
+        "Many of my paintings are self-portraits, often with monkeys or parrots.",
+        "My Blue House in Mexico City is now a museum devoted to me."
+      ],
+      "options": [
+        "Frida Kahlo",
+        "Tina Modotti",
+        "Remedios Varo",
+        "Leonora Carrington"
+      ],
+      "correctIndex": 0,
+      "explanation": "André Breton called her work a ribbon around a bomb."
+    },
+    {
+      "id": "wa-literature-1002",
+      "category": "literature",
+      "difficulty": 3,
+      "clues": [
+        "My great-grandfather was an African brought to the court of Peter the Great.",
+        "I was exiled to the south of Russia for my political verse.",
+        "I wrote a novel in verse whose hero kills his friend Lensky in a duel.",
+        "My poem The Bronze Horseman pits a poor clerk against the statue of Peter the Great.",
+        "I myself died after a duel in Saint Petersburg in 1837."
+      ],
+      "options": [
+        "Mikhail Lermontov",
+        "Nikolai Gogol",
+        "Alexander Pushkin",
+        "Fyodor Tyutchev"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pushkin is regarded as the founder of modern Russian literature. Lermontov, who wrote a poem on his death, was also killed in a duel."
+    },
+    {
+      "id": "wa-science-1002",
+      "category": "science",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Berlin in 1769 into a Prussian aristocratic family.",
+        "From 1799 to 1804 I explored South America with the botanist Aimé Bonpland.",
+        "I climbed Chimborazo to a height no one had reached before.",
+        "A cold ocean current off the coast of Peru is named after me.",
+        "My multi-volume work Cosmos sought to unite all knowledge of the physical world."
+      ],
+      "options": [
+        "Charles Darwin",
+        "Wilhelm von Humboldt",
+        "Alexander von Humboldt",
+        "Carl Ritter"
+      ],
+      "correctIndex": 2,
+      "explanation": "Darwin carried Humboldt's travel narrative on the Beagle and called him the greatest scientific traveller who ever lived."
+    },
+    {
+      "id": "wa-history-1002",
+      "category": "history",
+      "difficulty": 2,
+      "clues": [
+        "I inherited one of the richest duchies in France at about fifteen.",
+        "I was queen of France before I was queen of England.",
+        "I joined the Second Crusade beside my first husband.",
+        "My second husband kept me confined for some sixteen years after I backed our sons' revolt.",
+        "Two of my sons, Richard the Lionheart and John, became kings of England."
+      ],
+      "options": [
+        "Empress Matilda",
+        "Isabella of France",
+        "Eleanor of Aquitaine",
+        "Blanche of Castile"
+      ],
+      "correctIndex": 2,
+      "explanation": "Eleanor lived to about eighty, outliving most of her ten children."
+    },
+    {
+      "id": "wa-science-1003",
+      "category": "science",
+      "difficulty": 2,
+      "clues": [
+        "I was born to a Serbian family in what is now Croatia in 1856.",
+        "I worked briefly for Thomas Edison in New York.",
+        "My alternating-current induction motor was licensed by George Westinghouse.",
+        "I built a great tower on Long Island to transmit power without wires.",
+        "The unit of magnetic flux density bears my name."
+      ],
+      "options": [
+        "Michael Faraday",
+        "Heinrich Hertz",
+        "Nikola Tesla",
+        "Guglielmo Marconi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tesla died nearly penniless in a New York hotel room in 1943."
+    },
+    {
+      "id": "wa-philosophy-1001",
+      "category": "philosophy",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Amsterdam in 1632 to a family of Portuguese Jewish origin.",
+        "At twenty-three I was expelled from my community with a severe ban.",
+        "I earned part of my living by grinding lenses.",
+        "Only one book appeared under my own name in my lifetime, an exposition of Descartes.",
+        "My Ethics, set out in geometrical order, identifies God with Nature."
+      ],
+      "options": [
+        "Gottfried Wilhelm Leibniz",
+        "Uriel da Costa",
+        "Baruch Spinoza",
+        "Moses Mendelssohn"
+      ],
+      "correctIndex": 2,
+      "explanation": "Spinoza declined a professorship at Heidelberg to preserve his freedom to philosophise."
+    },
+    {
+      "id": "wa-literature-1003",
+      "category": "literature",
+      "difficulty": 4,
+      "clues": [
+        "I was born in New Spain in the middle of the seventeenth century.",
+        "As a girl I begged to dress as a boy so that I could attend university.",
+        "I entered a Hieronymite convent and gathered a great library.",
+        "My long poem First Dream is a landmark of Baroque verse.",
+        "Rebuked by a bishop, I defended women's right to learning in my Reply to Sister Filotea."
+      ],
+      "options": [
+        "Gabriela Mistral",
+        "Sor Juana Inés de la Cruz",
+        "Rose of Lima",
+        "Teresa of Ávila"
+      ],
+      "correctIndex": 1,
+      "explanation": "She was called the Tenth Muse; Octavio Paz wrote a celebrated study of her life."
+    },
+    {
+      "id": "wa-film-1001",
+      "category": "film",
+      "difficulty": 2,
+      "clues": [
+        "I trained as a painter before entering a film studio in 1936.",
+        "My film of 1950, Rashomon, won the Golden Lion at Venice.",
+        "I adapted Macbeth as Throne of Blood and King Lear as Ran.",
+        "Toshiro Mifune was my most famous leading man.",
+        "My Seven Samurai was remade in Hollywood as The Magnificent Seven."
+      ],
+      "options": [
+        "Masaki Kobayashi",
+        "Akira Kurosawa",
+        "Yasujirō Ozu",
+        "Kenji Mizoguchi"
+      ],
+      "correctIndex": 1,
+      "explanation": "George Lucas acknowledged Kurosawa's The Hidden Fortress as an influence on Star Wars."
+    },
+    {
+      "id": "wa-literature-1004",
+      "category": "literature",
+      "difficulty": 2,
+      "clues": [
+        "I was born in 1207 in the eastern Persian world; my family fled west before the Mongols.",
+        "I settled in Konya, in Anatolia, where I taught as a scholar of law and religion.",
+        "My meeting with the wandering dervish Shams of Tabriz transformed my life.",
+        "My followers founded the Mevlevi order, known for its whirling ceremony.",
+        "My Masnavi has been called the Quran in Persian."
+      ],
+      "options": [
+        "Hafez",
+        "Rumi",
+        "Attar",
+        "Saadi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rumi's tomb in Konya, the Green Dome, remains a place of pilgrimage."
+    },
+    {
+      "id": "wa-mathematics-1002",
+      "category": "mathematics",
+      "difficulty": 4,
+      "clues": [
+        "I was born in Erlangen in 1882, the daughter of a mathematician.",
+        "For years I lectured at Göttingen under a male colleague's name.",
+        "David Hilbert and Felix Klein invited me to help with problems in general relativity.",
+        "My theorem links every symmetry in physics to a conserved quantity.",
+        "Fleeing the Nazis, I spent my last years at Bryn Mawr College in Pennsylvania."
+      ],
+      "options": [
+        "Sofia Kovalevskaya",
+        "Lise Meitner",
+        "Olga Taussky-Todd",
+        "Emmy Noether"
+      ],
+      "correctIndex": 3,
+      "explanation": "Einstein called her the most significant creative mathematical genius produced since the higher education of women began."
+    },
+    {
+      "id": "wa-music-1002",
+      "category": "music",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Hamburg in 1809, the grandson of a celebrated Jewish philosopher.",
+        "At seventeen I wrote an overture to A Midsummer Night's Dream.",
+        "In 1829 I conducted the first performance of Bach's St Matthew Passion since Bach's death.",
+        "I founded the Leipzig Conservatory.",
+        "My Hebrides Overture was inspired by Fingal's Cave."
+      ],
+      "options": [
+        "Carl Maria von Weber",
+        "Felix Mendelssohn",
+        "Louis Spohr",
+        "Robert Schumann"
+      ],
+      "correctIndex": 1,
+      "explanation": "His wedding march, from the later incidental music to A Midsummer Night's Dream, is still played at weddings."
+    },
+    {
+      "id": "wa-history-1003",
+      "category": "history",
+      "difficulty": 3,
+      "clues": [
+        "I ruled Egypt in the fourteenth century before the Common Era.",
+        "I built a new capital at a site now called Amarna.",
+        "I raised the sun disc, the Aten, above all other gods.",
+        "My chief queen was Nefertiti.",
+        "I changed my name from Amenhotep the Fourth."
+      ],
+      "options": [
+        "Akhenaten",
+        "Thutmose the Third",
+        "Tutankhamun",
+        "Ramesses the Second"
+      ],
+      "correctIndex": 0,
+      "explanation": "After his death his capital was abandoned and his name removed from the lists of kings."
+    },
+    {
+      "id": "wa-visual_arts-1004",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "clues": [
+        "I changed my artistic name more than thirty times.",
+        "I signed late works as the old man mad about painting.",
+        "My sketchbooks, called Manga, influenced artists across the world.",
+        "I made a celebrated series of views of Mount Fuji.",
+        "My Great Wave is among the most recognised images in the world."
+      ],
+      "options": [
+        "Utagawa Hiroshige",
+        "Kitagawa Utamaro",
+        "Katsushika Hokusai",
+        "Sesshū Tōyō"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hokusai said that if he lived to a hundred and ten, every dot and line he drew would be alive."
+    },
+    {
+      "id": "wa-history-1004",
+      "category": "history",
+      "difficulty": 2,
+      "clues": [
+        "I was born in Halicarnassus, in Asia Minor, in the fifth century before the Common Era.",
+        "I travelled to Egypt, Babylon and the Black Sea, gathering stories.",
+        "I wrote so that the great deeds of Greeks and barbarians would not be forgotten.",
+        "My Histories recount the wars between the Greeks and the Persians.",
+        "Cicero called me the father of history."
+      ],
+      "options": [
+        "Polybius",
+        "Xenophon",
+        "Thucydides",
+        "Herodotus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Critics also called him the father of lies, for the marvels he reported, though many have been vindicated."
+    },
+    {
+      "id": "wa-science-1004",
+      "category": "science",
+      "difficulty": 4,
+      "clues": [
+        "I lost most of my collection from the Amazon when my ship caught fire on the way home.",
+        "I then spent eight years in the Malay Archipelago.",
+        "A boundary separating the animals of Asia from those of Australasia bears my name.",
+        "In 1858 I sent Charles Darwin an essay outlining natural selection.",
+        "Our papers were read together at the Linnean Society of London."
+      ],
+      "options": [
+        "Henry Walter Bates",
+        "Joseph Dalton Hooker",
+        "Thomas Henry Huxley",
+        "Alfred Russel Wallace"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wallace generously called the theory Darwinism, and became one of its staunchest defenders."
+    },
+    {
+      "id": "wa-music-1003",
+      "category": "music",
+      "difficulty": 3,
+      "clues": [
+        "I was born in Cremona in 1567.",
+        "I served the Gonzaga court at Mantua for over twenty years.",
+        "My Vespers of 1610 were dedicated to the Pope.",
+        "I became director of music at Saint Mark's Basilica in Venice.",
+        "My Orfeo of 1607 is often called the first great opera."
+      ],
+      "options": [
+        "Claudio Monteverdi",
+        "Jacopo Peri",
+        "Giovanni Gabrieli",
+        "Francesco Cavalli"
+      ],
+      "correctIndex": 0,
+      "explanation": "His late opera The Coronation of Poppea is among the first operas based on historical rather than mythological subjects."
+    },
+    {
+      "id": "wa-history-1005",
+      "category": "history",
+      "difficulty": 2,
+      "clues": [
+        "I was the grandson of the founder of the Maurya Empire.",
+        "My conquest of Kalinga was so bloody that I renounced war.",
+        "I embraced Buddhism and sent missions as far as Sri Lanka.",
+        "My edicts are carved on rocks and pillars across the subcontinent.",
+        "My lion capital at Sarnath is now the emblem of India."
+      ],
+      "options": [
+        "Ashoka",
+        "Chandragupta Maurya",
+        "Kanishka",
+        "Harsha"
+      ],
+      "correctIndex": 0,
+      "explanation": "H. G. Wells wrote that amid the names of monarchs his shines almost alone, a star."
+    },
+    {
+      "id": "wa-history-1006",
+      "category": "history",
+      "difficulty": 2,
+      "clues": [
+        "I was born in Caracas in 1783 to a wealthy creole family.",
+        "On a hill in Rome I swore to free my homeland from Spain.",
+        "I crossed the Andes to win the Battle of Boyacá.",
+        "A South American country is named after me.",
+        "I dreamed of a united republic called Gran Colombia."
+      ],
+      "options": [
+        "Simón Bolívar",
+        "Antonio José de Sucre",
+        "Francisco de Miranda",
+        "José de San Martín"
+      ],
+      "correctIndex": 0,
+      "explanation": "Near the end of his life he lamented that those who had served the revolution had ploughed the sea."
+    },
+    {
+      "id": "wa-literature-1005",
+      "category": "literature",
+      "difficulty": 2,
+      "clues": [
+        "My mother died days after my birth; she had written A Vindication of the Rights of Woman.",
+        "My father was the radical philosopher William Godwin.",
+        "At sixteen I eloped to the Continent with a married poet.",
+        "A ghost-story contest at the Villa Diodati gave me my most famous idea.",
+        "My novel, subtitled The Modern Prometheus, appeared in 1818."
+      ],
+      "options": [
+        "Claire Clairmont",
+        "Mary Wollstonecraft",
+        "Mary Shelley",
+        "Ann Radcliffe"
+      ],
+      "correctIndex": 2,
+      "explanation": "Frankenstein is often called the first science fiction novel."
+    },
+    {
+      "id": "wa-history-1007",
+      "category": "history",
+      "difficulty": 3,
+      "clues": [
+        "I was born into a Muslim family in Yunnan.",
+        "Captured as a boy, I served in the household of the prince who became the Yongle Emperor.",
+        "Between 1405 and 1433 I commanded seven great voyages.",
+        "My fleets reached the Swahili coast of East Africa.",
+        "My treasure ships were among the largest wooden vessels ever built."
+      ],
+      "options": [
+        "Wang Dayuan",
+        "Zheng He",
+        "Faxian",
+        "Xuanzang"
+      ],
+      "correctIndex": 1,
+      "explanation": "After his voyages, the Ming court turned inward and the great fleet was allowed to decay."
+    },
+    {
+      "id": "wa-history-1008",
+      "category": "history",
+      "difficulty": 3,
+      "clues": [
+        "I was the daughter of Thutmose the First and the wife of my half-brother.",
+        "At first I ruled as regent for my young stepson.",
+        "I then took the full titles of pharaoh and was often shown with a ceremonial beard.",
+        "I sent a trading expedition to the land of Punt.",
+        "My mortuary temple stands at Deir el-Bahari."
+      ],
+      "options": [
+        "Cleopatra the Seventh",
+        "Ahmose-Nefertari",
+        "Hatshepsut",
+        "Nefertiti"
+      ],
+      "correctIndex": 2,
+      "explanation": "After her death many of her images were defaced, perhaps on the orders of her stepson Thutmose the Third."
+    },
+    {
+      "id": "wa-science-1005",
+      "category": "science",
+      "difficulty": 3,
+      "clues": [
+        "I lost part of my nose in a duel and wore a metal replacement.",
+        "I observed a new star in Cassiopeia in 1572.",
+        "The Danish king gave me the island of Hven, where I built an observatory.",
+        "My model kept the Earth at the centre while the other planets circled the Sun.",
+        "My assistant Johannes Kepler inherited my observations."
+      ],
+      "options": [
+        "Tycho Brahe",
+        "Johannes Hevelius",
+        "Nicolaus Copernicus",
+        "Ole Rømer"
+      ],
+      "correctIndex": 0,
+      "explanation": "His observations, made without a telescope, were the most accurate of the age."
+    }
+  ]
+}

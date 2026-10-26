@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Culture &amp; Mind</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+[hidden] { display: none !important; }
+*, *::before, *::after { box-sizing: border-box; }
+/* Layout: one screen at a time, full-width stacked controls; nothing smaller than a thumb.
+   Deliberately single-theme: pure black ground for maximum contrast, by design. */
+:root {
+  --bg: #000000;
+  --fg: #FFFFFF;
+  --accent: #FFD60A;     /* ~14:1 on black */
+  --good: #5CFF8A;
+  --bad: #FF8A80;
+  --muted: #D6D6CF;      /* still ~15:1 on black */
+  --ink: #000000;        /* text on yellow */
+  --font: "Atkinson Hyperlegible", "Verdana", "Segoe UI", system-ui, sans-serif;
+  --radius: 22px;
+  --border: 4px;
+  color-scheme: dark;
+}
+/* Honour the iPad's own text-size setting (Dynamic Type) where Safari exposes it. */
+@supports (font: -apple-system-body) {
+  html { font: -apple-system-body; }
+}
+html, body { height: 100%; }
+html { font-family: var(--font); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font);
+  font-size: 1.4rem;
+  line-height: 1.4;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+.screen { max-width: 1100px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.1rem; min-height: 100%; }
+h1, h2 { margin: 0; text-wrap: balance; }
+:focus { outline: none; }
+:focus-visible, .slot:focus-within { outline: 6px solid var(--fg); outline-offset: 5px; }
+h1:focus-visible, h2:focus-visible, .result:focus-visible { outline-color: var(--accent); }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Buttons: two kinds only */
+button { font: inherit; color: inherit; cursor: pointer; }
+.btn-primary {
+  background: var(--accent); color: var(--ink); border: 0; border-radius: var(--radius);
+  font-size: 1.9rem; font-weight: 700; min-height: 5.2rem; padding: 0.6rem 1.2rem; width: 100%;
+}
+.btn-secondary {
+  background: var(--bg); color: var(--fg); border: var(--border) solid var(--fg); border-radius: var(--radius);
+  font-size: 1.6rem; font-weight: 700; min-height: 4.4rem; padding: 0.5rem 1.2rem; width: 100%;
+}
+.topbar { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.topbar .btn-secondary { width: auto; min-width: 8.5rem; }
+.progress { margin: 0; color: var(--muted); font-size: 1.3rem; font-variant-numeric: tabular-nums; flex: 1; text-align: right; min-width: 0; }
+
+/* Menu */
+.menu-head { display: flex; flex-direction: column; gap: 0.2rem; padding-top: 0.4rem; }
+.menu-head h1 { font-size: 3rem; color: var(--accent); letter-spacing: -0.01em; }
+.lede { margin: 0; color: var(--muted); font-size: 1.35rem; }
+.game-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.game-card {
+  width: 100%; text-align: left; background: var(--bg); border: var(--border) solid var(--fg);
+  border-radius: var(--radius); padding: 1.1rem 1.4rem; display: grid; gap: 0.35rem;
+}
+.game-card .game-title { font-size: 2.3rem; font-weight: 700; color: var(--accent); line-height: 1.15; }
+.game-card .game-desc { font-size: 1.35rem; color: var(--fg); max-width: 50ch; }
+.game-card:active { background: #1a1a14; }
+.toggles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; }
+.toggle { text-align: left; display: grid; gap: 0.2rem; }
+.toggle .t-state { color: var(--accent); }
+.toggle .t-note { font-size: 1.1rem; font-weight: 400; color: var(--muted); }
+.toggle[aria-pressed="true"] { border-color: var(--accent); }
+
+/* Shared game text */
+.prompt { font-size: 2.2rem; color: var(--accent); line-height: 1.25; }
+.instruction { margin: 0; color: var(--muted); font-size: 1.25rem; }
+.result {
+  border: var(--border) solid var(--accent); border-radius: var(--radius); padding: 1rem 1.3rem;
+  display: grid; gap: 0.5rem;
+}
+.result .verdict { font-size: 2rem; font-weight: 700; margin: 0; }
+.result .verdict.good { color: var(--good); }
+.result .verdict.bad { color: var(--bad); }
+.result p { margin: 0; max-width: 60ch; }
+
+/* Timeline */
+.slots { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; touch-action: none; }
+.slot {
+  position: relative; display: flex; align-items: center; gap: 1.2rem;
+  border: 3px solid var(--fg); border-radius: var(--radius); padding: 0.9rem 1.3rem; min-height: 5.6rem;
+  cursor: pointer;
+}
+.slot.is-selected { background: var(--accent); color: var(--ink); border-color: var(--accent); }
+.slot-num { font-size: 2.6rem; font-weight: 700; min-width: 2.2rem; text-align: center; font-variant-numeric: tabular-nums; }
+.slot-body { display: grid; gap: 0.15rem; min-width: 0; }
+.slot-text { font-size: 1.75rem; font-weight: 700; line-height: 1.25; }
+.slot-date { font-size: 1.7rem; font-weight: 700; color: var(--accent); }
+.slot-verdict { font-size: 1.3rem; font-weight: 700; }
+.slot.good { border-color: var(--good); border-width: 7px; }
+.slot.good .slot-verdict { color: var(--good); }
+.slot.bad { border-color: var(--bad); }
+.slot.bad .slot-verdict { color: var(--bad); }
+.slot.revealed .slot-text { font-size: 1.45rem; font-weight: 400; }
+/* The invisible native slider is what VoiceOver swipes up and down on. */
+.slot-adjust { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; -webkit-appearance: none; appearance: none; }
+
+/* Multiple-choice games */
+.terms { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 0.8rem; }
+.terms li { border: 3px solid var(--fg); border-radius: var(--radius); padding: 0.8rem 1.1rem; font-size: 1.8rem; font-weight: 700; }
+.terms.clues { grid-template-columns: 1fr; }
+.terms.clues li { font-size: 1.5rem; font-weight: 400; }
+.terms.clues li .clue-n { display: block; font-size: 1.1rem; font-weight: 700; color: var(--accent); letter-spacing: 0.06em; text-transform: uppercase; }
+.options { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1rem; }
+.option { text-align: left; font-size: 1.65rem; min-height: 5rem; }
+.option.good { border-color: var(--good); border-width: 8px; color: var(--good); }
+.option.bad { border-color: var(--bad); color: var(--bad); }
+.option[aria-disabled="true"]:not(.good):not(.bad) { border-color: #6b6b64; color: var(--muted); }
+
+/* Memory */
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; }
+@media (max-width: 700px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile {
+  min-height: 7rem; border: var(--border) solid var(--fg); border-radius: var(--radius); background: var(--bg);
+  font-size: 1.35rem; font-weight: 700; padding: 0.5rem; overflow-wrap: anywhere;
+}
+.tile .tile-n { font-size: 2.6rem; color: var(--muted); }
+.tile.open { border-color: var(--accent); color: var(--accent); border-width: 7px; }
+.tile.matched { border-color: var(--good); color: var(--good); }
+
+/* Results */
+.results-title { font-size: 2.8rem; color: var(--accent); }
+
+/* Voice and speed */
+.sub { margin: 0.4rem 0 0; font-size: 1.7rem; color: var(--fg); }
+.voice-help { max-width: 62ch; }
+.choice { text-align: left; display: grid; gap: 0.15rem; font-size: 1.55rem; min-height: 4.6rem; }
+.choice .v-meta { font-size: 1.15rem; font-weight: 400; color: var(--muted); }
+.choice .v-sel { font-size: 1.15rem; color: var(--accent); }
+.choice[aria-pressed="true"] { border-color: var(--accent); border-width: 8px; }
+.results-body { margin: 0; font-size: 1.6rem; max-width: 55ch; }
+.stack { display: grid; gap: 1rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .slot, .tile, .option { transition: background-color .15s, border-color .15s, color .15s; }
+}
+</style>
+
+</head>
+<body>
+<div id="app">
+
+  <!-- MENU -->
+  <section id="screen-menu" class="screen" aria-labelledby="menu-title">
+    <header class="menu-head">
+      <h1 id="menu-title" tabindex="-1">Culture &amp; Mind</h1>
+      <p class="lede">Five games for history, the arts, literature and science.</p>
+    </header>
+    <ul class="game-list" id="game-list"></ul>
+    <div class="toggles">
+      <button id="toggle-narration" class="btn-secondary toggle" aria-pressed="false">
+        <span>Spoken narration: <span class="t-state">Off</span></span>
+        <span class="t-note">Turn on only when VoiceOver is off, so voices do not overlap.</span>
+      </button>
+      <button id="toggle-sound" class="btn-secondary toggle" aria-pressed="true">
+        <span>Sound cues: <span class="t-state">On</span></span>
+        <span class="t-note">Short tones confirm moves, matches and answers.</span>
+      </button>
+      <button id="open-voice" class="btn-secondary toggle">
+        <span>Voice and speed: <span class="t-state" id="voice-summary">Automatic</span></span>
+        <span class="t-note">Choose the most natural voice on this iPad for spoken narration.</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- VOICE AND SPEED -->
+  <section id="screen-voice" class="screen" hidden aria-labelledby="voice-title">
+    <div class="topbar">
+      <button class="btn-secondary" data-action="menu">Menu</button>
+    </div>
+    <h2 id="voice-title" class="prompt" tabindex="-1">Voice and speed</h2>
+    <p class="instruction voice-help">The most natural voices are those marked Premium or Enhanced. To add one, open the iPad's Settings, then Accessibility, Spoken Content, Voices, English, and download a voice marked Premium. Then close and reopen this page, and it will appear below.</p>
+    <p class="instruction voice-help">This choice is used for spoken narration. VoiceOver keeps its own voice, chosen in Settings, Accessibility, VoiceOver, Speech.</p>
+    <h3 class="sub" id="speed-heading">Speaking speed</h3>
+    <div id="speed-options" class="options" role="group" aria-labelledby="speed-heading"></div>
+    <h3 class="sub" id="voices-heading">Voices on this device</h3>
+    <p id="voice-empty" class="instruction" hidden>No English voices were found yet. If you have just downloaded one, close this page and open it again.</p>
+    <div id="voice-list" class="options" role="group" aria-labelledby="voices-heading"></div>
+    <button id="voice-sample" class="btn-primary">Hear a sample</button>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="screen-timeline" class="screen" hidden aria-labelledby="tl-prompt">
+    <div class="topbar">
+      <button class="btn-secondary" data-action="menu">Menu</button>
+      <p class="progress" id="tl-progress"></p>
+    </div>
+    <h2 id="tl-prompt" class="prompt" tabindex="-1"></h2>
+    <p class="instruction" aria-hidden="true">Earliest at the top. Tap an event, then swipe up or down to move it. Swipe left or right to choose another.</p>
+    <ol class="slots" id="tl-slots"></ol>
+    <div id="tl-result" class="result" tabindex="-1" hidden></div>
+    <button id="tl-primary" class="btn-primary">Submit order</button>
+  </section>
+
+  <!-- MULTIPLE CHOICE: Connections, Who Am I?, Survival Trivia -->
+  <section id="screen-choice" class="screen" hidden aria-labelledby="ch-prompt">
+    <div class="topbar">
+      <button class="btn-secondary" data-action="menu">Menu</button>
+      <p class="progress" id="ch-progress"></p>
+    </div>
+    <h2 id="ch-prompt" class="prompt" tabindex="-1"></h2>
+    <ul id="ch-terms" class="terms"></ul>
+    <button id="ch-clue" class="btn-secondary" hidden>Reveal the next clue</button>
+    <div id="ch-options" class="options" role="group" aria-label="Possible answers"></div>
+    <div id="ch-result" class="result" tabindex="-1" hidden></div>
+    <button id="ch-next" class="btn-primary" hidden>Next</button>
+  </section>
+
+  <!-- AUDITORY MEMORY -->
+  <section id="screen-memory" class="screen" hidden aria-labelledby="mm-prompt">
+    <div class="topbar">
+      <button class="btn-secondary" data-action="menu">Menu</button>
+      <p class="progress" id="mm-progress"></p>
+    </div>
+    <h2 id="mm-prompt" class="prompt" tabindex="-1"></h2>
+    <p class="instruction" id="mm-instruction"></p>
+    <div id="mm-grid" class="grid" role="group" aria-label="Tiles"></div>
+    <div id="mm-result" class="result" tabindex="-1" hidden></div>
+    <button id="mm-next" class="btn-primary" hidden>Next set</button>
+  </section>
+
+  <!-- RESULTS / MESSAGES -->
+  <section id="screen-results" class="screen" hidden aria-labelledby="res-title">
+    <h2 id="res-title" class="results-title" tabindex="-1"></h2>
+    <p id="res-body" class="results-body"></p>
+    <div class="stack">
+      <button id="res-again" class="btn-primary">Play again</button>
+      <button class="btn-secondary" data-action="menu">Return to menu</button>
+    </div>
+  </section>
+</div>
+
+<p id="tl-adjust-hint" hidden>Swipe up to move earlier, or down to move later.</p>
+<div id="live-polite" class="sr-only" aria-live="polite"></div>
+<div id="live-assertive" class="sr-only" aria-live="assertive"></div>
+
+<script>
+"use strict";
+document.documentElement.lang = "en";
+
+/* =====================================================================
+   DATA LAYER — no DOM here. Packs live in packs/*.json, listed in
+   packs/manifest.json. Adding questions = adding files to that list.
+   ===================================================================== */
+
+const GAMES = {
+  memory:      { title: "Auditory Memory", desc: "Turn hidden tiles and pair each concept with its counterpart, such as a composer with a masterpiece." },
+  connections: { title: "Connections",     desc: "Four sophisticated terms share a single hidden thread. Deduce it." },
+  timeline:    { title: "The Timeline",    desc: "Four events from history, art and science. Arrange them in chronological order." },
+  who_am_i:    { title: "Who Am I?",       desc: "Clues about a remarkable figure, revealed one by one. Name them in as few clues as you can." },
+  trivia:      { title: "Survival Trivia", desc: "Questions across art, literature, music and science. Three errors end the game." }
+};
+const GAME_ORDER = ["memory", "connections", "timeline", "who_am_i", "trivia"];
+
+const CATEGORY_NAMES = {
+  visual_arts: "Visual arts", music: "Music", literature: "Literature", history: "History",
+  philosophy: "Philosophy", science: "Science", architecture: "Architecture",
+  mythology: "Mythology", theatre: "Theatre", general: "General culture",
+  geography: "Geography", mathematics: "Mathematics", medicine: "Medicine", religion: "Religion",
+  linguistics: "Language", film: "Film", economics: "Economics"
+};
+
+const chronoKey = e => e.year * 10000 + (e.month || 0) * 100 + (e.day || 0);
+const isInt = n => Number.isInteger(n);
+const fourOptions = it => Array.isArray(it.options) && it.options.length === 4 && isInt(it.correctIndex) && it.correctIndex >= 0 && it.correctIndex < 4;
+
+const VALIDATORS = {
+  timeline: it => Array.isArray(it.events) && it.events.length === 4 &&
+                  it.events.every(e => isInt(e.year) && typeof e.text === "string") &&
+                  new Set(it.events.map(chronoKey)).size === 4,
+  connections: it => Array.isArray(it.terms) && it.terms.length === 4 && fourOptions(it),
+  who_am_i: it => Array.isArray(it.clues) && it.clues.length >= 4 && it.clues.length <= 8 && fourOptions(it),
+  trivia: it => typeof it.question === "string" && fourOptions(it),
+  memory: it => Array.isArray(it.pairs) && it.pairs.length >= 3 && it.pairs.length <= 8 &&
+                it.pairs.every(p => p && p.a && p.b && p.a.spoken && p.b.spoken)
+};
+
+const Repo = {
+  manifest: null,
+  cache: new Map(),
+  async loadManifest() {
+    if (!this.manifest) {
+      const r = await fetch("packs/manifest.json", { cache: "no-cache" });
+      if (!r.ok) throw new Error("The question library could not be opened.");
+      this.manifest = await r.json();
+    }
+    return this.manifest;
+  },
+  /** Valid, de-duplicated items for a game. A broken item or file is skipped, never fatal. */
+  async items(game) {
+    if (this.cache.has(game)) return this.cache.get(game);
+    const manifest = await this.loadManifest();
+    const files = (manifest.packs || []).filter(p => p.game === game).map(p => p.file);
+    const byId = new Map();
+    for (const file of files) {
+      try {
+        const pack = await (await fetch("packs/" + file)).json();
+        if (pack.schemaVersion !== 1 || pack.game !== game) continue;
+        for (const it of pack.items || []) {
+          if (it && typeof it.id === "string" && VALIDATORS[game](it)) byId.set(it.id, it);
+        }
+      } catch (err) {
+        console.warn("Skipped pack", file, err);
+      }
+    }
+    const items = [...byId.values()];
+    if (!items.length) throw new Error(`No questions were found for ${GAMES[game].title}.`);
+    this.cache.set(game, items);
+    return items;
+  }
+};
+
+/* Per-device storage; the game still works if the browser refuses it. */
+const Store = {
+  get(key, fallback) {
+    try { const v = localStorage.getItem("cm." + key); return v == null ? fallback : JSON.parse(v); }
+    catch { return fallback; }
+  },
+  set(key, value) {
+    try { localStorage.setItem("cm." + key, JSON.stringify(value)); } catch { /* ignore */ }
+  }
+};
+
+/* No question repeats until every question of that game has been played. */
+const History = {
+  played: game => new Set(Store.get("played." + game, [])),
+  mark(game, id) { const s = this.played(game); s.add(id); Store.set("played." + game, [...s]); },
+  reset: game => Store.set("played." + game, [])
+};
+
+function shuffle(list) {
+  const a = list.slice();
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+
+async function deal(game, count) {
+  const all = await Repo.items(game);
+  const played = History.played(game);
+  let fresh = shuffle(all.filter(it => !played.has(it.id)));
+  if (fresh.length < count) {
+    History.reset(game);
+    const ids = new Set(fresh.map(it => it.id));
+    fresh = fresh.concat(shuffle(all.filter(it => !ids.has(it.id))));
+  }
+  return fresh.slice(0, count);
+}
+
+/* =====================================================================
+   SERVICES — speech, announcements, sound cues
+   ===================================================================== */
+
+const SPEEDS = [
+  { id: "slower",  label: "Slower",  rate: 0.85 },
+  { id: "natural", label: "Natural", rate: 1.0 },
+  { id: "faster",  label: "Faster",  rate: 1.12 }
+];
+
+const Settings = {
+  narration: Store.get("narration", false),
+  sound: Store.get("sound", true),
+  voiceURI: Store.get("voiceURI", null),
+  speed: Store.get("speed", "natural")
+};
+
+/* Novelty and old-style voices that sound robotic; never offered. */
+const NOVELTY_VOICES = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Kathy|Ralph|Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/i;
+const ACCENTS = {
+  "en-GB": "British English", "en-US": "American English", "en-AU": "Australian English",
+  "en-IE": "Irish English", "en-ZA": "South African English", "en-IN": "Indian English",
+  "en-NZ": "New Zealand English", "en-CA": "Canadian English", "en-SC": "Scottish English"
+};
+
+const Voice = {
+  voice: null,
+  list: [],
+  token: 0,
+  quality(v) {
+    const s = v.name + " " + v.voiceURI;
+    return /premium/i.test(s) ? 2 : /enhanced/i.test(s) ? 1 : 0;
+  },
+  describe(v) {
+    const lang = v.lang.replace("_", "-");
+    return {
+      name: v.name.replace(/\s*\((premium|enhanced|compact)\)\s*/i, "").trim(),
+      accent: ACCENTS[lang] || "English",
+      quality: ["Standard", "Enhanced", "Premium"][this.quality(v)]
+    };
+  },
+  load() {
+    if (!("speechSynthesis" in window)) return;
+    const seen = new Set();
+    this.list = speechSynthesis.getVoices()
+      .filter(v => /^en/i.test(v.lang) && !NOVELTY_VOICES.test(v.name) && !/eloquence/i.test(v.voiceURI))
+      .filter(v => !seen.has(v.voiceURI) && seen.add(v.voiceURI))
+      .sort((a, b) =>
+        this.quality(b) - this.quality(a) ||
+        (b.lang.replace("_", "-") === "en-GB") - (a.lang.replace("_", "-") === "en-GB") ||
+        a.name.localeCompare(b.name));
+    // The saved choice if it still exists, otherwise the best voice available.
+    this.voice = this.list.find(v => v.voiceURI === Settings.voiceURI) || this.list[0] || null;
+  },
+  get rate() { return (SPEEDS.find(s => s.id === Settings.speed) || SPEEDS[1]).rate; },
+  /** Speaks sentence by sentence, which sounds more natural and avoids long utterances being cut off. */
+  speak(text, voiceOverride) {
+    if (!("speechSynthesis" in window) || !text) return;
+    const token = ++this.token;
+    speechSynthesis.cancel();
+    const sentences = text.match(/[^.!?;:]+[.!?;:]+["')\]]*\s*|[^.!?;:]+$/g) || [text];
+    const chunks = [];
+    for (const s of sentences) {
+      const last = chunks[chunks.length - 1];
+      if (last && last.length + s.length < 160) chunks[chunks.length - 1] = last + s;
+      else chunks.push(s);
+    }
+    const voice = voiceOverride || this.voice;
+    // A short pause after cancel() avoids a Safari bug that drops the next utterance.
+    setTimeout(() => {
+      if (token !== this.token) return;
+      for (const chunk of chunks) {
+        const u = new SpeechSynthesisUtterance(chunk.trim());
+        if (voice) { u.voice = voice; u.lang = voice.lang; } else { u.lang = "en-GB"; }
+        u.rate = this.rate;
+        speechSynthesis.speak(u);
+      }
+    }, 60);
+  },
+  stop() { this.token++; try { speechSynthesis.cancel(); } catch { /* ignore */ } }
+};
+if ("speechSynthesis" in window) {
+  Voice.load();
+  speechSynthesis.addEventListener?.("voiceschanged", () => {
+    Voice.load();
+    if (!$("#screen-voice").hidden) renderVoiceScreen();
+    updateVoiceSummary();
+  });
+}
+
+/** Tells VoiceOver (via a live region) and, if narration is on, speaks aloud. */
+function announce(text, assertive = false) {
+  const el = document.getElementById(assertive ? "live-assertive" : "live-polite");
+  el.textContent = "";
+  setTimeout(() => { el.textContent = text; }, 80);
+  if (Settings.narration) Voice.speak(text);
+}
+/** For text VoiceOver already reads because focus moved there: speak only for narration users. */
+function narrate(text) { if (Settings.narration) Voice.speak(text); }
+
+const Sound = {
+  ctx: null,
+  ensure() {
+    if (!Settings.sound) return null;
+    if (!this.ctx) {
+      const C = window.AudioContext || window.webkitAudioContext;
+      if (!C) return null;
+      this.ctx = new C();
+    }
+    if (this.ctx.state === "suspended") this.ctx.resume();
+    return this.ctx;
+  },
+  play(freqs, dur = 0.12, type = "sine", gap = 0.09, vol = 0.16) {
+    const c = this.ensure();
+    if (!c) return;
+    let t = c.currentTime + 0.01;
+    for (const f of freqs) {
+      const o = c.createOscillator(), g = c.createGain();
+      o.type = type; o.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(g).connect(c.destination);
+      o.start(t); o.stop(t + dur + 0.03);
+      t += gap;
+    }
+  },
+  tick()    { this.play([880], 0.06, "sine", 0, 0.1); },
+  move()    { this.play([523, 659], 0.09, "triangle", 0.07); },
+  blocked() { this.play([196], 0.2, "square", 0, 0.08); },
+  good()    { this.play([523, 659, 784], 0.18, "sine", 0.11); },
+  bad()     { this.play([392, 294], 0.24, "triangle", 0.17); },
+  open()    { this.play([440, 660], 0.1, "sine", 0.08); }
+};
+
+/* =====================================================================
+   UI helpers
+   ===================================================================== */
+
+const $ = sel => document.querySelector(sel);
+const ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth"];
+const ordinal = n => ORDINALS[n - 1] || `number ${n}`;
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+const NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const numWord = n => NUMBER_WORDS[n] || String(n);
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+
+let restart = null;   // what "Play again" does on the results screen
+
+function show(screen, focusSelector) {
+  for (const s of document.querySelectorAll(".screen")) s.hidden = s.id !== "screen-" + screen;
+  window.scrollTo(0, 0);
+  const target = focusSelector ? $(focusSelector) : null;
+  if (target) requestAnimationFrame(() => target.focus({ preventScroll: false }));
+}
+
+function goMenu() {
+  Voice.stop();
+  show("menu", "#menu-title");
+  narrate("Culture and Mind. Choose a game.");
+}
+
+function showResults(title, body, again) {
+  restart = again;
+  $("#res-title").textContent = title;
+  $("#res-body").textContent = body;
+  $("#res-again").hidden = !again;
+  show("results", "#res-title");
+  narrate(`${title}. ${body}`);
+}
+
+function showError(err, again) {
+  Sound.bad();
+  showResults("Unable to start", err && err.message ? err.message : "The questions could not be loaded.", again);
+}
+
+/* =====================================================================
+   MENU
+   ===================================================================== */
+
+function buildMenu() {
+  const list = $("#game-list");
+  for (const id of GAME_ORDER) {
+    const li = el("li");
+    const b = el("button", "game-card");
+    b.append(el("span", "game-title", GAMES[id].title), el("span", "game-desc", GAMES[id].desc));
+    b.addEventListener("click", () => { Sound.open(); START[id](); });
+    li.append(b);
+    list.append(li);
+  }
+  const syncToggles = () => {
+    const n = $("#toggle-narration"), s = $("#toggle-sound");
+    n.setAttribute("aria-pressed", String(Settings.narration));
+    n.querySelector(".t-state").textContent = Settings.narration ? "On" : "Off";
+    s.setAttribute("aria-pressed", String(Settings.sound));
+    s.querySelector(".t-state").textContent = Settings.sound ? "On" : "Off";
+  };
+  $("#toggle-narration").addEventListener("click", () => {
+    Settings.narration = !Settings.narration; Store.set("narration", Settings.narration); syncToggles();
+    if (Settings.narration) Voice.speak("Spoken narration is on."); else Voice.stop();
+  });
+  $("#toggle-sound").addEventListener("click", () => {
+    Settings.sound = !Settings.sound; Store.set("sound", Settings.sound); syncToggles();
+    Sound.tick();
+  });
+  syncToggles();
+  updateVoiceSummary();
+  $("#open-voice").addEventListener("click", () => { Sound.open(); openVoiceScreen(); });
+  $("#voice-sample").addEventListener("click", () => Voice.speak(VOICE_SAMPLE));
+  document.addEventListener("click", e => {
+    if (e.target.closest('[data-action="menu"]')) goMenu();
+  });
+  $("#res-again").addEventListener("click", () => { if (restart) restart(); });
+}
+
+/* =====================================================================
+   VOICE AND SPEED
+   ===================================================================== */
+
+const VOICE_SAMPLE = "Good evening. This is how I will read your questions. In which city was Handel's Messiah first performed, in seventeen forty-two?";
+
+function updateVoiceSummary() {
+  const target = document.getElementById("voice-summary");
+  if (!target) return;
+  const speed = (SPEEDS.find(s => s.id === Settings.speed) || SPEEDS[1]).label.toLowerCase();
+  target.textContent = Voice.voice ? `${Voice.describe(Voice.voice).name}, ${speed}` : `Automatic, ${speed}`;
+}
+
+function openVoiceScreen() {
+  Voice.load();
+  renderVoiceScreen();
+  show("voice", "#voice-title");
+  narrate("Voice and speed. Choose a voice to hear it.");
+}
+
+function renderVoiceScreen() {
+  const speedBox = $("#speed-options");
+  speedBox.textContent = "";
+  for (const s of SPEEDS) {
+    const b = el("button", "btn-secondary choice", s.label);
+    b.setAttribute("aria-pressed", String(Settings.speed === s.id));
+    b.addEventListener("click", () => {
+      Settings.speed = s.id; Store.set("speed", s.id);
+      renderVoiceScreen(); updateVoiceSummary();
+      Voice.speak(`${s.label} speed. ${VOICE_SAMPLE}`);
+    });
+    speedBox.append(b);
+  }
+
+  const list = $("#voice-list");
+  list.textContent = "";
+  $("#voice-empty").hidden = Voice.list.length > 0;
+  for (const v of Voice.list) {
+    const d = Voice.describe(v);
+    const selected = Voice.voice && v.voiceURI === Voice.voice.voiceURI;
+    const b = el("button", "btn-secondary choice");
+    b.append(el("span", null, d.name), el("span", "v-meta", `${d.accent} · ${d.quality}`));
+    if (selected) b.append(el("span", "v-sel", "Selected"));
+    b.setAttribute("aria-pressed", String(!!selected));
+    b.setAttribute("aria-label", `${d.name}, ${d.accent}, ${d.quality} quality`);
+    b.addEventListener("click", () => {
+      Voice.voice = v;
+      Settings.voiceURI = v.voiceURI; Store.set("voiceURI", v.voiceURI);
+      renderVoiceScreen(); updateVoiceSummary();
+      Voice.speak(VOICE_SAMPLE, v);
+    });
+    list.append(b);
+  }
+}
+
+/* =====================================================================
+   GAME: THE TIMELINE
+   VoiceOver: each event carries an invisible native slider, so a one-finger
+   swipe up or down on the event moves it. Without VoiceOver: tap to select,
+   swipe up/down to move, swipe left/right to change selection.
+   ===================================================================== */
+
+const TL = { rounds: [], i: 0, order: [], sel: 0, score: 0, perfect: 0, phase: "arranging", reveal: [], slots: [] };
+const TL_ROUNDS = 10, TL_PERFECT_BONUS = 2, TL_MAX = 4 + TL_PERFECT_BONUS;
+
+function buildTimelineSlots() {
+  const ol = $("#tl-slots");
+  for (let idx = 0; idx < 4; idx++) {
+    const li = el("li", "slot");
+    li.dataset.index = String(idx);
+    const num = el("span", "slot-num"); num.setAttribute("aria-hidden", "true");
+    const body = el("span", "slot-body"); body.setAttribute("aria-hidden", "true");
+    const date = el("span", "slot-date"), text = el("span", "slot-text"), verdict = el("span", "slot-verdict");
+    body.append(date, text, verdict);
+    const adjust = el("input", "slot-adjust");
+    Object.assign(adjust, { type: "range", min: "1", max: "4", step: "1", id: "tl-adjust-" + idx });
+    adjust.setAttribute("aria-describedby", "tl-adjust-hint");
+    const sr = el("span", "sr-only");
+    li.append(num, body, adjust, sr);
+    ol.append(li);
+    TL.slots.push({ li, num, date, text, verdict, adjust, sr });
+
+    // VoiceOver swipe up/down (or keyboard arrows) changes the slider's value.
+    adjust.addEventListener("input", () => {
+      if (TL.phase !== "arranging") return;
+      const newPos = 5 - Number(adjust.value);
+      const delta = newPos - (idx + 1);
+      if (delta) moveEvent(idx, delta, true);
+    });
+  }
+
+  // Touch gestures for use without VoiceOver (VoiceOver consumes these itself).
+  let start = null;
+  ol.addEventListener("touchstart", e => {
+    const t = e.changedTouches[0];
+    start = { x: t.clientX, y: t.clientY, slot: e.target.closest(".slot") };
+  }, { passive: true });
+  ol.addEventListener("touchend", e => {
+    if (!start || TL.phase !== "arranging") { start = null; return; }
+    const t = e.changedTouches[0];
+    const dx = t.clientX - start.x, dy = t.clientY - start.y;
+    const ax = Math.abs(dx), ay = Math.abs(dy);
+    if (ax < 14 && ay < 14) {
+      if (start.slot) { e.preventDefault(); selectSlot(Number(start.slot.dataset.index)); }
+    } else if (ay > ax && ay >= 45) {
+      e.preventDefault(); moveEvent(TL.sel, dy < 0 ? -1 : 1, false);
+    } else if (ax >= 45) {
+      e.preventDefault(); changeSelection(dx > 0 ? 1 : -1);
+    }
+    start = null;
+  }, { passive: false });
+  ol.addEventListener("click", e => {
+    const slot = e.target.closest(".slot");
+    if (slot && TL.phase === "arranging") selectSlot(Number(slot.dataset.index));
+  });
+
+  $("#tl-primary").addEventListener("click", () => {
+    if (TL.phase === "arranging") submitTimeline();
+    else nextTimeline();
+  });
+}
+
+const spokenOrder = () => TL.order.map((ev, i) => `${ordinal(i + 1)}, ${ev.text}`).join("; ");
+
+async function startTimeline() {
+  try {
+    TL.rounds = await deal("timeline", TL_ROUNDS);
+  } catch (err) { showError(err, startTimeline); return; }
+  Object.assign(TL, { i: 0, score: 0, perfect: 0 });
+  show("timeline");
+  beginTimelineRound();
+}
+
+function beginTimelineRound() {
+  const round = TL.rounds[TL.i];
+  const correctIds = round.events.slice().sort((a, b) => chronoKey(a) - chronoKey(b)).map(e => e.id).join();
+  let order = shuffle(round.events);
+  while (order.map(e => e.id).join() === correctIds) order = shuffle(round.events);
+  Object.assign(TL, { order, sel: 0, phase: "arranging", reveal: [] });
+  $("#tl-result").hidden = true;
+  renderTimeline();
+  requestAnimationFrame(() => $("#tl-prompt").focus());
+  narrate(`Challenge ${TL.i + 1} of ${TL.rounds.length}. ${round.prompt} Arrange from earliest to latest. The current order is: ${spokenOrder()}.`);
+}
+
+function renderTimeline() {
+  const round = TL.rounds[TL.i];
+  const category = CATEGORY_NAMES[round.category] || "General culture";
+  $("#tl-progress").textContent = `Challenge ${TL.i + 1} of ${TL.rounds.length} · Score ${TL.score}`;
+  const prompt = $("#tl-prompt");
+  prompt.textContent = "";
+  prompt.append(el("span", "sr-only", `Challenge ${TL.i + 1} of ${TL.rounds.length}. ${category}. `), round.prompt,
+                el("span", "sr-only", " Arrange from earliest, at the top, to latest, at the bottom. Swipe right to reach the events."));
+
+  TL.slots.forEach((s, idx) => {
+    s.li.classList.remove("good", "bad", "revealed", "is-selected");
+    if (TL.phase === "arranging") {
+      const ev = TL.order[idx];
+      s.num.textContent = String(idx + 1);
+      s.date.hidden = true; s.verdict.hidden = true;
+      s.text.textContent = ev.text;
+      s.adjust.hidden = false;
+      s.adjust.value = String(5 - (idx + 1));
+      s.adjust.setAttribute("aria-label", ev.text);
+      s.adjust.setAttribute("aria-valuetext", `Position ${idx + 1} of 4`);
+      s.sr.textContent = "";
+      s.li.classList.toggle("is-selected", idx === TL.sel);
+    } else {
+      const row = TL.reveal[idx];
+      const verdict = row.ok ? "Correct" : `You placed it ${ordinal(row.yours)}`;
+      s.num.textContent = String(idx + 1);
+      s.date.hidden = false; s.verdict.hidden = false;
+      s.date.textContent = row.ev.dateLabel;
+      s.text.textContent = row.ev.text;
+      s.verdict.textContent = verdict;
+      s.adjust.hidden = true;
+      s.sr.textContent = `${cap(ordinal(idx + 1))}: ${row.ev.dateLabel}, ${row.ev.text}. ${verdict}.`;
+      s.li.classList.add("revealed", row.ok ? "good" : "bad");
+    }
+  });
+
+  const last = TL.i >= TL.rounds.length - 1;
+  $("#tl-primary").textContent = TL.phase === "arranging" ? "Submit order" : (last ? "See results" : "Next challenge");
+}
+
+function selectSlot(idx) {
+  TL.sel = idx;
+  renderTimeline();
+  Sound.tick();
+  announce(`Selected: ${TL.order[idx].text}, ${ordinal(idx + 1)}. Swipe up or down to move it.`);
+}
+
+function changeSelection(step) {
+  const target = TL.sel + step;
+  if (target < 0 || target > 3) {
+    Sound.blocked();
+    announce(step > 0 ? "That was the last event." : "That was the first event.");
+    return;
+  }
+  TL.sel = target;
+  renderTimeline();
+  Sound.tick();
+  announce(`${TL.order[target].text}, ${ordinal(target + 1)}.`);
+}
+
+function moveEvent(idx, delta, fromAssistive) {
+  const ev = TL.order[idx];
+  const target = Math.min(3, Math.max(0, idx + delta));
+  if (target === idx) {
+    Sound.blocked();
+    announce(delta < 0 ? `${ev.text} is already first.` : `${ev.text} is already last.`);
+    return;
+  }
+  TL.order.splice(idx, 1);
+  TL.order.splice(target, 0, ev);
+  TL.sel = target;
+  renderTimeline();
+  Sound.move();
+  // Keep VoiceOver on the event she is carrying, then queue the full new order.
+  if (fromAssistive) TL.slots[target].adjust.focus();
+  announce(`${ev.text}, now ${ordinal(target + 1)}. New order: ${spokenOrder()}.`);
+}
+
+function submitTimeline() {
+  const round = TL.rounds[TL.i];
+  const correct = round.events.slice().sort((a, b) => chronoKey(a) - chronoKey(b));
+  TL.reveal = correct.map((ev, p) => {
+    const yours = TL.order.findIndex(e => e.id === ev.id) + 1;
+    return { ev, pos: p + 1, yours, ok: yours === p + 1 };
+  });
+  const hits = TL.reveal.filter(r => r.ok).length;
+  TL.score += hits + (hits === 4 ? TL_PERFECT_BONUS : 0);
+  if (hits === 4) TL.perfect++;
+  TL.phase = "revealed";
+  History.mark("timeline", round.id);
+  renderTimeline();
+
+  const verdict = hits === 4 ? "Perfect chronology. Six points."
+    : hits === 0 ? "None in the right place."
+    : hits === 1 ? "One event in the right place."
+    : `${cap(numWord(hits))} of four in the right place.`;
+  const truth = TL.reveal.map(r => `${r.ev.dateLabel}, ${r.ev.text}`).join("; ");
+  const box = $("#tl-result");
+  box.textContent = "";
+  box.append(el("p", "verdict " + (hits === 4 ? "good" : "bad"), verdict),
+             el("p", "sr-only", `The true order: ${truth}.`),
+             el("p", null, round.explanation || ""));
+  box.hidden = false;
+  hits === 4 ? Sound.good() : Sound.bad();
+  requestAnimationFrame(() => box.focus());
+  narrate(`${verdict} The true order: ${truth}. ${round.explanation || ""}`);
+}
+
+function nextTimeline() {
+  if (TL.i >= TL.rounds.length - 1) {
+    const max = TL.rounds.length * TL_MAX;
+    const perfect = TL.perfect === 1 ? "one perfect round" : `${numWord(TL.perfect)} perfect rounds`;
+    Sound.good();
+    showResults("Session complete", `You scored ${TL.score} of a possible ${max}, with ${perfect}.`, startTimeline);
+    return;
+  }
+  TL.i++;
+  Sound.tick();
+  beginTimelineRound();
+}
+
+/* =====================================================================
+   GAMES: CONNECTIONS, WHO AM I?, SURVIVAL TRIVIA (shared engine)
+   ===================================================================== */
+
+const CH = { game: null, items: [], i: 0, score: 0, lives: 3, clues: 1, answered: false, options: [] };
+const CH_COUNTS = { connections: 10, who_am_i: 8, trivia: 40 };
+
+async function startChoice(game) {
+  try {
+    CH.items = await deal(game, CH_COUNTS[game]);
+  } catch (err) { showError(err, () => startChoice(game)); return; }
+  Object.assign(CH, { game, i: 0, score: 0, lives: 3 });
+  show("choice");
+  beginChoice();
+}
+
+function choiceProgress() {
+  const g = CH.game;
+  if (g === "trivia") {
+    const lives = CH.lives === 1 ? "1 life" : `${CH.lives} lives`;
+    return `Question ${CH.i + 1} · Score ${CH.score} · ${lives}`;
+  }
+  const noun = g === "connections" ? "Puzzle" : "Figure";
+  return `${noun} ${CH.i + 1} of ${CH.items.length} · Score ${CH.score}`;
+}
+
+function beginChoice() {
+  const it = CH.items[CH.i];
+  Object.assign(CH, { clues: 1, answered: false });
+  CH.options = shuffle(it.options.map((text, i) => ({ text, correct: i === it.correctIndex })));
+  $("#ch-progress").textContent = choiceProgress();
+  $("#ch-result").hidden = true;
+  $("#ch-next").hidden = true;
+
+  const prompt = $("#ch-prompt"), terms = $("#ch-terms");
+  prompt.textContent = ""; terms.textContent = "";
+  const category = CATEGORY_NAMES[it.category] || "General culture";
+  let spoken;
+
+  if (CH.game === "connections") {
+    prompt.append(el("span", "sr-only", `Puzzle ${CH.i + 1} of ${CH.items.length}. ${category}. `), "What connects these four?");
+    terms.className = "terms";
+    it.terms.forEach(t => terms.append(el("li", null, t)));
+    spoken = `What connects these four? ${it.terms.join("; ")}.`;
+  } else if (CH.game === "who_am_i") {
+    prompt.append(el("span", "sr-only", `Figure ${CH.i + 1} of ${CH.items.length}. ${category}. `), "Who am I?");
+    terms.className = "terms clues";
+    appendClue(0);
+    spoken = `Who am I? First clue: ${it.clues[0]}`;
+  } else {
+    prompt.append(el("span", "sr-only", `Question ${CH.i + 1}. ${category}. `), it.question);
+    terms.className = "terms";
+    spoken = it.question;
+  }
+  terms.hidden = terms.children.length === 0;
+  updateClueButton();
+
+  const box = $("#ch-options");
+  box.textContent = "";
+  CH.options.forEach((opt, i) => {
+    const b = el("button", "btn-secondary option", opt.text);
+    b.addEventListener("click", () => answerChoice(i, b));
+    box.append(b);
+  });
+  requestAnimationFrame(() => prompt.focus());
+  narrate(spoken + " The answers are: " + CH.options.map(o => o.text).join("; ") + ".");
+}
+
+function appendClue(index) {
+  const it = CH.items[CH.i];
+  const li = el("li");
+  li.tabIndex = -1;
+  li.append(el("span", "clue-n", `Clue ${index + 1} of ${it.clues.length}`), it.clues[index]);
+  $("#ch-terms").append(li);
+  return li;
+}
+
+function updateClueButton() {
+  const btn = $("#ch-clue");
+  if (CH.game !== "who_am_i" || CH.answered) { btn.hidden = true; return; }
+  const total = CH.items[CH.i].clues.length;
+  btn.hidden = CH.clues >= total;
+  btn.textContent = `Reveal clue ${CH.clues + 1} of ${total}`;
+}
+
+function revealClue() {
+  const it = CH.items[CH.i];
+  if (CH.answered || CH.clues >= it.clues.length) return;
+  const li = appendClue(CH.clues);
+  CH.clues++;
+  Sound.tick();
+  updateClueButton();
+  requestAnimationFrame(() => li.focus());
+  narrate(`Clue ${CH.clues}: ${it.clues[CH.clues - 1]}`);
+}
+
+function answerChoice(index, button) {
+  if (CH.answered) return;
+  CH.answered = true;
+  const it = CH.items[CH.i];
+  const chosen = CH.options[index];
+  const right = CH.options.find(o => o.correct);
+  let points = 0;
+  if (chosen.correct) {
+    points = CH.game === "who_am_i" ? it.clues.length - CH.clues + 1 : 1;
+    CH.score += points;
+  } else if (CH.game === "trivia") {
+    CH.lives--;
+  }
+  History.mark(CH.game, it.id);
+
+  [...$("#ch-options").children].forEach((b, i) => {
+    b.setAttribute("aria-disabled", "true");
+    if (CH.options[i].correct) { b.classList.add("good"); b.setAttribute("aria-label", `${CH.options[i].text}. Correct answer.`); }
+    else if (i === index) { b.classList.add("bad"); b.setAttribute("aria-label", `${CH.options[i].text}. Your answer.`); }
+  });
+  updateClueButton();
+  $("#ch-progress").textContent = choiceProgress();
+
+  let verdict;
+  if (chosen.correct) {
+    verdict = CH.game === "who_am_i" ? `Correct, after ${numWord(CH.clues)} ${CH.clues === 1 ? "clue" : "clues"}. ${cap(numWord(points))} ${points === 1 ? "point" : "points"}.` : "Correct.";
+  } else {
+    verdict = `Not quite. The answer is ${right.text}.`;
+    if (CH.game === "trivia") verdict += CH.lives > 0 ? ` ${cap(numWord(CH.lives))} ${CH.lives === 1 ? "life" : "lives"} left.` : " No lives left.";
+  }
+  const box = $("#ch-result");
+  box.textContent = "";
+  box.append(el("p", "verdict " + (chosen.correct ? "good" : "bad"), verdict), el("p", null, it.explanation || ""));
+  box.hidden = false;
+  chosen.correct ? Sound.good() : Sound.bad();
+
+  const over = (CH.game === "trivia" && CH.lives <= 0) || CH.i >= CH.items.length - 1;
+  const next = $("#ch-next");
+  next.textContent = over ? "See results" : "Next";
+  next.hidden = false;
+  requestAnimationFrame(() => box.focus());
+  narrate(`${verdict} ${it.explanation || ""}`);
+}
+
+function nextChoice() {
+  const over = (CH.game === "trivia" && CH.lives <= 0) || CH.i >= CH.items.length - 1;
+  if (!over) { CH.i++; Sound.tick(); beginChoice(); return; }
+  const g = CH.game, again = () => startChoice(g);
+  Sound.good();
+  if (g === "trivia") {
+    const n = CH.score;
+    showResults(CH.lives <= 0 ? "The round is over" : "You survived every question",
+      `You answered ${n} ${n === 1 ? "question" : "questions"} correctly.`, again);
+  } else if (g === "who_am_i") {
+    const max = CH.items.reduce((s, it) => s + it.clues.length, 0);
+    showResults("Session complete", `You scored ${CH.score} of a possible ${max}. Fewer clues earn more points.`, again);
+  } else {
+    showResults("Session complete", `You found ${CH.score} of ${CH.items.length} connections.`, again);
+  }
+}
+
+/* =====================================================================
+   GAME: AUDITORY MEMORY
+   ===================================================================== */
+
+const MM = { sets: [], i: 0, tiles: [], open: [], moves: 0, totalMoves: 0, totalPairs: 0, busy: false };
+const MM_SETS = 3;
+
+async function startMemory() {
+  try {
+    MM.sets = await deal("memory", MM_SETS);
+  } catch (err) { showError(err, startMemory); return; }
+  Object.assign(MM, { i: 0, totalMoves: 0, totalPairs: 0 });
+  show("memory");
+  beginMemory();
+}
+
+function beginMemory() {
+  const set = MM.sets[MM.i];
+  const tiles = [];
+  set.pairs.forEach((p, pairId) => {
+    tiles.push({ text: p.a.spoken, pairId, state: "hidden" });
+    tiles.push({ text: p.b.spoken, pairId, state: "hidden" });
+  });
+  Object.assign(MM, { tiles: shuffle(tiles), open: [], moves: 0, busy: false });
+  $("#mm-result").hidden = true;
+  $("#mm-next").hidden = true;
+  const prompt = $("#mm-prompt");
+  prompt.textContent = "";
+  prompt.append(el("span", "sr-only", `Set ${MM.i + 1} of ${MM.sets.length}. `), set.theme);
+  $("#mm-instruction").textContent =
+    `${set.instructions} There are ${MM.tiles.length} tiles. Double-tap a tile to hear it, then find its partner.`;
+
+  const grid = $("#mm-grid");
+  grid.textContent = "";
+  MM.tiles.forEach((t, i) => {
+    const b = el("button", "tile");
+    b.addEventListener("click", () => turnTile(i));
+    grid.append(b);
+  });
+  renderMemory();
+  requestAnimationFrame(() => prompt.focus());
+  narrate(`${set.theme}. ${$("#mm-instruction").textContent}`);
+}
+
+function renderMemory() {
+  const found = MM.tiles.filter(t => t.state === "matched").length / 2;
+  $("#mm-progress").textContent = `Set ${MM.i + 1} of ${MM.sets.length} · Pairs ${found} of ${MM.tiles.length / 2} · Attempts ${MM.moves}`;
+  [...$("#mm-grid").children].forEach((b, i) => {
+    const t = MM.tiles[i];
+    b.className = "tile" + (t.state === "open" ? " open" : t.state === "matched" ? " matched" : "");
+    b.textContent = "";
+    if (t.state === "hidden") {
+      b.append(el("span", "tile-n", String(i + 1)));
+      b.setAttribute("aria-label", `Tile ${i + 1}, hidden`);
+    } else {
+      b.append(t.text);
+      b.setAttribute("aria-label", `Tile ${i + 1}: ${t.text}${t.state === "matched" ? ", matched" : ""}`);
+    }
+  });
+}
+
+function turnTile(i) {
+  const t = MM.tiles[i];
+  if (t.state === "matched") { announce(`${t.text}, already matched.`); return; }
+  if (MM.busy || t.state === "open") { announce(t.text); return; }
+  t.state = "open";
+  MM.open.push(i);
+  Sound.tick();
+
+  if (MM.open.length === 1) {
+    renderMemory();
+    announce(t.text, true);
+    return;
+  }
+  MM.moves++;
+  const [a, b] = MM.open.map(k => MM.tiles[k]);
+  if (a.pairId === b.pairId) {
+    a.state = b.state = "matched";
+    MM.open = [];
+    renderMemory();
+    Sound.good();
+    announce(`${t.text}. A match: ${a.text} and ${b.text}.`, true);
+    if (MM.tiles.every(x => x.state === "matched")) setTimeout(finishMemorySet, 1400);
+  } else {
+    MM.busy = true;
+    renderMemory();
+    Sound.bad();
+    announce(`${t.text}. Not a match.`, true);
+    setTimeout(() => {
+      a.state = b.state = "hidden";
+      MM.open = [];
+      MM.busy = false;
+      renderMemory();
+    }, 2200);
+  }
+}
+
+function finishMemorySet() {
+  const set = MM.sets[MM.i];
+  const pairs = MM.tiles.length / 2;
+  MM.totalMoves += MM.moves;
+  MM.totalPairs += pairs;
+  History.mark("memory", set.id);
+  const box = $("#mm-result");
+  box.textContent = "";
+  const verdict = `All ${numWord(pairs)} pairs found in ${MM.moves} attempts. The minimum is ${pairs}.`;
+  box.append(el("p", "verdict good", verdict));
+  if (set.explanation) box.append(el("p", null, set.explanation));
+  box.hidden = false;
+  const last = MM.i >= MM.sets.length - 1;
+  $("#mm-next").textContent = last ? "See results" : "Next set";
+  $("#mm-next").hidden = false;
+  requestAnimationFrame(() => box.focus());
+  narrate(verdict);
+}
+
+function nextMemory() {
+  if (MM.i < MM.sets.length - 1) { MM.i++; Sound.tick(); beginMemory(); return; }
+  Sound.good();
+  showResults("Session complete",
+    `You completed ${numWord(MM.sets.length)} ${MM.sets.length === 1 ? "set" : "sets"} in ${MM.totalMoves} attempts. The minimum possible was ${MM.totalPairs}.`,
+    startMemory);
+}
+
+/* =====================================================================
+   START
+   ===================================================================== */
+
+const START = {
+  timeline: startTimeline,
+  connections: () => startChoice("connections"),
+  who_am_i: () => startChoice("who_am_i"),
+  trivia: () => startChoice("trivia"),
+  memory: startMemory
+};
+
+buildMenu();
+buildTimelineSlots();
+$("#ch-clue").addEventListener("click", revealClue);
+$("#ch-next").addEventListener("click", nextChoice);
+$("#mm-next").addEventListener("click", nextMemory);
+</script>
+
+</body>
+</html>

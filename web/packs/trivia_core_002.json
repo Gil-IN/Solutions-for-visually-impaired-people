@@ -1,0 +1,3759 @@
+{
+  "schemaVersion": 1,
+  "packId": "trivia-core-002",
+  "game": "trivia",
+  "title": "Core Pack 2",
+  "language": "en",
+  "items": [
+    {
+      "id": "tr-visual_arts-1001",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Which Dutch painter created The Night Watch, depicting the militia company of Captain Frans Banninck Cocq?",
+      "options": [
+        "Frans Hals",
+        "Johannes Vermeer",
+        "Jan Steen",
+        "Rembrandt van Rijn"
+      ],
+      "correctIndex": 3,
+      "explanation": "Completed in 1642, the huge canvas hangs in the Rijksmuseum in Amsterdam. Its popular name arose only later, when darkened varnish made the daylight scene look nocturnal.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1002",
+      "category": "visual_arts",
+      "difficulty": 1,
+      "question": "Who painted the ceiling of the Sistine Chapel between 1508 and 1512?",
+      "options": [
+        "Pietro Perugino",
+        "Michelangelo",
+        "Raphael",
+        "Sandro Botticelli"
+      ],
+      "correctIndex": 1,
+      "explanation": "Michelangelo considered himself a sculptor first and accepted the commission from Pope Julius the Second reluctantly.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1003",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "In which city can Velázquez's Las Meninas be seen?",
+      "options": [
+        "Vienna",
+        "Paris",
+        "Seville",
+        "Madrid"
+      ],
+      "correctIndex": 3,
+      "explanation": "The painting hangs in the Prado. Velázquez includes himself at his easel, and the king and queen appear only as a reflection in a mirror.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1004",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Which movement did André Breton define in a manifesto of 1924?",
+      "options": [
+        "Cubism",
+        "Surrealism",
+        "Dada",
+        "Futurism"
+      ],
+      "correctIndex": 1,
+      "explanation": "Breton described Surrealism as pure psychic automatism, drawing on Freud's ideas about dreams and the unconscious.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1005",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Who painted the triptych known as The Garden of Earthly Delights?",
+      "options": [
+        "Hieronymus Bosch",
+        "Rogier van der Weyden",
+        "Pieter Bruegel the Elder",
+        "Jan van Eyck"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bosch painted it around the turn of the sixteenth century; it passed to Philip the Second of Spain and is now in the Prado.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1006",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "The Ghent Altarpiece, completed in 1432, is attributed to which painters?",
+      "options": [
+        "The Limbourg brothers",
+        "Giovanni and Gentile Bellini",
+        "Hubert and Jan van Eyck",
+        "Hans Memling and Robert Campin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Also called the Adoration of the Mystic Lamb, it remains in Saint Bavo's Cathedral in Ghent and is among the most stolen artworks in history.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1007",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Which Japanese artist created The Great Wave off Kanagawa?",
+      "options": [
+        "Ogata Kōrin",
+        "Katsushika Hokusai",
+        "Utagawa Hiroshige",
+        "Kitagawa Utamaro"
+      ],
+      "correctIndex": 1,
+      "explanation": "The woodblock print belongs to the series Thirty-six Views of Mount Fuji, made when Hokusai was about seventy.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1008",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which Mexican muralist painted the Detroit Industry murals?",
+      "options": [
+        "David Alfaro Siqueiros",
+        "José Clemente Orozco",
+        "Diego Rivera",
+        "Rufino Tamayo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Rivera painted the twenty-seven panels at the Detroit Institute of Arts in 1932 and 1933, commissioned with support from Edsel Ford.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1009",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which painter founded Suprematism, exemplified by his Black Square?",
+      "options": [
+        "El Lissitzky",
+        "Kazimir Malevich",
+        "Wassily Kandinsky",
+        "Alexander Rodchenko"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malevich first exhibited the Black Square in 1915, hung high in a corner of the room, the place traditionally reserved for an icon in a Russian home.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1010",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "What is the name for the dramatic, almost theatrical contrast of deep shadow and light associated with Caravaggio?",
+      "options": [
+        "Tenebrism",
+        "Pointillism",
+        "Sfumato",
+        "Grisaille"
+      ],
+      "correctIndex": 0,
+      "explanation": "The term comes from the Italian tenebroso, meaning dark. Sfumato, by contrast, is Leonardo's soft, smoky blending of tones.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1011",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which sculptor created The Ecstasy of Saint Teresa in the church of Santa Maria della Vittoria in Rome?",
+      "options": [
+        "Alessandro Algardi",
+        "Francesco Borromini",
+        "Gian Lorenzo Bernini",
+        "Antonio Canova"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bernini staged the sculpture like a theatre scene, even carving members of the Cornaro family watching from boxes at the sides.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1012",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Who painted Liberty Leading the People, commemorating the July Revolution of 1830?",
+      "options": [
+        "Gustave Courbet",
+        "Théodore Géricault",
+        "Eugène Delacroix",
+        "Jacques-Louis David"
+      ],
+      "correctIndex": 2,
+      "explanation": "The French state bought the painting but soon hid it away as too inflammatory. It is now one of the Louvre's most famous works.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1013",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Which painter signed The Arnolfini Portrait with the words that he was here, in 1434?",
+      "options": [
+        "Jan van Eyck",
+        "Petrus Christus",
+        "Hans Memling",
+        "Robert Campin"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Latin inscription on the back wall, above the convex mirror, has fuelled centuries of debate about whether the painting records a marriage.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1014",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Which painting by Théodore Géricault depicts survivors of a French naval wreck of 1816?",
+      "options": [
+        "The Raft of the Medusa",
+        "The Third of May 1808",
+        "The Death of Marat",
+        "The Oath of the Horatii"
+      ],
+      "correctIndex": 0,
+      "explanation": "Géricault interviewed survivors and studied corpses in a hospital morgue to achieve the painting's harrowing realism.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1015",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Goya's The Third of May 1808 commemorates Spanish resistance to which army?",
+      "options": [
+        "The Portuguese army",
+        "The Austrian army",
+        "The French army of Napoleon",
+        "The British army"
+      ],
+      "correctIndex": 2,
+      "explanation": "Painted in 1814, it shows French soldiers executing Madrid civilians, and is often called the first great modern painting of war.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1016",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "The Bayeux Tapestry is technically misnamed. What is it really?",
+      "options": [
+        "A painted scroll",
+        "An embroidery",
+        "A fresco",
+        "A woven carpet"
+      ],
+      "correctIndex": 1,
+      "explanation": "It is wool stitched onto linen, about seventy metres long, telling the story of the Norman conquest of England in 1066.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1017",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "question": "Who painted The Hay Wain, exhibited in 1821?",
+      "options": [
+        "Thomas Gainsborough",
+        "John Constable",
+        "John Crome",
+        "William Turner"
+      ],
+      "correctIndex": 1,
+      "explanation": "The painting made a great impression in Paris when shown at the Salon of 1824, and influenced the French landscape painters of the Barbizon school.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1018",
+      "category": "visual_arts",
+      "difficulty": 1,
+      "question": "Which Viennese artist painted The Kiss during his so-called Golden Period?",
+      "options": [
+        "Koloman Moser",
+        "Oskar Kokoschka",
+        "Egon Schiele",
+        "Gustav Klimt"
+      ],
+      "correctIndex": 3,
+      "explanation": "Klimt used real gold leaf, a technique he may have admired in the Byzantine mosaics of Ravenna.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1019",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which Dutch painter's View of Delft did Proust call the most beautiful painting in the world?",
+      "options": [
+        "Carel Fabritius",
+        "Jacob van Ruisdael",
+        "Pieter de Hooch",
+        "Johannes Vermeer"
+      ],
+      "correctIndex": 3,
+      "explanation": "In Proust's novel the writer Bergotte dies while contemplating a little patch of yellow wall in the painting.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1020",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "question": "Which Renaissance painter's Pala Montefeltro shows an ostrich egg hanging above the Virgin?",
+      "options": [
+        "Andrea Mantegna",
+        "Paolo Uccello",
+        "Fra Angelico",
+        "Piero della Francesca"
+      ],
+      "correctIndex": 3,
+      "explanation": "The altarpiece, now in the Brera in Milan, includes Federico da Montefeltro kneeling in armour. The egg is often read as a symbol of the virgin birth.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1021",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which painter's Bar at the Folies-Bergère shows a barmaid reflected in a mirror behind her?",
+      "options": [
+        "Henri de Toulouse-Lautrec",
+        "Pierre-Auguste Renoir",
+        "Edgar Degas",
+        "Édouard Manet"
+      ],
+      "correctIndex": 3,
+      "explanation": "It was Manet's last major work, completed in 1882, and the reflection famously does not quite match the scene.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1022",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "question": "Which German painter of the Romantic era created The Monk by the Sea?",
+      "options": [
+        "Philipp Otto Runge",
+        "Carl Spitzweg",
+        "Caspar David Friedrich",
+        "Adolph Menzel"
+      ],
+      "correctIndex": 2,
+      "explanation": "The vast, almost empty canvas of 1810 was bought by the King of Prussia after the young crown prince asked for it.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-visual_arts-1023",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which Russian artist painted Barge Haulers on the Volga?",
+      "options": [
+        "Ilya Repin",
+        "Ivan Shishkin",
+        "Vasily Surikov",
+        "Isaac Levitan"
+      ],
+      "correctIndex": 0,
+      "explanation": "Repin painted it between 1870 and 1873, and it became an emblem of the Peredvizhniki, the Wanderers, who sought to show the realities of Russian life.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1001",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which composer's ballet The Rite of Spring provoked uproar at its Paris premiere in 1913?",
+      "options": [
+        "Claude Debussy",
+        "Maurice Ravel",
+        "Sergei Prokofiev",
+        "Igor Stravinsky"
+      ],
+      "correctIndex": 3,
+      "explanation": "The choreography by Nijinsky, with its stamping, inward-turned dancers, offended the audience as much as the music.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1002",
+      "category": "music",
+      "difficulty": 2,
+      "question": "How many symphonies did Johannes Brahms complete?",
+      "options": [
+        "Four",
+        "Two",
+        "Nine",
+        "Six"
+      ],
+      "correctIndex": 0,
+      "explanation": "Brahms took some twenty years over his First Symphony, feeling the shadow of Beethoven behind him.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1003",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which opera by Georges Bizet is set in Seville?",
+      "options": [
+        "Djamileh",
+        "The Fair Maid of Perth",
+        "The Pearl Fishers",
+        "Carmen"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bizet died three months after the premiere of 1875, never knowing it would become one of the most performed operas in the world.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1004",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which composer wrote the song cycle Winterreise?",
+      "options": [
+        "Hugo Wolf",
+        "Robert Schumann",
+        "Franz Schubert",
+        "Felix Mendelssohn"
+      ],
+      "correctIndex": 2,
+      "explanation": "The twenty-four songs set poems by Wilhelm Müller. Schubert completed them in 1827, the year before his death.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1005",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which Russian composer wrote Pictures at an Exhibition, later orchestrated by Ravel?",
+      "options": [
+        "Mily Balakirev",
+        "Nikolai Rimsky-Korsakov",
+        "Modest Mussorgsky",
+        "Alexander Borodin"
+      ],
+      "correctIndex": 2,
+      "explanation": "The piano suite of 1874 was inspired by a memorial exhibition of drawings by Mussorgsky's friend Viktor Hartmann.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1006",
+      "category": "music",
+      "difficulty": 3,
+      "question": "Which composer's Eighth Symphony is nicknamed the Symphony of a Thousand?",
+      "options": [
+        "Anton Bruckner",
+        "Richard Strauss",
+        "Hector Berlioz",
+        "Gustav Mahler"
+      ],
+      "correctIndex": 3,
+      "explanation": "At its Munich premiere in 1910, conducted by Mahler himself, the performers did indeed number over a thousand.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1007",
+      "category": "music",
+      "difficulty": 3,
+      "question": "In which city was Handel's Messiah first performed, in 1742?",
+      "options": [
+        "Halle",
+        "Hamburg",
+        "London",
+        "Dublin"
+      ],
+      "correctIndex": 3,
+      "explanation": "The premiere was a charity performance; ladies were asked not to wear hoops in their skirts so that more listeners could fit in.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1008",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which Czech composer wrote the New World Symphony while living in the United States?",
+      "options": [
+        "Antonín Dvořák",
+        "Leoš Janáček",
+        "Bedřich Smetana",
+        "Bohuslav Martinů"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dvořák directed the National Conservatory in New York from 1892, and the symphony premiered at Carnegie Hall in 1893.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1009",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which Finnish composer wrote Finlandia?",
+      "options": [
+        "Edvard Grieg",
+        "Carl Nielsen",
+        "Jean Sibelius",
+        "Uuno Klami"
+      ],
+      "correctIndex": 2,
+      "explanation": "Written in 1899 as a protest against Russian censorship, it was sometimes performed under other names to escape the censors.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1010",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Who composed the opera Peter Grimes, first performed in 1945?",
+      "options": [
+        "William Walton",
+        "Michael Tippett",
+        "Ralph Vaughan Williams",
+        "Benjamin Britten"
+      ],
+      "correctIndex": 3,
+      "explanation": "The opera, based on a poem by George Crabbe, is set in a fishing village on the coast of Suffolk, where Britten lived.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1011",
+      "category": "music",
+      "difficulty": 2,
+      "question": "The Trout Quintet is by which composer?",
+      "options": [
+        "Franz Schubert",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Joseph Haydn"
+      ],
+      "correctIndex": 0,
+      "explanation": "Its fourth movement is a set of variations on Schubert's own song Die Forelle, the trout.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1012",
+      "category": "music",
+      "difficulty": 1,
+      "question": "In which city did Mozart die in 1791?",
+      "options": [
+        "Prague",
+        "Salzburg",
+        "Vienna",
+        "Munich"
+      ],
+      "correctIndex": 2,
+      "explanation": "He was buried in a common grave in the Saint Marx cemetery, as was usual for people of his class at the time.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1013",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which composer's Boléro is built on a single, slowly mounting crescendo over an unchanging rhythm?",
+      "options": [
+        "Maurice Ravel",
+        "Emmanuel Chabrier",
+        "Claude Debussy",
+        "Erik Satie"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ravel himself described it as an experiment, a piece consisting wholly of orchestral tissue without music.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1014",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which composer wrote the opera Eugene Onegin, after Pushkin's novel in verse?",
+      "options": [
+        "Pyotr Ilyich Tchaikovsky",
+        "Mikhail Glinka",
+        "Sergei Rachmaninoff",
+        "Modest Mussorgsky"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tchaikovsky called it lyrical scenes rather than an opera, and wanted it first performed by students of the Moscow Conservatory.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1015",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which composer wrote the Gymnopédies for piano?",
+      "options": [
+        "Claude Debussy",
+        "Gabriel Fauré",
+        "Francis Poulenc",
+        "Erik Satie"
+      ],
+      "correctIndex": 3,
+      "explanation": "Satie published them in 1888. Debussy later orchestrated two of them.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1016",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which German composer wrote A German Requiem, setting texts from the Lutheran Bible rather than the Latin Mass?",
+      "options": [
+        "Felix Mendelssohn",
+        "Anton Bruckner",
+        "Johannes Brahms",
+        "Robert Schumann"
+      ],
+      "correctIndex": 2,
+      "explanation": "Brahms chose texts of consolation for the living rather than prayers for the dead.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1017",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which composer is often called the father of the symphony and of the string quartet?",
+      "options": [
+        "Joseph Haydn",
+        "Carl Philipp Emanuel Bach",
+        "Wolfgang Amadeus Mozart",
+        "Johann Stamitz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Haydn wrote over a hundred symphonies, many for the Esterházy court, where he worked for nearly three decades.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1018",
+      "category": "music",
+      "difficulty": 3,
+      "question": "Who composed the opera Dido and Aeneas, with its celebrated lament When I am laid in earth?",
+      "options": [
+        "Henry Purcell",
+        "John Blow",
+        "Thomas Arne",
+        "George Frideric Handel"
+      ],
+      "correctIndex": 0,
+      "explanation": "The lament is built over a repeating descending bass line, a ground bass, a classic Baroque device for grief.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1019",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Which Hungarian composer travelled the countryside recording folk songs with Zoltán Kodály?",
+      "options": [
+        "Béla Bartók",
+        "Franz Liszt",
+        "Ernő Dohnányi",
+        "György Ligeti"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bartók used phonograph cylinders to record thousands of peasant melodies, which deeply shaped his own music.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1020",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which composer wrote the opera Porgy and Bess?",
+      "options": [
+        "George Gershwin",
+        "Leonard Bernstein",
+        "Cole Porter",
+        "Aaron Copland"
+      ],
+      "correctIndex": 0,
+      "explanation": "Premiered in 1935, it was based on the novel Porgy by DuBose Heyward, who also co-wrote the libretto.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1021",
+      "category": "music",
+      "difficulty": 1,
+      "question": "Which opera by Puccini is set in Nagasaki?",
+      "options": [
+        "Madama Butterfly",
+        "Turandot",
+        "Tosca",
+        "La bohème"
+      ],
+      "correctIndex": 0,
+      "explanation": "Its premiere at La Scala in 1904 was a failure; Puccini revised it, and it triumphed in Brescia three months later.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1022",
+      "category": "music",
+      "difficulty": 3,
+      "question": "Which composer wrote a cycle of twenty-four preludes and fugues in all keys, published in 1952, inspired by Bach?",
+      "options": [
+        "Paul Hindemith",
+        "Sergei Prokofiev",
+        "Dmitri Shostakovich",
+        "Alfred Schnittke"
+      ],
+      "correctIndex": 2,
+      "explanation": "Shostakovich wrote them after serving on the jury of a Bach competition in Leipzig in 1950.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1023",
+      "category": "music",
+      "difficulty": 4,
+      "question": "Which French composer wrote the Quartet for the End of Time in a prisoner-of-war camp?",
+      "options": [
+        "Olivier Messiaen",
+        "Francis Poulenc",
+        "Darius Milhaud",
+        "Arthur Honegger"
+      ],
+      "correctIndex": 0,
+      "explanation": "It was first performed in January 1941 in Stalag eight A in Görlitz, before an audience of prisoners and guards.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1024",
+      "category": "music",
+      "difficulty": 3,
+      "question": "Which composer's opera Wozzeck is based on a fragmentary play by Georg Büchner?",
+      "options": [
+        "Alban Berg",
+        "Alexander Zemlinsky",
+        "Arnold Schoenberg",
+        "Anton Webern"
+      ],
+      "correctIndex": 0,
+      "explanation": "Berg had seen the play in 1914 and served in the army himself, which deepened his sympathy for the tormented soldier.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1025",
+      "category": "music",
+      "difficulty": 4,
+      "question": "Which Renaissance composer wrote the Missa Papae Marcelli, said to have convinced the Church not to ban polyphony?",
+      "options": [
+        "Josquin des Prez",
+        "Orlande de Lassus",
+        "Giovanni Pierluigi da Palestrina",
+        "Tomás Luis de Victoria"
+      ],
+      "correctIndex": 2,
+      "explanation": "The story of Palestrina saving church music is largely legend, but the Mass's clarity of text suited the reforms of the Council of Trent.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-1026",
+      "category": "music",
+      "difficulty": 3,
+      "question": "Which instrument did Pablo Casals revive as a solo voice by championing Bach's six suites?",
+      "options": [
+        "The cello",
+        "The viola da gamba",
+        "The lute",
+        "The harpsichord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Casals found the suites in a second-hand shop in Barcelona as a teenager and studied them for twelve years before performing them in public.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1001",
+      "category": "literature",
+      "difficulty": 1,
+      "question": "Who wrote One Hundred Years of Solitude?",
+      "options": [
+        "Mario Vargas Llosa",
+        "Jorge Luis Borges",
+        "Gabriel García Márquez",
+        "Julio Cortázar"
+      ],
+      "correctIndex": 2,
+      "explanation": "Published in 1967, the novel follows seven generations of the Buendía family in the fictional town of Macondo.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1002",
+      "category": "literature",
+      "difficulty": 1,
+      "question": "Which novel is narrated by Ishmael, a sailor aboard the whaling ship Pequod?",
+      "options": [
+        "Moby-Dick",
+        "Billy Budd",
+        "The Sea-Wolf",
+        "Typee"
+      ],
+      "correctIndex": 0,
+      "explanation": "Herman Melville's novel of 1851 sold poorly in his lifetime and was rediscovered only in the 1920s.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1003",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Who wrote The Tale of Genji, often called the world's first novel?",
+      "options": [
+        "Ihara Saikaku",
+        "Sei Shōnagon",
+        "Murasaki Shikibu",
+        "Matsuo Bashō"
+      ],
+      "correctIndex": 2,
+      "explanation": "Written in the early eleventh century, it portrays the loves and life of Prince Genji at the Heian court.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1004",
+      "category": "literature",
+      "difficulty": 1,
+      "question": "Who wrote The Brothers Karamazov?",
+      "options": [
+        "Nikolai Gogol",
+        "Ivan Turgenev",
+        "Fyodor Dostoevsky",
+        "Leo Tolstoy"
+      ],
+      "correctIndex": 2,
+      "explanation": "It was Dostoevsky's last novel, completed in 1880, a few months before his death.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1005",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Which Portuguese poet wrote under heteronyms such as Alberto Caeiro and Ricardo Reis?",
+      "options": [
+        "Fernando Pessoa",
+        "Luís de Camões",
+        "Eça de Queirós",
+        "José Saramago"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pessoa invented dozens of heteronyms, each with its own biography and style. Saramago later wrote a novel about the death of Ricardo Reis.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1006",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "The Portuguese epic The Lusiads celebrates the voyage of which explorer?",
+      "options": [
+        "Pedro Álvares Cabral",
+        "Vasco da Gama",
+        "Bartolomeu Dias",
+        "Ferdinand Magellan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Camões published it in 1572. Legend says he saved the manuscript by swimming ashore from a shipwreck in the Mekong delta.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1007",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Who wrote The Master and Margarita?",
+      "options": [
+        "Mikhail Bulgakov",
+        "Andrei Bely",
+        "Boris Pasternak",
+        "Vladimir Nabokov"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bulgakov worked on it until his death in 1940. It was published in censored form only in 1966 and 1967.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1008",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Which novel by Thomas Mann is set in a sanatorium in Davos?",
+      "options": [
+        "Death in Venice",
+        "The Magic Mountain",
+        "Buddenbrooks",
+        "Doctor Faustus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mann was inspired by a visit to his wife, who was being treated in Davos in 1912.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1009",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Who wrote Things Fall Apart, first published in 1958?",
+      "options": [
+        "Ben Okri",
+        "Wole Soyinka",
+        "Ngũgĩ wa Thiong'o",
+        "Chinua Achebe"
+      ],
+      "correctIndex": 3,
+      "explanation": "The novel's title is taken from Yeats's poem The Second Coming. It follows Okonkwo, an Igbo leader, as colonialism arrives.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1010",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Who wrote Les Fleurs du mal?",
+      "options": [
+        "Stéphane Mallarmé",
+        "Paul Verlaine",
+        "Arthur Rimbaud",
+        "Charles Baudelaire"
+      ],
+      "correctIndex": 3,
+      "explanation": "After publication in 1857, Baudelaire was prosecuted for offending public morals and six poems were banned.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1011",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Which writer created the detective Auguste Dupin?",
+      "options": [
+        "Wilkie Collins",
+        "Émile Gaboriau",
+        "Edgar Allan Poe",
+        "Arthur Conan Doyle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dupin first appeared in The Murders in the Rue Morgue in 1841, often called the first modern detective story.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1012",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "In Pride and Prejudice, what is the name of Mr Darcy's estate?",
+      "options": [
+        "Netherfield",
+        "Longbourn",
+        "Rosings",
+        "Pemberley"
+      ],
+      "correctIndex": 3,
+      "explanation": "Elizabeth Bennet later jokes that she must date her love from first seeing his beautiful grounds at Pemberley.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1013",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "To which Medici did Niccolò Machiavelli dedicate The Prince?",
+      "options": [
+        "Lorenzo the Magnificent",
+        "Cosimo de' Medici",
+        "Pope Leo the Tenth",
+        "Lorenzo di Piero de' Medici"
+      ],
+      "correctIndex": 3,
+      "explanation": "Machiavelli dedicated it to the grandson of Lorenzo the Magnificent, hoping in vain to regain office in Florence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1014",
+      "category": "literature",
+      "difficulty": 1,
+      "question": "Who wrote The Waste Land, published in 1922?",
+      "options": [
+        "W. B. Yeats",
+        "T. S. Eliot",
+        "Wallace Stevens",
+        "Ezra Pound"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ezra Pound edited the manuscript heavily, and Eliot dedicated the poem to him as the better craftsman.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1015",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Which Persian poet wrote the Shahnameh, the Book of Kings?",
+      "options": [
+        "Ferdowsi",
+        "Rumi",
+        "Omar Khayyam",
+        "Hafez"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ferdowsi spent some thirty years on the epic of around fifty thousand couplets, completed in 1010.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1016",
+      "category": "literature",
+      "difficulty": 4,
+      "question": "Which Austrian novelist wrote The Man Without Qualities?",
+      "options": [
+        "Joseph Roth",
+        "Stefan Zweig",
+        "Robert Musil",
+        "Hermann Broch"
+      ],
+      "correctIndex": 2,
+      "explanation": "Musil worked on it for over two decades and left it unfinished at his death in exile in Geneva in 1942.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1017",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Which English novelist wrote Middlemarch under a male pen name?",
+      "options": [
+        "Vernon Lee",
+        "George Eliot",
+        "Currer Bell",
+        "George Sand"
+      ],
+      "correctIndex": 1,
+      "explanation": "George Eliot was the pen name of Mary Ann Evans. Virginia Woolf called Middlemarch one of the few English novels written for grown-up people.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1018",
+      "category": "literature",
+      "difficulty": 1,
+      "question": "Who wrote The Stranger, whose narrator is Meursault?",
+      "options": [
+        "André Gide",
+        "Jean-Paul Sartre",
+        "André Malraux",
+        "Albert Camus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Published in 1942, it opens with Meursault learning of his mother's death and not knowing whether it happened today or yesterday.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1019",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Which Sicilian novel follows the Prince of Salina as Italy is unified?",
+      "options": [
+        "The Betrothed",
+        "The Garden of the Finzi-Continis",
+        "The Leopard",
+        "Conversations in Sicily"
+      ],
+      "correctIndex": 2,
+      "explanation": "Giuseppe Tomasi di Lampedusa's novel was rejected by publishers in his lifetime and appeared posthumously in 1958.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1020",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Who wrote The Betrothed, the great Italian historical novel set in seventeenth-century Lombardy?",
+      "options": [
+        "Giacomo Leopardi",
+        "Ugo Foscolo",
+        "Giovanni Verga",
+        "Alessandro Manzoni"
+      ],
+      "correctIndex": 3,
+      "explanation": "Manzoni revised the novel to bring its language closer to the Florentine of his day, shaping modern standard Italian.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1021",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "In the Odyssey, what is the name of the dog who recognises Odysseus after twenty years?",
+      "options": [
+        "Argos",
+        "Maira",
+        "Laelaps",
+        "Orthrus"
+      ],
+      "correctIndex": 0,
+      "explanation": "The old dog, lying neglected on a dung heap, wags his tail at his disguised master and then dies.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1022",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Which Russian author wrote Dead Souls?",
+      "options": [
+        "Mikhail Lermontov",
+        "Ivan Turgenev",
+        "Ivan Goncharov",
+        "Nikolai Gogol"
+      ],
+      "correctIndex": 3,
+      "explanation": "The hero, Chichikov, buys the names of dead serfs who still count as living on the tax registers.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1023",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Which poet wrote Ode to a Nightingale?",
+      "options": [
+        "John Keats",
+        "William Wordsworth",
+        "Lord Byron",
+        "Percy Bysshe Shelley"
+      ],
+      "correctIndex": 0,
+      "explanation": "Keats wrote it in a garden in Hampstead in the spring of 1819, the year of his great odes.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1024",
+      "category": "literature",
+      "difficulty": 1,
+      "question": "In Kafka's The Metamorphosis, what does Gregor Samsa wake up to find he has become?",
+      "options": [
+        "A monstrous insect",
+        "A dog",
+        "A stone statue",
+        "A bird"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kafka insisted that the insect itself never be drawn on the cover of the first edition.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1025",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Which Bengali poet wrote Gitanjali and won the Nobel Prize in Literature in 1913?",
+      "options": [
+        "Sarojini Naidu",
+        "Kazi Nazrul Islam",
+        "Muhammad Iqbal",
+        "Rabindranath Tagore"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tagore was the first non-European laureate. He also wrote the national anthems of India and Bangladesh.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1026",
+      "category": "literature",
+      "difficulty": 2,
+      "question": "Which Argentine writer wrote Ficciones and The Aleph?",
+      "options": [
+        "Julio Cortázar",
+        "Ernesto Sabato",
+        "Adolfo Bioy Casares",
+        "Jorge Luis Borges"
+      ],
+      "correctIndex": 3,
+      "explanation": "Borges was director of the National Library of Argentina while going blind, and wrote of the irony of receiving books and night at once.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1027",
+      "category": "literature",
+      "difficulty": 4,
+      "question": "Which Japanese novelist wrote The Makioka Sisters?",
+      "options": [
+        "Yasunari Kawabata",
+        "Natsume Sōseki",
+        "Yukio Mishima",
+        "Jun'ichirō Tanizaki"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tanizaki serialised it during the war until the military censors halted it; it was completed and published after 1945.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1028",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Which Polish-born author wrote Heart of Darkness in English, his third language?",
+      "options": [
+        "Henryk Sienkiewicz",
+        "Bruno Schulz",
+        "Joseph Conrad",
+        "Witold Gombrowicz"
+      ],
+      "correctIndex": 2,
+      "explanation": "Conrad drew on his own journey up the Congo River in 1890 as a steamboat officer.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1029",
+      "category": "literature",
+      "difficulty": 3,
+      "question": "Which Irish writer wrote the trilogy Molloy, Malone Dies and The Unnamable, first in French?",
+      "options": [
+        "Samuel Beckett",
+        "Brendan Behan",
+        "Flann O'Brien",
+        "James Joyce"
+      ],
+      "correctIndex": 0,
+      "explanation": "Beckett said he wrote in French because it was easier to write without style.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-1030",
+      "category": "literature",
+      "difficulty": 4,
+      "question": "Which novel by Italo Calvino follows a reader trying to finish a novel that keeps breaking off?",
+      "options": [
+        "The Baron in the Trees",
+        "If on a winter's night a traveller",
+        "Cosmicomics",
+        "Invisible Cities"
+      ],
+      "correctIndex": 1,
+      "explanation": "Published in 1979, the novel alternates second-person chapters about You, the reader, with the openings of ten different novels.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1001",
+      "category": "theatre",
+      "difficulty": 1,
+      "question": "Which Norwegian playwright wrote A Doll's House?",
+      "options": [
+        "Henrik Ibsen",
+        "Knut Hamsun",
+        "Bjørnstjerne Bjørnson",
+        "August Strindberg"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nora's departure at the end, closing the door on her husband, caused such scandal that a German production demanded a different ending.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1002",
+      "category": "theatre",
+      "difficulty": 1,
+      "question": "Who wrote Waiting for Godot?",
+      "options": [
+        "Samuel Beckett",
+        "Eugène Ionesco",
+        "Jean Genet",
+        "Harold Pinter"
+      ],
+      "correctIndex": 0,
+      "explanation": "One critic famously described it as a play in which nothing happens, twice.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1003",
+      "category": "theatre",
+      "difficulty": 1,
+      "question": "Which Greek tragedian wrote Oedipus the King?",
+      "options": [
+        "Aristophanes",
+        "Euripides",
+        "Aeschylus",
+        "Sophocles"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aristotle treated it as the model tragedy in his Poetics.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1004",
+      "category": "theatre",
+      "difficulty": 1,
+      "question": "Which Russian playwright wrote The Cherry Orchard?",
+      "options": [
+        "Anton Chekhov",
+        "Alexander Ostrovsky",
+        "Ivan Turgenev",
+        "Maxim Gorky"
+      ],
+      "correctIndex": 0,
+      "explanation": "Chekhov called it a comedy, much to the frustration of Stanislavski, who staged it as a tragedy at the Moscow Art Theatre in 1904.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1005",
+      "category": "theatre",
+      "difficulty": 2,
+      "question": "Who wrote the Oresteia, the only surviving trilogy of Greek tragedy?",
+      "options": [
+        "Euripides",
+        "Sophocles",
+        "Menander",
+        "Aeschylus"
+      ],
+      "correctIndex": 3,
+      "explanation": "It won first prize at the Dionysia of 458 before the Common Era, two years before Aeschylus died in Sicily.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1006",
+      "category": "theatre",
+      "difficulty": 3,
+      "question": "Which form of Japanese theatre uses carved masks and was refined by Zeami in the fourteenth century?",
+      "options": [
+        "Noh",
+        "Kabuki",
+        "Takarazuka",
+        "Bunraku"
+      ],
+      "correctIndex": 0,
+      "explanation": "Zeami's treatises on Noh, kept secret for centuries, describe the ideal of yūgen, a subtle and profound grace.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1007",
+      "category": "theatre",
+      "difficulty": 1,
+      "question": "Who wrote The Importance of Being Earnest?",
+      "options": [
+        "Oscar Wilde",
+        "Noël Coward",
+        "Richard Brinsley Sheridan",
+        "George Bernard Shaw"
+      ],
+      "correctIndex": 0,
+      "explanation": "It opened in February 1895; within weeks Wilde's prosecution began, and his name was removed from the playbills.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1008",
+      "category": "theatre",
+      "difficulty": 2,
+      "question": "Molière's Tartuffe chiefly satirises what?",
+      "options": [
+        "Miserliness",
+        "Social climbing",
+        "Religious hypocrisy",
+        "Quack medicine"
+      ],
+      "correctIndex": 2,
+      "explanation": "The play was banned for five years under pressure from the Church, despite Louis the Fourteenth's private sympathy.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1009",
+      "category": "theatre",
+      "difficulty": 2,
+      "question": "Which German dramatist developed the idea of epic theatre and the alienation effect?",
+      "options": [
+        "Georg Büchner",
+        "Bertolt Brecht",
+        "Frank Wedekind",
+        "Friedrich Schiller"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brecht wanted audiences to think critically rather than lose themselves in the illusion of the stage.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1010",
+      "category": "theatre",
+      "difficulty": 2,
+      "question": "Which Spanish playwright wrote Blood Wedding?",
+      "options": [
+        "Lope de Vega",
+        "Federico García Lorca",
+        "Ramón del Valle-Inclán",
+        "Pedro Calderón de la Barca"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorca based it on a real crime reported in the newspapers. He was murdered by Nationalist forces in 1936.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1011",
+      "category": "theatre",
+      "difficulty": 3,
+      "question": "Which Spanish dramatist wrote Life Is a Dream?",
+      "options": [
+        "Pedro Calderón de la Barca",
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Tirso de Molina"
+      ],
+      "correctIndex": 0,
+      "explanation": "Prince Segismundo, imprisoned from birth, is told on waking that his freedom was only a dream.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-theatre-1012",
+      "category": "theatre",
+      "difficulty": 3,
+      "question": "Which Italian playwright wrote Six Characters in Search of an Author?",
+      "options": [
+        "Gabriele D'Annunzio",
+        "Luigi Pirandello",
+        "Carlo Goldoni",
+        "Dario Fo"
+      ],
+      "correctIndex": 1,
+      "explanation": "At its Rome premiere in 1921 the audience shouted madhouse, but it soon triumphed across Europe.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1001",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Which peace settlement of 1648 ended the Thirty Years' War?",
+      "options": [
+        "The Peace of Westphalia",
+        "The Treaty of Nijmegen",
+        "The Peace of Augsburg",
+        "The Treaty of Utrecht"
+      ],
+      "correctIndex": 0,
+      "explanation": "Negotiated in Münster and Osnabrück, it is often seen as the origin of the modern system of sovereign states.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1002",
+      "category": "history",
+      "difficulty": 1,
+      "question": "Which empire was ruled from Cuzco?",
+      "options": [
+        "The Olmec",
+        "The Inca Empire",
+        "The Maya",
+        "The Aztec Empire"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Inca called their empire Tawantinsuyu, the four parts together, linked by some forty thousand kilometres of roads.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1003",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Who founded the Mughal Empire in India?",
+      "options": [
+        "Aurangzeb",
+        "Akbar",
+        "Humayun",
+        "Babur"
+      ],
+      "correctIndex": 3,
+      "explanation": "A descendant of both Timur and Genghis Khan, Babur won the first battle of Panipat in 1526 and wrote a remarkably candid memoir.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1004",
+      "category": "history",
+      "difficulty": 1,
+      "question": "In which year was Magna Carta sealed by King John?",
+      "options": [
+        "1066",
+        "1314",
+        "1215",
+        "1485"
+      ],
+      "correctIndex": 2,
+      "explanation": "It was sealed at Runnymede. Within months the Pope annulled it, but it was reissued several times.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1005",
+      "category": "history",
+      "difficulty": 2,
+      "question": "The Battle of Lepanto in 1571 was fought between the Holy League and which power?",
+      "options": [
+        "The Safavid Empire",
+        "The Ottoman Empire",
+        "The Mamluk Sultanate",
+        "The Kingdom of Morocco"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cervantes fought at Lepanto and lost the use of his left hand.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1006",
+      "category": "history",
+      "difficulty": 2,
+      "question": "For which pharaoh was the Great Pyramid of Giza built?",
+      "options": [
+        "Khafre",
+        "Menkaure",
+        "Khufu",
+        "Djoser"
+      ],
+      "correctIndex": 2,
+      "explanation": "For nearly four thousand years it was the tallest human-made structure on Earth.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1007",
+      "category": "history",
+      "difficulty": 2,
+      "question": "The Meiji Restoration of 1868 restored power to whom?",
+      "options": [
+        "The Japanese emperor",
+        "The samurai class",
+        "The daimyo",
+        "The shogun"
+      ],
+      "correctIndex": 0,
+      "explanation": "It ended over two and a half centuries of Tokugawa rule and launched Japan's rapid modernisation.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1008",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Which ruler of the Mali Empire made a famous pilgrimage to Mecca in 1324?",
+      "options": [
+        "Askia Muhammad",
+        "Sonni Ali",
+        "Sundiata Keita",
+        "Mansa Musa"
+      ],
+      "correctIndex": 3,
+      "explanation": "Chroniclers reported that he spent so much gold in Cairo that its value there fell for years afterwards.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1009",
+      "category": "history",
+      "difficulty": 3,
+      "question": "Who led the Haitian Revolution until his capture by Napoleon's forces in 1802?",
+      "options": [
+        "Toussaint Louverture",
+        "Alexandre Pétion",
+        "Jean-Jacques Dessalines",
+        "Henri Christophe"
+      ],
+      "correctIndex": 0,
+      "explanation": "He died in a French prison in the Jura mountains in 1803, months before Haiti declared independence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1010",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Under which dynasty was most of the Great Wall as it stands today built?",
+      "options": [
+        "The Han dynasty",
+        "The Qin dynasty",
+        "The Tang dynasty",
+        "The Ming dynasty"
+      ],
+      "correctIndex": 3,
+      "explanation": "Earlier walls existed from the Qin onwards, but the brick and stone sections visited today are mostly Ming.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1011",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Which Austrian statesman dominated the Congress of Vienna in 1814 and 1815?",
+      "options": [
+        "Viscount Castlereagh",
+        "Charles-Maurice de Talleyrand",
+        "Klemens von Metternich",
+        "Karl August von Hardenberg"
+      ],
+      "correctIndex": 2,
+      "explanation": "The settlement brought nearly a century without a general European war.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1012",
+      "category": "history",
+      "difficulty": 4,
+      "question": "Who was the first woman to rule Russia as empress in her own right?",
+      "options": [
+        "Catherine the Great",
+        "Anna Ioannovna",
+        "Catherine the First",
+        "Elizabeth Petrovna"
+      ],
+      "correctIndex": 2,
+      "explanation": "The widow of Peter the Great, born a Lithuanian peasant, reigned from 1725 to 1727.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1013",
+      "category": "history",
+      "difficulty": 3,
+      "question": "Which people built the stone city of Great Zimbabwe?",
+      "options": [
+        "The Phoenicians",
+        "The Zulu",
+        "The Swahili",
+        "Ancestors of the Shona"
+      ],
+      "correctIndex": 3,
+      "explanation": "Colonial writers long refused to credit Africans with the city; archaeology firmly established its local origin.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1014",
+      "category": "history",
+      "difficulty": 2,
+      "question": "The Edict of Nantes of 1598 granted rights to which group?",
+      "options": [
+        "The Cathars",
+        "French Jews",
+        "French Protestants, the Huguenots",
+        "English Catholics"
+      ],
+      "correctIndex": 2,
+      "explanation": "Henry the Fourth, himself a former Protestant, issued it. Louis the Fourteenth revoked it in 1685.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1015",
+      "category": "history",
+      "difficulty": 1,
+      "question": "Which Roman emperor ordered a wall built across northern Britain from the year 122?",
+      "options": [
+        "Trajan",
+        "Septimius Severus",
+        "Hadrian",
+        "Antoninus Pius"
+      ],
+      "correctIndex": 2,
+      "explanation": "The wall ran about seventy-three miles from coast to coast, with forts at intervals of roughly a Roman mile.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1016",
+      "category": "history",
+      "difficulty": 1,
+      "question": "Which Spanish conquistador brought down the Aztec Empire?",
+      "options": [
+        "Hernán Cortés",
+        "Francisco Pizarro",
+        "Vasco Núñez de Balboa",
+        "Hernando de Soto"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tenochtitlan fell in August 1521 after a long siege, aided by Indigenous allies and devastating smallpox.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1017",
+      "category": "history",
+      "difficulty": 1,
+      "question": "Which Prussian minister-president engineered the unification of Germany in 1871?",
+      "options": [
+        "Otto von Bismarck",
+        "Karl vom Stein",
+        "Klemens von Metternich",
+        "Helmuth von Moltke"
+      ],
+      "correctIndex": 0,
+      "explanation": "The German Empire was proclaimed in the Hall of Mirrors at Versailles, a deliberate humiliation of defeated France.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1018",
+      "category": "history",
+      "difficulty": 2,
+      "question": "In which country did the Taiping Rebellion take place?",
+      "options": [
+        "Vietnam",
+        "Japan",
+        "Korea",
+        "China"
+      ],
+      "correctIndex": 3,
+      "explanation": "Its leader believed himself to be the younger brother of Jesus. The war of 1850 to 1864 was among the deadliest in history.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1019",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Who wrote the History of the Peloponnesian War?",
+      "options": [
+        "Thucydides",
+        "Herodotus",
+        "Polybius",
+        "Xenophon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Thucydides was himself an Athenian general, exiled after failing to save Amphipolis.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1020",
+      "category": "history",
+      "difficulty": 3,
+      "question": "Which Assyrian king assembled a great library of clay tablets at Nineveh?",
+      "options": [
+        "Nebuchadnezzar the Second",
+        "Sargon the Second",
+        "Sennacherib",
+        "Ashurbanipal"
+      ],
+      "correctIndex": 3,
+      "explanation": "Its tablets, now largely in the British Museum, preserved the Epic of Gilgamesh.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1021",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Which fourteenth-century Moroccan traveller journeyed from Tangier as far as China?",
+      "options": [
+        "Leo Africanus",
+        "Ibn Battuta",
+        "Al-Idrisi",
+        "Ibn Khaldun"
+      ],
+      "correctIndex": 1,
+      "explanation": "His account, known as the Rihla, covers nearly three decades of travel across the Islamic world and beyond.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1022",
+      "category": "history",
+      "difficulty": 3,
+      "question": "Which treaty of 1494 divided newly discovered lands outside Europe between Spain and Portugal?",
+      "options": [
+        "The Treaty of Tordesillas",
+        "The Peace of Lodi",
+        "The Treaty of Madrid",
+        "The Treaty of Zaragoza"
+      ],
+      "correctIndex": 0,
+      "explanation": "The line ran through the Atlantic, which is why Brazil, reached by Portugal in 1500, speaks Portuguese.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1023",
+      "category": "history",
+      "difficulty": 3,
+      "question": "Which Byzantine emperor died defending Constantinople in 1453?",
+      "options": [
+        "Basil the Second",
+        "Constantine the Eleventh",
+        "Alexios the First",
+        "Justinian the Second"
+      ],
+      "correctIndex": 1,
+      "explanation": "He was the last Roman emperor in an unbroken line reaching back nearly fifteen centuries.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1024",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Which queen of the Iceni led a revolt against Roman rule in Britain around the year 60?",
+      "options": [
+        "Brunhilda",
+        "Boudica",
+        "Cartimandua",
+        "Zenobia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Her forces burned Colchester, London and Saint Albans before being defeated.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1025",
+      "category": "history",
+      "difficulty": 3,
+      "question": "Which queen of Palmyra challenged Rome by seizing Egypt in the third century?",
+      "options": [
+        "Dido",
+        "Boudica",
+        "Artemisia",
+        "Zenobia"
+      ],
+      "correctIndex": 3,
+      "explanation": "She was defeated by the emperor Aurelian in 272 and taken to Rome.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1026",
+      "category": "history",
+      "difficulty": 4,
+      "question": "The Hanseatic League was chiefly a network of what?",
+      "options": [
+        "Crusading knightly orders",
+        "Alpine monasteries",
+        "Italian banking houses",
+        "Merchant towns around the Baltic and North Sea"
+      ],
+      "correctIndex": 3,
+      "explanation": "At its height it included around two hundred towns, with Lübeck as its leading city.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-1027",
+      "category": "history",
+      "difficulty": 2,
+      "question": "Which ship carried the Pilgrims to New England in 1620?",
+      "options": [
+        "The Golden Hind",
+        "The Santa María",
+        "The Mayflower",
+        "The Endeavour"
+      ],
+      "correctIndex": 2,
+      "explanation": "Before landing, the passengers signed the Mayflower Compact, an early agreement of self-government.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1001",
+      "category": "philosophy",
+      "difficulty": 1,
+      "question": "Which philosopher wrote, I think, therefore I am?",
+      "options": [
+        "Baruch Spinoza",
+        "Blaise Pascal",
+        "Gottfried Wilhelm Leibniz",
+        "René Descartes"
+      ],
+      "correctIndex": 3,
+      "explanation": "It appears in French in the Discourse on Method of 1637, and later in Latin as cogito, ergo sum.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1002",
+      "category": "philosophy",
+      "difficulty": 1,
+      "question": "Who wrote the Critique of Pure Reason?",
+      "options": [
+        "Arthur Schopenhauer",
+        "Georg Wilhelm Friedrich Hegel",
+        "Immanuel Kant",
+        "Johann Gottlieb Fichte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kant published it in 1781, at the age of fifty-seven, after a decade of near silence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1003",
+      "category": "philosophy",
+      "difficulty": 1,
+      "question": "Which philosopher wrote the allegory of prisoners in a cave who see only shadows?",
+      "options": [
+        "Plato",
+        "Plotinus",
+        "Socrates",
+        "Aristotle"
+      ],
+      "correctIndex": 0,
+      "explanation": "It appears in Book Seven of the Republic, as an image of education and the ascent towards the Good.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1004",
+      "category": "philosophy",
+      "difficulty": 1,
+      "question": "Who wrote Thus Spoke Zarathustra?",
+      "options": [
+        "Søren Kierkegaard",
+        "Friedrich Nietzsche",
+        "Martin Heidegger",
+        "Arthur Schopenhauer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nietzsche wrote the first part in about ten days in 1883, and printed the fourth part privately in only forty copies.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1005",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Which Chinese sage is traditionally credited with the Tao Te Ching?",
+      "options": [
+        "Laozi",
+        "Mencius",
+        "Confucius",
+        "Zhuangzi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Legend says he wrote it at the request of a border guard as he left China forever, riding an ox.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1006",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Who wrote The Social Contract, published in 1762?",
+      "options": [
+        "Jean-Jacques Rousseau",
+        "Montesquieu",
+        "John Locke",
+        "Thomas Hobbes"
+      ],
+      "correctIndex": 0,
+      "explanation": "It opens by declaring that man is born free, and everywhere he is in chains. It was banned in Geneva and Paris.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1007",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Which work, published in 1748, set out the separation of legislative, executive and judicial powers?",
+      "options": [
+        "Montesquieu's The Spirit of the Laws",
+        "Locke's Two Treatises of Government",
+        "Diderot's Encyclopédie",
+        "Voltaire's Philosophical Letters"
+      ],
+      "correctIndex": 0,
+      "explanation": "Its ideas strongly influenced the framers of the United States Constitution.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1008",
+      "category": "philosophy",
+      "difficulty": 1,
+      "question": "Which Roman emperor wrote the Stoic Meditations?",
+      "options": [
+        "Antoninus Pius",
+        "Julian",
+        "Marcus Aurelius",
+        "Hadrian"
+      ],
+      "correctIndex": 2,
+      "explanation": "He wrote in Greek, mostly on military campaigns along the Danube, and apparently never meant the notes for publication.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1009",
+      "category": "philosophy",
+      "difficulty": 3,
+      "question": "Who wrote Being and Time, published in 1927?",
+      "options": [
+        "Martin Heidegger",
+        "Edmund Husserl",
+        "Karl Jaspers",
+        "Jean-Paul Sartre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Heidegger dedicated it to his teacher Husserl, a dedication removed from later editions under the Nazis.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1010",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Which medieval friar gave his name to the principle of preferring the simplest explanation, his razor?",
+      "options": [
+        "John Duns Scotus",
+        "Thomas Aquinas",
+        "William of Ockham",
+        "Roger Bacon"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ockham was an English Franciscan, excommunicated after fleeing papal Avignon to the court of Emperor Louis of Bavaria.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1011",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Who wrote A Vindication of the Rights of Woman, published in 1792?",
+      "options": [
+        "Olympe de Gouges",
+        "Harriet Taylor Mill",
+        "Mary Shelley",
+        "Mary Wollstonecraft"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wollstonecraft argued that women appeared less rational only because they were denied education.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1012",
+      "category": "philosophy",
+      "difficulty": 3,
+      "question": "Which Andalusian philosopher, known in Latin as Averroes, wrote great commentaries on Aristotle?",
+      "options": [
+        "Ibn Rushd",
+        "Al-Ghazali",
+        "Ibn Sina",
+        "Al-Farabi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dante placed him in Limbo among the virtuous pagans, as he who made the great commentary.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1013",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Which Jewish philosopher wrote The Guide for the Perplexed?",
+      "options": [
+        "Moses Maimonides",
+        "Judah Halevi",
+        "Saadia Gaon",
+        "Baruch Spinoza"
+      ],
+      "correctIndex": 0,
+      "explanation": "Maimonides wrote it in Arabic in Cairo, where he also served as physician to the court of Saladin's vizier.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1014",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Who described human life in the state of nature as solitary, poor, nasty, brutish and short?",
+      "options": [
+        "David Hume",
+        "Jean-Jacques Rousseau",
+        "John Locke",
+        "Thomas Hobbes"
+      ],
+      "correctIndex": 3,
+      "explanation": "The phrase comes from Leviathan, published in 1651, during the aftermath of the English Civil War.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1015",
+      "category": "philosophy",
+      "difficulty": 2,
+      "question": "Which philosopher wrote The Second Sex?",
+      "options": [
+        "Simone de Beauvoir",
+        "Hannah Arendt",
+        "Simone Weil",
+        "Julia Kristeva"
+      ],
+      "correctIndex": 0,
+      "explanation": "Published in 1949, it contains the famous claim that one is not born, but rather becomes, a woman.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1016",
+      "category": "philosophy",
+      "difficulty": 3,
+      "question": "Who wrote The Origins of Totalitarianism?",
+      "options": [
+        "Isaiah Berlin",
+        "Theodor Adorno",
+        "Hannah Arendt",
+        "Karl Popper"
+      ],
+      "correctIndex": 2,
+      "explanation": "Published in 1951, it traces Nazism and Stalinism to antisemitism and imperialism.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1017",
+      "category": "philosophy",
+      "difficulty": 3,
+      "question": "Which work by Wittgenstein, published in 1921, ends by saying that whereof one cannot speak, thereof one must be silent?",
+      "options": [
+        "Tractatus Logico-Philosophicus",
+        "Principia Mathematica",
+        "The Blue and Brown Books",
+        "Philosophical Investigations"
+      ],
+      "correctIndex": 0,
+      "explanation": "Wittgenstein wrote much of it as a soldier in the First World War and believed it had solved the problems of philosophy.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1018",
+      "category": "philosophy",
+      "difficulty": 4,
+      "question": "Which Hellenistic philosopher taught in a garden in Athens that pleasure, understood as freedom from pain, is the goal of life?",
+      "options": [
+        "Zeno of Citium",
+        "Pyrrho of Elis",
+        "Diogenes of Sinope",
+        "Epicurus"
+      ],
+      "correctIndex": 3,
+      "explanation": "Far from advocating indulgence, Epicurus prized simple food, friendship and tranquillity.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-philosophy-1019",
+      "category": "philosophy",
+      "difficulty": 3,
+      "question": "Which philosopher argued in his Fear and Trembling about Abraham's willingness to sacrifice Isaac?",
+      "options": [
+        "Ludwig Feuerbach",
+        "Karl Barth",
+        "Friedrich Nietzsche",
+        "Søren Kierkegaard"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kierkegaard published it in 1843 under the pseudonym Johannes de silentio, John of silence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1001",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Which element has the chemical symbol W?",
+      "options": [
+        "Titanium",
+        "Tungsten",
+        "Vanadium",
+        "Tin"
+      ],
+      "correctIndex": 1,
+      "explanation": "The symbol comes from wolfram, the element's older name, still used in German and Swedish.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1002",
+      "category": "science",
+      "difficulty": 1,
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Nitrogen",
+        "Carbon dioxide",
+        "Oxygen",
+        "Argon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Nitrogen makes up about seventy-eight percent of dry air; oxygen about twenty-one.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1003",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Which physicist formulated the uncertainty principle in 1927?",
+      "options": [
+        "Erwin Schrödinger",
+        "Niels Bohr",
+        "Werner Heisenberg",
+        "Paul Dirac"
+      ],
+      "correctIndex": 2,
+      "explanation": "It states that a particle's position and momentum cannot both be known with arbitrary precision.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1004",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Who proposed the theory of continental drift in 1912?",
+      "options": [
+        "James Hutton",
+        "Charles Lyell",
+        "Harry Hess",
+        "Alfred Wegener"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wegener was ridiculed for decades; plate tectonics vindicated him in the 1960s, long after he died on a Greenland expedition.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1005",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Rosalind Franklin's X-ray image known as Photograph 51 helped reveal the structure of which molecule?",
+      "options": [
+        "DNA",
+        "Insulin",
+        "Haemoglobin",
+        "Penicillin"
+      ],
+      "correctIndex": 0,
+      "explanation": "Franklin died in 1958, four years before Watson, Crick and Wilkins received the Nobel Prize.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1006",
+      "category": "science",
+      "difficulty": 1,
+      "question": "In Einstein's equation E equals m c squared, what does c stand for?",
+      "options": [
+        "The charge of an electron",
+        "Planck's constant",
+        "The speed of light in a vacuum",
+        "The gravitational constant"
+      ],
+      "correctIndex": 2,
+      "explanation": "The equation appeared in a short paper of 1905, a follow-up to his work on special relativity.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1007",
+      "category": "science",
+      "difficulty": 1,
+      "question": "Which planet has the large moon Titan?",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Uranus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Titan has a dense atmosphere and lakes of liquid methane; the Huygens probe landed there in 2005.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1008",
+      "category": "science",
+      "difficulty": 1,
+      "question": "Who discovered the four largest moons of Jupiter in 1610?",
+      "options": [
+        "Johannes Kepler",
+        "Giovanni Cassini",
+        "Galileo Galilei",
+        "Christiaan Huygens"
+      ],
+      "correctIndex": 2,
+      "explanation": "Galileo named them the Medicean stars, after his hoped-for patrons, the Medici of Florence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1009",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Which physicist discovered the electron in 1897?",
+      "options": [
+        "Robert Millikan",
+        "Niels Bohr",
+        "J. J. Thomson",
+        "Ernest Rutherford"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thomson's son George later won a Nobel Prize for showing that the electron also behaves as a wave.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1010",
+      "category": "science",
+      "difficulty": 1,
+      "question": "Which part of the cell is known as the site of cellular respiration?",
+      "options": [
+        "The nucleus",
+        "The ribosome",
+        "The mitochondrion",
+        "The Golgi apparatus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mitochondria have their own DNA, inherited through the mother, a trace of their origin as free-living bacteria.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1011",
+      "category": "science",
+      "difficulty": 1,
+      "question": "Which Augustinian friar established the laws of heredity by crossing pea plants?",
+      "options": [
+        "Hugo de Vries",
+        "Charles Darwin",
+        "Gregor Mendel",
+        "Thomas Hunt Morgan"
+      ],
+      "correctIndex": 2,
+      "explanation": "His work, published in 1866, was ignored until three botanists rediscovered it independently in 1900.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1012",
+      "category": "science",
+      "difficulty": 1,
+      "question": "Which is the hardest natural mineral on the Mohs scale?",
+      "options": [
+        "Topaz",
+        "Quartz",
+        "Diamond",
+        "Corundum"
+      ],
+      "correctIndex": 2,
+      "explanation": "Friedrich Mohs devised the scale in 1812, ranking minerals by which can scratch which.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1013",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Who first estimated the circumference of the Earth by comparing noon shadows at Syene and Alexandria?",
+      "options": [
+        "Hipparchus",
+        "Eratosthenes",
+        "Ptolemy",
+        "Archimedes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eratosthenes was chief librarian at Alexandria; his estimate in the third century before the Common Era was remarkably close.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1014",
+      "category": "science",
+      "difficulty": 1,
+      "question": "Which particle's discovery was announced at CERN in July 2012?",
+      "options": [
+        "The positron",
+        "The neutrino",
+        "The top quark",
+        "The Higgs boson"
+      ],
+      "correctIndex": 3,
+      "explanation": "Peter Higgs and François Englert received the Nobel Prize in Physics the following year.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1015",
+      "category": "science",
+      "difficulty": 3,
+      "question": "Who published the discovery of oxygen in 1774, independently of Carl Wilhelm Scheele?",
+      "options": [
+        "Antoine Lavoisier",
+        "Henry Cavendish",
+        "Joseph Priestley",
+        "Robert Boyle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Priestley called it dephlogisticated air. Lavoisier gave it the name oxygen.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1016",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Who discovered radioactivity in uranium salts in 1896?",
+      "options": [
+        "Ernest Rutherford",
+        "Wilhelm Röntgen",
+        "Marie Curie",
+        "Henri Becquerel"
+      ],
+      "correctIndex": 3,
+      "explanation": "Becquerel found that uranium salts darkened a photographic plate kept in a drawer, without any sunlight.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1017",
+      "category": "science",
+      "difficulty": 4,
+      "question": "Which Greek astronomer catalogued the stars and discovered the precession of the equinoxes?",
+      "options": [
+        "Hipparchus",
+        "Aristarchus",
+        "Eudoxus",
+        "Ptolemy"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hipparchus worked on Rhodes in the second century before the Common Era and is often called the father of trigonometry.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1018",
+      "category": "science",
+      "difficulty": 2,
+      "question": "What did Edwin Hubble's observations in 1929 show about distant galaxies?",
+      "options": [
+        "They are falling towards us",
+        "They are receding, faster the farther away they are",
+        "They orbit the Milky Way",
+        "They are fixed in place"
+      ],
+      "correctIndex": 1,
+      "explanation": "This relation between distance and speed was the first observational evidence that the universe is expanding.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1019",
+      "category": "science",
+      "difficulty": 3,
+      "question": "Which astronomer discovered the relation between period and brightness in Cepheid variable stars?",
+      "options": [
+        "Williamina Fleming",
+        "Annie Jump Cannon",
+        "Cecilia Payne-Gaposchkin",
+        "Henrietta Swan Leavitt"
+      ],
+      "correctIndex": 3,
+      "explanation": "Her discovery gave astronomers a yardstick for cosmic distances, which Hubble later used.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1020",
+      "category": "science",
+      "difficulty": 3,
+      "question": "Cecilia Payne's doctoral thesis of 1925 showed that stars are composed overwhelmingly of which element?",
+      "options": [
+        "Iron",
+        "Hydrogen",
+        "Carbon",
+        "Oxygen"
+      ],
+      "correctIndex": 1,
+      "explanation": "An eminent reviewer persuaded her to call the result spurious; it was soon confirmed.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1021",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Which biologist wrote Silent Spring, published in 1962?",
+      "options": [
+        "Lynn Margulis",
+        "Jane Goodall",
+        "Rachel Carson",
+        "Barbara McClintock"
+      ],
+      "correctIndex": 2,
+      "explanation": "Its warnings about pesticides such as DDT helped launch the modern environmental movement.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1022",
+      "category": "science",
+      "difficulty": 2,
+      "question": "Which law states that, at constant temperature, the pressure of a gas varies inversely with its volume?",
+      "options": [
+        "Boyle's law",
+        "Hooke's law",
+        "Avogadro's law",
+        "Charles's law"
+      ],
+      "correctIndex": 0,
+      "explanation": "Robert Boyle published it in 1662 after experiments with an air pump built by Robert Hooke.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1023",
+      "category": "science",
+      "difficulty": 3,
+      "question": "What is the term for an organism that obtains energy from chemical reactions rather than sunlight, as at deep-sea vents?",
+      "options": [
+        "An extremophile",
+        "A phototroph",
+        "A chemotroph",
+        "A heterotroph"
+      ],
+      "correctIndex": 2,
+      "explanation": "Communities around hydrothermal vents, discovered in 1977, live on bacteria that feed on hydrogen sulphide.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1024",
+      "category": "science",
+      "difficulty": 3,
+      "question": "Which scientist first identified the planet Neptune by calculation alone, in 1846?",
+      "options": [
+        "Pierre-Simon Laplace",
+        "Urbain Le Verrier",
+        "Johann Galle",
+        "William Herschel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Verrier sent his prediction to Johann Galle in Berlin, who found the planet the same night. John Couch Adams had made a similar calculation in England.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-1025",
+      "category": "science",
+      "difficulty": 4,
+      "question": "Which element did William Ramsay and Morris Travers name after the Greek word for hidden?",
+      "options": [
+        "Argon",
+        "Xenon",
+        "Neon",
+        "Krypton"
+      ],
+      "correctIndex": 3,
+      "explanation": "They discovered krypton, neon and xenon within weeks of each other in 1898; xenon means stranger, neon new.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1001",
+      "category": "mathematics",
+      "difficulty": 1,
+      "question": "Which ancient mathematician proved that there are infinitely many prime numbers?",
+      "options": [
+        "Pythagoras",
+        "Archimedes",
+        "Euclid",
+        "Diophantus"
+      ],
+      "correctIndex": 2,
+      "explanation": "The proof appears in Book Nine of the Elements and is still taught as a model of elegance.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1002",
+      "category": "mathematics",
+      "difficulty": 1,
+      "question": "Whose last theorem was proved by Andrew Wiles in 1994?",
+      "options": [
+        "Bernhard Riemann",
+        "Pierre de Fermat",
+        "Leonhard Euler",
+        "Carl Friedrich Gauss"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fermat had scribbled in a margin that he had a marvellous proof which the margin was too narrow to contain.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1003",
+      "category": "mathematics",
+      "difficulty": 2,
+      "question": "The word algorithm derives from the name of which Persian mathematician?",
+      "options": [
+        "Al-Biruni",
+        "Al-Kindi",
+        "Omar Khayyam",
+        "Al-Khwarizmi"
+      ],
+      "correctIndex": 3,
+      "explanation": "His book on calculation also gave us the word algebra, from al-jabr, meaning restoration.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1004",
+      "category": "mathematics",
+      "difficulty": 2,
+      "question": "Which mathematician founded set theory and showed that some infinities are larger than others?",
+      "options": [
+        "Georg Cantor",
+        "Gottlob Frege",
+        "Richard Dedekind",
+        "David Hilbert"
+      ],
+      "correctIndex": 0,
+      "explanation": "Hilbert declared that no one would expel mathematicians from the paradise Cantor had created.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1005",
+      "category": "mathematics",
+      "difficulty": 2,
+      "question": "Who proved the incompleteness theorems in 1931?",
+      "options": [
+        "Kurt Gödel",
+        "Bertrand Russell",
+        "David Hilbert",
+        "Alan Turing"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gödel showed that any consistent system rich enough for arithmetic contains true statements it cannot prove.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1006",
+      "category": "mathematics",
+      "difficulty": 1,
+      "question": "Which self-taught Indian mathematician wrote to G. H. Hardy in 1913 and was invited to Cambridge?",
+      "options": [
+        "Prasanta Chandra Mahalanobis",
+        "Aryabhata",
+        "Srinivasa Ramanujan",
+        "Brahmagupta"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hardy said the formulas in the letter must be true, because no one would have had the imagination to invent them.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1007",
+      "category": "mathematics",
+      "difficulty": 2,
+      "question": "Which mathematician founded graph theory by solving the problem of the seven bridges of Königsberg?",
+      "options": [
+        "Daniel Bernoulli",
+        "Leonhard Euler",
+        "Carl Friedrich Gauss",
+        "Joseph-Louis Lagrange"
+      ],
+      "correctIndex": 1,
+      "explanation": "In 1736 Euler proved that no walk could cross every bridge exactly once.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1008",
+      "category": "mathematics",
+      "difficulty": 2,
+      "question": "Who first published the calculus in 1684, sparking a bitter priority dispute with Newton?",
+      "options": [
+        "Gottfried Wilhelm Leibniz",
+        "René Descartes",
+        "Christiaan Huygens",
+        "Pierre de Fermat"
+      ],
+      "correctIndex": 0,
+      "explanation": "Leibniz's notation, including the integral sign, is the one still used today.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1009",
+      "category": "mathematics",
+      "difficulty": 2,
+      "question": "Which mathematician and philosopher of Alexandria was murdered by a mob in 415?",
+      "options": [
+        "Diotima",
+        "Aspasia",
+        "Hypatia",
+        "Theano"
+      ],
+      "correctIndex": 2,
+      "explanation": "She was the daughter of the mathematician Theon and taught Neoplatonic philosophy.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1010",
+      "category": "mathematics",
+      "difficulty": 3,
+      "question": "Which mathematician proved, at the age of nineteen, that a regular seventeen-sided polygon can be constructed with compass and straightedge?",
+      "options": [
+        "Carl Friedrich Gauss",
+        "Leonhard Euler",
+        "Évariste Galois",
+        "Niels Henrik Abel"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gauss was so proud of the discovery that he asked for the figure to be carved on his tombstone.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1011",
+      "category": "mathematics",
+      "difficulty": 3,
+      "question": "Which young French mathematician, killed in a duel at twenty, founded the theory of groups?",
+      "options": [
+        "Niels Henrik Abel",
+        "Évariste Galois",
+        "Augustin-Louis Cauchy",
+        "Sophie Germain"
+      ],
+      "correctIndex": 1,
+      "explanation": "He spent the night before the duel writing out his mathematical ideas in a letter to a friend.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1012",
+      "category": "mathematics",
+      "difficulty": 3,
+      "question": "Which mathematical constant is defined as the limit of one plus one over n, raised to the power n?",
+      "options": [
+        "The Euler-Mascheroni constant",
+        "Pi",
+        "The golden ratio",
+        "e, the base of natural logarithms"
+      ],
+      "correctIndex": 3,
+      "explanation": "Jacob Bernoulli encountered it in 1683 while studying compound interest.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mathematics-1013",
+      "category": "mathematics",
+      "difficulty": 4,
+      "question": "Which Hindu mathematician of the seventh century gave rules for arithmetic with zero and negative numbers?",
+      "options": [
+        "Aryabhata",
+        "Brahmagupta",
+        "Madhava of Sangamagrama",
+        "Bhaskara the Second"
+      ],
+      "correctIndex": 1,
+      "explanation": "His Brahmasphutasiddhanta, written in 628, treats zero as a number in its own right.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1001",
+      "category": "architecture",
+      "difficulty": 2,
+      "question": "Who engineered the great dome of Florence Cathedral?",
+      "options": [
+        "Filippo Brunelleschi",
+        "Leon Battista Alberti",
+        "Giotto di Bondone",
+        "Michelangelo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Brunelleschi built it without a wooden centring frame, using a herringbone brick pattern.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1002",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "Which architect designed Fallingwater, the house built over a waterfall in Pennsylvania?",
+      "options": [
+        "Walter Gropius",
+        "Ludwig Mies van der Rohe",
+        "Frank Lloyd Wright",
+        "Le Corbusier"
+      ],
+      "correctIndex": 2,
+      "explanation": "Completed in 1937 for the Kaufmann family, it is cantilevered over the falls of Bear Run.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1003",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "Which Catalan architect designed the Sagrada Família in Barcelona?",
+      "options": [
+        "Ricardo Bofill",
+        "Josep Puig i Cadafalch",
+        "Antoni Gaudí",
+        "Lluís Domènech i Montaner"
+      ],
+      "correctIndex": 2,
+      "explanation": "Gaudí worked on it from 1883 until his death in 1926, saying that his client was not in a hurry.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1004",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "Which Mughal emperor built the Taj Mahal?",
+      "options": [
+        "Shah Jahan",
+        "Akbar",
+        "Jahangir",
+        "Aurangzeb"
+      ],
+      "correctIndex": 0,
+      "explanation": "It was built as a tomb for his wife Mumtaz Mahal, who died in 1631 giving birth to their fourteenth child.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1005",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "Which architect rebuilt Saint Paul's Cathedral in London after the Great Fire of 1666?",
+      "options": [
+        "Inigo Jones",
+        "John Vanbrugh",
+        "Nicholas Hawksmoor",
+        "Christopher Wren"
+      ],
+      "correctIndex": 3,
+      "explanation": "Wren's tomb in the cathedral bears the Latin words: reader, if you seek his monument, look around you.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1006",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "Which school, founded by Walter Gropius in 1919, sought to unite art, craft and industrial design?",
+      "options": [
+        "The Bauhaus",
+        "De Stijl",
+        "The Deutscher Werkbund",
+        "The Vienna Secession"
+      ],
+      "correctIndex": 0,
+      "explanation": "It moved from Weimar to Dessau and then Berlin, and closed under Nazi pressure in 1933.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1007",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "In which country is the temple complex of Angkor Wat?",
+      "options": [
+        "Vietnam",
+        "Laos",
+        "Cambodia",
+        "Thailand"
+      ],
+      "correctIndex": 2,
+      "explanation": "Built in the twelfth century for the Khmer king Suryavarman the Second, it appears on Cambodia's national flag.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1008",
+      "category": "architecture",
+      "difficulty": 3,
+      "question": "Which Ottoman architect built the Süleymaniye Mosque in Istanbul?",
+      "options": [
+        "Davud Agha",
+        "Mimar Hayreddin",
+        "Mimar Sinan",
+        "Sedefkâr Mehmed Agha"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sinan is credited with over three hundred buildings; he considered the Selimiye Mosque in Edirne his masterpiece.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1009",
+      "category": "architecture",
+      "difficulty": 1,
+      "question": "Who designed the Guggenheim Museum in Bilbao?",
+      "options": [
+        "Zaha Hadid",
+        "Renzo Piano",
+        "Frank Gehry",
+        "Rem Koolhaas"
+      ],
+      "correctIndex": 2,
+      "explanation": "Opened in 1997, its success in reviving the city gave rise to the phrase the Bilbao effect.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1010",
+      "category": "architecture",
+      "difficulty": 2,
+      "question": "Which ancient Roman building still has the largest unreinforced concrete dome in the world?",
+      "options": [
+        "The Colosseum",
+        "The Basilica of Maxentius",
+        "The Baths of Caracalla",
+        "The Pantheon"
+      ],
+      "correctIndex": 3,
+      "explanation": "Its oculus, open to the sky, is about nine metres across; rain falls through it onto the marble floor.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1011",
+      "category": "architecture",
+      "difficulty": 3,
+      "question": "Which Renaissance humanist wrote the treatise On the Art of Building?",
+      "options": [
+        "Andrea Palladio",
+        "Leon Battista Alberti",
+        "Sebastiano Serlio",
+        "Donato Bramante"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alberti modelled it on Vitruvius, and also designed the façade of Santa Maria Novella in Florence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1012",
+      "category": "architecture",
+      "difficulty": 2,
+      "question": "Which architect designed the principal buildings of Brasília?",
+      "options": [
+        "Roberto Burle Marx",
+        "Lúcio Costa",
+        "Paulo Mendes da Rocha",
+        "Oscar Niemeyer"
+      ],
+      "correctIndex": 3,
+      "explanation": "Lúcio Costa drew the city plan; Niemeyer designed its cathedral, congress and palaces.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1013",
+      "category": "architecture",
+      "difficulty": 2,
+      "question": "Which Venetian architect's villas, such as La Rotonda, inspired country houses across England and America?",
+      "options": [
+        "Baldassare Longhena",
+        "Jacopo Sansovino",
+        "Andrea Palladio",
+        "Vincenzo Scamozzi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Thomas Jefferson called Palladio's Four Books of Architecture his bible.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-architecture-1014",
+      "category": "architecture",
+      "difficulty": 3,
+      "question": "Which Finnish architect designed the Paimio Sanatorium and the Villa Mairea?",
+      "options": [
+        "Eero Saarinen",
+        "Eliel Saarinen",
+        "Alvar Aalto",
+        "Juha Leiviskä"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aalto also designed furniture for the sanatorium, including a chair angled to ease patients' breathing.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1001",
+      "category": "mythology",
+      "difficulty": 1,
+      "question": "In Norse mythology, what is the name of the great tree that links the worlds?",
+      "options": [
+        "Valhalla",
+        "Bifröst",
+        "Midgard",
+        "Yggdrasil"
+      ],
+      "correctIndex": 3,
+      "explanation": "An eagle sits at its top and a serpent gnaws at its roots, while a squirrel carries insults between them.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1002",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "In Egyptian belief, the heart of the deceased was weighed against the feather of which goddess?",
+      "options": [
+        "Isis",
+        "Hathor",
+        "Maat",
+        "Bastet"
+      ],
+      "correctIndex": 2,
+      "explanation": "If the heart was heavier, it was devoured by Ammit, a creature part crocodile, lion and hippopotamus.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1003",
+      "category": "mythology",
+      "difficulty": 1,
+      "question": "Who in Greek myth stole fire from the gods and gave it to humankind?",
+      "options": [
+        "Epimetheus",
+        "Prometheus",
+        "Hephaestus",
+        "Atlas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Zeus chained him to a rock in the Caucasus, where an eagle ate his liver every day.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1004",
+      "category": "mythology",
+      "difficulty": 1,
+      "question": "Which Mesopotamian king seeks immortality after the death of his friend Enkidu?",
+      "options": [
+        "Ur-Nammu",
+        "Gilgamesh",
+        "Hammurabi",
+        "Sargon of Akkad"
+      ],
+      "correctIndex": 1,
+      "explanation": "He finds a plant of youth at the bottom of the sea, only for a snake to steal it while he bathes.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1005",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "Which Hindu epic tells of the war between the Pandavas and the Kauravas?",
+      "options": [
+        "The Mahabharata",
+        "The Puranas",
+        "The Ramayana",
+        "The Rigveda"
+      ],
+      "correctIndex": 0,
+      "explanation": "Containing the Bhagavad Gita, it is about ten times the length of the Iliad and Odyssey combined.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1006",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "Which Aztec deity was the feathered serpent?",
+      "options": [
+        "Tlaloc",
+        "Tezcatlipoca",
+        "Huitzilopochtli",
+        "Quetzalcoatl"
+      ],
+      "correctIndex": 3,
+      "explanation": "He was associated with wind, learning and the morning star, and worshipped across Mesoamerica.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1007",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "In Virgil's Aeneid, which queen of Carthage loves Aeneas and takes her life when he leaves?",
+      "options": [
+        "Dido",
+        "Camilla",
+        "Creusa",
+        "Lavinia"
+      ],
+      "correctIndex": 0,
+      "explanation": "When Aeneas meets her shade in the underworld, she turns away from him in silence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1008",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "Which Norse god gave an eye at Mímir's well in exchange for wisdom?",
+      "options": [
+        "Thor",
+        "Odin",
+        "Loki",
+        "Tyr"
+      ],
+      "correctIndex": 1,
+      "explanation": "Odin also hung for nine nights on the world tree to win the knowledge of the runes.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1009",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "Which Finnish national epic was compiled by Elias Lönnrot from oral poetry?",
+      "options": [
+        "The Kalevala",
+        "The Kalevipoeg",
+        "The Poetic Edda",
+        "The Nibelungenlied"
+      ],
+      "correctIndex": 0,
+      "explanation": "Published in 1835, it inspired Sibelius and fuelled the movement for Finnish independence.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1010",
+      "category": "mythology",
+      "difficulty": 3,
+      "question": "Which of the Muses presided over epic poetry?",
+      "options": [
+        "Thalia",
+        "Calliope",
+        "Erato",
+        "Clio"
+      ],
+      "correctIndex": 1,
+      "explanation": "Calliope, whose name means beautiful voice, was said to be the mother of Orpheus.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1011",
+      "category": "mythology",
+      "difficulty": 3,
+      "question": "Which Japanese sun goddess hid in a cave, plunging the world into darkness?",
+      "options": [
+        "Benzaiten",
+        "Amaterasu",
+        "Izanami",
+        "Inari"
+      ],
+      "correctIndex": 1,
+      "explanation": "The other gods lured her out with a mirror, a jewel and a bawdy dance that made them roar with laughter.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-mythology-1012",
+      "category": "mythology",
+      "difficulty": 2,
+      "question": "In Greek myth, whose thread helped Theseus escape the labyrinth of the Minotaur?",
+      "options": [
+        "Medea",
+        "Phaedra",
+        "Ariadne",
+        "Pasiphaë"
+      ],
+      "correctIndex": 2,
+      "explanation": "Theseus later abandoned her on Naxos, where she was found by the god Dionysus.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1001",
+      "category": "religion",
+      "difficulty": 2,
+      "question": "Which Maurya emperor converted to Buddhism and carved edicts on pillars across India?",
+      "options": [
+        "Bindusara",
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Kanishka"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ashoka's lion capital at Sarnath is now the national emblem of India.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1002",
+      "category": "religion",
+      "difficulty": 2,
+      "question": "Which Roman emperor convened the Council of Nicaea in 325?",
+      "options": [
+        "Justinian the First",
+        "Theodosius the First",
+        "Constantine the Great",
+        "Diocletian"
+      ],
+      "correctIndex": 2,
+      "explanation": "The council produced the first version of the Nicene Creed.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1003",
+      "category": "religion",
+      "difficulty": 2,
+      "question": "Near which site were the Dead Sea Scrolls discovered in 1947?",
+      "options": [
+        "Ein Gedi",
+        "Qumran",
+        "Masada",
+        "Jericho"
+      ],
+      "correctIndex": 1,
+      "explanation": "According to the usual account, a Bedouin shepherd found the first scrolls in a cave while searching for a stray goat.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1004",
+      "category": "religion",
+      "difficulty": 1,
+      "question": "Which document did Martin Luther publish in Wittenberg in 1517?",
+      "options": [
+        "The Augsburg Confession",
+        "The Ninety-five Theses",
+        "The Edict of Worms",
+        "The Small Catechism"
+      ],
+      "correctIndex": 1,
+      "explanation": "The theses attacked the sale of indulgences. Whether he really nailed them to a church door is debated.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1005",
+      "category": "religion",
+      "difficulty": 3,
+      "question": "Which language did Jesus most likely speak in daily life?",
+      "options": [
+        "Greek",
+        "Aramaic",
+        "Hebrew",
+        "Latin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aramaic was the common language of Judea and Galilee; a few Aramaic phrases survive in the Greek Gospels.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1006",
+      "category": "religion",
+      "difficulty": 3,
+      "question": "Who was the first Sikh Guru?",
+      "options": [
+        "Guru Angad",
+        "Guru Arjan",
+        "Guru Gobind Singh",
+        "Guru Nanak"
+      ],
+      "correctIndex": 3,
+      "explanation": "Born in 1469 in the Punjab, Nanak taught devotion to one God beyond the divisions of Hindu and Muslim.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-religion-1007",
+      "category": "religion",
+      "difficulty": 3,
+      "question": "In which city did the Prophet Muhammad establish the first Muslim community after the Hijra of 622?",
+      "options": [
+        "Jerusalem",
+        "Medina",
+        "Taif",
+        "Mecca"
+      ],
+      "correctIndex": 1,
+      "explanation": "The city, previously called Yathrib, became known as the City of the Prophet.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1001",
+      "category": "geography",
+      "difficulty": 2,
+      "question": "At which city do the Blue Nile and the White Nile meet?",
+      "options": [
+        "Juba",
+        "Khartoum",
+        "Cairo",
+        "Aswan"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Blue Nile, rising in Ethiopia, supplies most of the river's water and silt during the flood season.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1002",
+      "category": "geography",
+      "difficulty": 2,
+      "question": "Which is the deepest lake in the world?",
+      "options": [
+        "The Caspian Sea",
+        "Lake Baikal",
+        "Lake Tanganyika",
+        "Lake Superior"
+      ],
+      "correctIndex": 1,
+      "explanation": "Baikal, in Siberia, is over sixteen hundred metres deep and holds about a fifth of the world's unfrozen fresh surface water.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1003",
+      "category": "geography",
+      "difficulty": 1,
+      "question": "Which strait separates Europe from Africa?",
+      "options": [
+        "The Strait of Hormuz",
+        "The Strait of Messina",
+        "The Strait of Gibraltar",
+        "The Bosporus"
+      ],
+      "correctIndex": 2,
+      "explanation": "At its narrowest it is about fourteen kilometres wide. The ancients called its two headlands the Pillars of Hercules.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1004",
+      "category": "geography",
+      "difficulty": 1,
+      "question": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Adelaide",
+        "Melbourne",
+        "Canberra"
+      ],
+      "correctIndex": 3,
+      "explanation": "Canberra was purpose-built as a compromise between rivals Sydney and Melbourne; its plan was designed by Walter Burley Griffin and Marion Mahony Griffin.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1005",
+      "category": "geography",
+      "difficulty": 1,
+      "question": "In which country is Mount Kilimanjaro?",
+      "options": [
+        "Uganda",
+        "Kenya",
+        "Ethiopia",
+        "Tanzania"
+      ],
+      "correctIndex": 3,
+      "explanation": "It is the highest mountain in Africa and the tallest free-standing mountain in the world.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1006",
+      "category": "geography",
+      "difficulty": 2,
+      "question": "Which is the driest non-polar desert on Earth?",
+      "options": [
+        "The Sahara",
+        "The Namib",
+        "The Atacama",
+        "The Gobi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Some weather stations in the Atacama, in northern Chile, have never recorded rain.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1007",
+      "category": "geography",
+      "difficulty": 1,
+      "question": "Which river flows through Vienna, Bratislava, Budapest and Belgrade?",
+      "options": [
+        "The Danube",
+        "The Elbe",
+        "The Rhine",
+        "The Vistula"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Danube passes through or borders ten countries, more than any other river in the world.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1008",
+      "category": "geography",
+      "difficulty": 4,
+      "question": "Counting its overseas territories, which country spans the most time zones?",
+      "options": [
+        "Russia",
+        "France",
+        "The United States",
+        "The United Kingdom"
+      ],
+      "correctIndex": 1,
+      "explanation": "From French Polynesia to New Caledonia, France covers twelve time zones, more than any other country.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1009",
+      "category": "geography",
+      "difficulty": 1,
+      "question": "In which modern country is the ancient rock-cut city of Petra?",
+      "options": [
+        "Egypt",
+        "Jordan",
+        "Syria",
+        "Lebanon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Petra was the capital of the Nabataeans, who grew rich from the incense trade.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1010",
+      "category": "geography",
+      "difficulty": 2,
+      "question": "Which is the longest river entirely within Europe?",
+      "options": [
+        "The Volga",
+        "The Rhine",
+        "The Dnieper",
+        "The Danube"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Volga flows about three and a half thousand kilometres to the Caspian Sea.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1011",
+      "category": "geography",
+      "difficulty": 3,
+      "question": "Which city stands on both sides of the Bosporus, in Europe and Asia?",
+      "options": [
+        "Trabzon",
+        "Ankara",
+        "Izmir",
+        "Istanbul"
+      ],
+      "correctIndex": 3,
+      "explanation": "As Byzantium and then Constantinople it was a capital for some sixteen centuries.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1012",
+      "category": "geography",
+      "difficulty": 3,
+      "question": "Which mountain range runs along the border between Europe and Asia in Russia?",
+      "options": [
+        "The Urals",
+        "The Caucasus",
+        "The Carpathians",
+        "The Altai"
+      ],
+      "correctIndex": 0,
+      "explanation": "The Urals are ancient and worn down, rising to less than two thousand metres.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-geography-1013",
+      "category": "geography",
+      "difficulty": 3,
+      "question": "What is the largest island in the Mediterranean Sea?",
+      "options": [
+        "Crete",
+        "Sardinia",
+        "Cyprus",
+        "Sicily"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sicily is also home to Etna, one of the most active volcanoes in the world.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1001",
+      "category": "linguistics",
+      "difficulty": 3,
+      "question": "Michael Ventris deciphered Linear B in 1952. Which language did it turn out to record?",
+      "options": [
+        "Hittite",
+        "Minoan",
+        "An early form of Greek",
+        "Phoenician"
+      ],
+      "correctIndex": 2,
+      "explanation": "The tablets, from Knossos and Pylos, are mostly palace inventories of goods, livestock and workers.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1002",
+      "category": "linguistics",
+      "difficulty": 2,
+      "question": "To which language family do Finnish and Hungarian belong?",
+      "options": [
+        "Semitic",
+        "Turkic",
+        "Uralic",
+        "Indo-European"
+      ],
+      "correctIndex": 2,
+      "explanation": "Estonian is a close relative of Finnish, while Hungarian's nearest relatives are spoken in western Siberia.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1003",
+      "category": "linguistics",
+      "difficulty": 2,
+      "question": "Which Korean king promulgated the Hangul alphabet in 1446?",
+      "options": [
+        "Sejong the Great",
+        "Gwanggaeto",
+        "Taejo",
+        "Jeongjo"
+      ],
+      "correctIndex": 0,
+      "explanation": "Its letters were designed to reflect the shape of the mouth and tongue when making each sound.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1004",
+      "category": "linguistics",
+      "difficulty": 4,
+      "question": "Which ancient grammarian composed the Ashtadhyayi, a grammar of Sanskrit in about four thousand rules?",
+      "options": [
+        "Patañjali",
+        "Kālidāsa",
+        "Bhartṛhari",
+        "Pāṇini"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pāṇini's grammar is so compact and rigorous that modern linguists and computer scientists still study it.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1005",
+      "category": "linguistics",
+      "difficulty": 2,
+      "question": "From which language did English borrow the words algebra, alchemy and zenith?",
+      "options": [
+        "Greek",
+        "Latin",
+        "Persian",
+        "Arabic"
+      ],
+      "correctIndex": 3,
+      "explanation": "Many came through medieval Latin translations of Arabic scientific works made in Spain and Sicily.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1006",
+      "category": "linguistics",
+      "difficulty": 2,
+      "question": "Which constructed language did L. L. Zamenhof publish in 1887?",
+      "options": [
+        "Interlingua",
+        "Ido",
+        "Esperanto",
+        "Volapük"
+      ],
+      "correctIndex": 2,
+      "explanation": "Zamenhof grew up in Białystok, where Polish, Russian, Yiddish and German speakers often misunderstood each other.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-linguistics-1007",
+      "category": "linguistics",
+      "difficulty": 3,
+      "question": "Which script was used to write the Hittite language?",
+      "options": [
+        "Hieroglyphics",
+        "Cuneiform",
+        "Linear A",
+        "The Phoenician alphabet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bedřich Hrozný showed in 1915 that Hittite was Indo-European, the oldest attested member of the family.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1001",
+      "category": "film",
+      "difficulty": 1,
+      "question": "Who directed Seven Samurai?",
+      "options": [
+        "Kenji Mizoguchi",
+        "Akira Kurosawa",
+        "Yasujirō Ozu",
+        "Masaki Kobayashi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Released in 1954, it was remade in Hollywood as The Magnificent Seven.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1002",
+      "category": "film",
+      "difficulty": 1,
+      "question": "Which Swedish director made The Seventh Seal, in which a knight plays chess with Death?",
+      "options": [
+        "Victor Sjöström",
+        "Bo Widerberg",
+        "Jan Troell",
+        "Ingmar Bergman"
+      ],
+      "correctIndex": 3,
+      "explanation": "Bergman said the image came from medieval church paintings he had seen as a child.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1003",
+      "category": "film",
+      "difficulty": 2,
+      "question": "Which Soviet director made Battleship Potemkin, with its Odessa Steps sequence?",
+      "options": [
+        "Dziga Vertov",
+        "Andrei Tarkovsky",
+        "Vsevolod Pudovkin",
+        "Sergei Eisenstein"
+      ],
+      "correctIndex": 3,
+      "explanation": "The massacre on the steps never happened as shown, but the sequence became one of the most studied in film history.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1004",
+      "category": "film",
+      "difficulty": 1,
+      "question": "Who directed La Dolce Vita, released in 1960?",
+      "options": [
+        "Federico Fellini",
+        "Michelangelo Antonioni",
+        "Roberto Rossellini",
+        "Luchino Visconti"
+      ],
+      "correctIndex": 0,
+      "explanation": "The film gave the world the word paparazzi, from the name of a photographer character, Paparazzo.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1005",
+      "category": "film",
+      "difficulty": 2,
+      "question": "Which Indian director made the Apu Trilogy?",
+      "options": [
+        "Guru Dutt",
+        "Ritwik Ghatak",
+        "Mrinal Sen",
+        "Satyajit Ray"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ray made the first film, Pather Panchali, on a shoestring, pawning his wife's jewellery to continue shooting.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1006",
+      "category": "film",
+      "difficulty": 3,
+      "question": "Which French director made The Rules of the Game, released in 1939?",
+      "options": [
+        "Jean Vigo",
+        "Jean Renoir",
+        "René Clair",
+        "Marcel Carné"
+      ],
+      "correctIndex": 1,
+      "explanation": "The son of the painter Pierre-Auguste Renoir, he played one of the leading roles himself.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-film-1007",
+      "category": "film",
+      "difficulty": 3,
+      "question": "Which Soviet director made Solaris and Andrei Rublev?",
+      "options": [
+        "Sergei Parajanov",
+        "Sergei Bondarchuk",
+        "Grigori Chukhrai",
+        "Andrei Tarkovsky"
+      ],
+      "correctIndex": 3,
+      "explanation": "Tarkovsky called his book on film-making Sculpting in Time.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-economics-1001",
+      "category": "economics",
+      "difficulty": 1,
+      "question": "Who wrote The Wealth of Nations, published in 1776?",
+      "options": [
+        "David Ricardo",
+        "David Hume",
+        "Adam Smith",
+        "Thomas Malthus"
+      ],
+      "correctIndex": 2,
+      "explanation": "Smith was a professor of moral philosophy in Glasgow; the book famously opens with the division of labour in a pin factory.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-economics-1002",
+      "category": "economics",
+      "difficulty": 1,
+      "question": "Which economist wrote The General Theory of Employment, Interest and Money in 1936?",
+      "options": [
+        "Joseph Schumpeter",
+        "Milton Friedman",
+        "John Maynard Keynes",
+        "Friedrich Hayek"
+      ],
+      "correctIndex": 2,
+      "explanation": "Keynes was also a member of the Bloomsbury Group and married the Russian ballerina Lydia Lopokova.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-economics-1003",
+      "category": "economics",
+      "difficulty": 2,
+      "question": "With which economist is the theory of comparative advantage chiefly associated?",
+      "options": [
+        "Adam Smith",
+        "John Stuart Mill",
+        "David Ricardo",
+        "Jean-Baptiste Say"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ricardo's famous example was England trading cloth for Portuguese wine.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-economics-1004",
+      "category": "economics",
+      "difficulty": 2,
+      "question": "Which speculative bubble collapsed in the Dutch Republic in February 1637?",
+      "options": [
+        "Railway mania",
+        "The Mississippi Bubble",
+        "Tulip mania",
+        "The South Sea Bubble"
+      ],
+      "correctIndex": 2,
+      "explanation": "At its height single bulbs reportedly changed hands for the price of a house in Amsterdam.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-economics-1005",
+      "category": "economics",
+      "difficulty": 3,
+      "question": "Which economist wrote An Essay on the Principle of Population, warning that population outgrows food supply?",
+      "options": [
+        "Thomas Malthus",
+        "Jeremy Bentham",
+        "John Stuart Mill",
+        "David Ricardo"
+      ],
+      "correctIndex": 0,
+      "explanation": "The essay of 1798 later influenced both Darwin and Wallace in conceiving natural selection.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1001",
+      "category": "medicine",
+      "difficulty": 1,
+      "question": "Who developed vaccination against smallpox in 1796?",
+      "options": [
+        "Louis Pasteur",
+        "Robert Koch",
+        "Edward Jenner",
+        "Joseph Lister"
+      ],
+      "correctIndex": 2,
+      "explanation": "The word vaccine comes from the Latin vacca, cow, because Jenner used material from cowpox.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1002",
+      "category": "medicine",
+      "difficulty": 1,
+      "question": "Who discovered penicillin in 1928?",
+      "options": [
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Howard Florey",
+        "Ernst Chain"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fleming noticed mould killing bacteria in a dish left out while he was on holiday. Florey and Chain later turned it into a usable drug.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1003",
+      "category": "medicine",
+      "difficulty": 2,
+      "question": "Which surgeon pioneered antiseptic surgery using carbolic acid in the 1860s?",
+      "options": [
+        "Ignaz Semmelweis",
+        "Joseph Lister",
+        "James Young Simpson",
+        "Ambroise Paré"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lister was inspired by Pasteur's work showing that microorganisms cause putrefaction.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1004",
+      "category": "medicine",
+      "difficulty": 2,
+      "question": "Which physician introduced handwashing in a Vienna maternity clinic in 1847, sharply reducing deaths?",
+      "options": [
+        "Rudolf Virchow",
+        "Joseph Lister",
+        "Ignaz Semmelweis",
+        "Robert Koch"
+      ],
+      "correctIndex": 2,
+      "explanation": "His colleagues largely rejected his findings, and he died in an asylum in 1865.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1005",
+      "category": "medicine",
+      "difficulty": 2,
+      "question": "Which scientist identified the bacterium that causes tuberculosis, in 1882?",
+      "options": [
+        "Paul Ehrlich",
+        "Louis Pasteur",
+        "Emil von Behring",
+        "Robert Koch"
+      ],
+      "correctIndex": 3,
+      "explanation": "The date of his announcement, the twenty-fourth of March, is now World Tuberculosis Day.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1006",
+      "category": "medicine",
+      "difficulty": 1,
+      "question": "Who discovered X-rays in 1895?",
+      "options": [
+        "Wilhelm Röntgen",
+        "Henri Becquerel",
+        "Marie Curie",
+        "Nikola Tesla"
+      ],
+      "correctIndex": 0,
+      "explanation": "One of the first X-ray images showed the bones of his wife's hand, with her wedding ring.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1007",
+      "category": "medicine",
+      "difficulty": 3,
+      "question": "At which university was insulin first isolated for treating diabetes, in 1921 and 1922?",
+      "options": [
+        "The University of Oxford",
+        "The University of Copenhagen",
+        "The University of Toronto",
+        "Johns Hopkins University"
+      ],
+      "correctIndex": 2,
+      "explanation": "Frederick Banting and John Macleod received the Nobel Prize, and shared it with their colleagues Charles Best and James Collip.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1008",
+      "category": "medicine",
+      "difficulty": 2,
+      "question": "Which Persian physician wrote The Canon of Medicine?",
+      "options": [
+        "Al-Razi",
+        "Ibn al-Nafis",
+        "Ibn Sina",
+        "Al-Zahrawi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Known in Latin as Avicenna, his Canon was a standard medical textbook in Europe for some six hundred years.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1009",
+      "category": "medicine",
+      "difficulty": 1,
+      "question": "Which nurse used statistics to drive reforms in military hospitals during the Crimean War?",
+      "options": [
+        "Edith Cavell",
+        "Florence Nightingale",
+        "Clara Barton",
+        "Mary Seacole"
+      ],
+      "correctIndex": 1,
+      "explanation": "She invented a form of pie chart, the polar area diagram, to show deaths from preventable disease.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-medicine-1010",
+      "category": "medicine",
+      "difficulty": 3,
+      "question": "Which thirteenth-century Arab physician first described the pulmonary circulation of the blood?",
+      "options": [
+        "Ibn al-Nafis",
+        "Maimonides",
+        "Al-Razi",
+        "Ibn Sina"
+      ],
+      "correctIndex": 0,
+      "explanation": "He worked in Cairo and Damascus; his description preceded Harvey's work by nearly four centuries.",
+      "timeLimitSeconds": null
+    }
+  ]
+}

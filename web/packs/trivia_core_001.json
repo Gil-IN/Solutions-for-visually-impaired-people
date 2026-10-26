@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "packId": "trivia-core-001",
+  "game": "trivia",
+  "title": "Survival Trivia — Core Pack 1",
+  "language": "en",
+  "items": [
+    {
+      "id": "tr-visual-0001",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "question": "Which painter created The Ambassadors of 1533, with its anamorphic skull stretched across the foreground?",
+      "options": [
+        "Hans Holbein the Younger",
+        "Albrecht Dürer",
+        "Lucas Cranach the Elder",
+        "Jan van Eyck"
+      ],
+      "correctIndex": 0,
+      "explanation": "Holbein's double portrait hangs in the National Gallery in London; the skull resolves only when viewed from an oblique angle.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-science-0001",
+      "category": "science",
+      "difficulty": 3,
+      "question": "In July 1898 Marie and Pierre Curie announced a new element, named after Marie's homeland. Which was it?",
+      "options": [
+        "Polonium",
+        "Radium",
+        "Francium",
+        "Germanium"
+      ],
+      "correctIndex": 0,
+      "explanation": "Polonium honoured Poland, then partitioned and absent from the map; radium followed in December of the same year.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-history-0001",
+      "category": "history",
+      "difficulty": 4,
+      "question": "The Rosetta Stone records a priestly decree issued in honour of which ruler?",
+      "options": [
+        "Ptolemy the Fifth",
+        "Cleopatra the Seventh",
+        "Ramesses the Second",
+        "Alexander the Great"
+      ],
+      "correctIndex": 0,
+      "explanation": "The decree of Memphis, of 196 BCE, was inscribed in hieroglyphic, Demotic and Greek, which allowed Champollion to decipher hieroglyphs in 1822.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-literature-0001",
+      "category": "literature",
+      "difficulty": 4,
+      "question": "Which novel opens in the provincial town of Verrières, home of the ambitious Julien Sorel?",
+      "options": [
+        "The Red and the Black",
+        "Madame Bovary",
+        "Père Goriot",
+        "Germinal"
+      ],
+      "correctIndex": 0,
+      "explanation": "Stendhal's novel of 1830 follows Julien Sorel from Verrières to Besançon and Paris.",
+      "timeLimitSeconds": null
+    },
+    {
+      "id": "tr-music-0001",
+      "category": "music",
+      "difficulty": 2,
+      "question": "Franz Xaver Süssmayr is best remembered for completing which unfinished work?",
+      "options": [
+        "Mozart's Requiem",
+        "Schubert's Unfinished Symphony",
+        "Bruckner's Ninth Symphony",
+        "Puccini's Turandot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Mozart died in December 1791 with the Requiem incomplete; his widow Constanze entrusted its completion to his pupil Süssmayr.",
+      "timeLimitSeconds": 20
+    }
+  ]
+}

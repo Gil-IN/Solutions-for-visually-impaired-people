@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "packId": "memory-core-001",
+  "game": "memory",
+  "title": "Auditory Memory — Core Pack 1",
+  "language": "en",
+  "items": [
+    {
+      "id": "mm-music-0001",
+      "category": "music",
+      "difficulty": 3,
+      "theme": "Composers and their works",
+      "instructions": "Pair each composer with one of their works.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Gustav Mahler",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Das Lied von der Erde",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Hector Berlioz",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Symphonie fantastique",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Modest Mussorgsky",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Boris Godunov",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Leoš Janáček",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Cunning Little Vixen",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Bedřich Smetana",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Má vlast",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Gabriel Fauré",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Requiem in D minor",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    },
+    {
+      "id": "mm-philosophy-0001",
+      "category": "philosophy",
+      "difficulty": 3,
+      "theme": "Thinkers and their books",
+      "instructions": "Pair each thinker with the book they wrote.",
+      "pairs": [
+        {
+          "a": {
+            "spoken": "Baruch Spinoza",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Ethics",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Michel de Montaigne",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Essays",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Blaise Pascal",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Pensées",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Thomas Hobbes",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Leviathan",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Søren Kierkegaard",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "Fear and Trembling",
+            "audioFile": null
+          }
+        },
+        {
+          "a": {
+            "spoken": "Boethius",
+            "audioFile": null
+          },
+          "b": {
+            "spoken": "The Consolation of Philosophy",
+            "audioFile": null
+          }
+        }
+      ],
+      "explanation": null
+    }
+  ]
+}

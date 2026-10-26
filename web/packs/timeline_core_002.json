@@ -1,0 +1,2182 @@
+{
+  "schemaVersion": 1,
+  "packId": "timeline-core-002",
+  "game": "timeline",
+  "title": "Core Pack 2",
+  "language": "en",
+  "items": [
+    {
+      "id": "tl-philosophy-1001",
+      "category": "philosophy",
+      "difficulty": 3,
+      "prompt": "Four books that shaped modern philosophy.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Kant publishes the Critique of Pure Reason",
+          "year": 1781,
+          "month": null,
+          "day": null,
+          "dateLabel": "1781"
+        },
+        {
+          "id": "b",
+          "text": "Spinoza's Ethics is published, shortly after his death",
+          "year": 1677,
+          "month": null,
+          "day": null,
+          "dateLabel": "1677"
+        },
+        {
+          "id": "c",
+          "text": "Hegel publishes The Phenomenology of Spirit",
+          "year": 1807,
+          "month": null,
+          "day": null,
+          "dateLabel": "1807"
+        },
+        {
+          "id": "d",
+          "text": "Descartes publishes his Discourse on Method",
+          "year": 1637,
+          "month": null,
+          "day": null,
+          "dateLabel": "1637"
+        }
+      ],
+      "explanation": "Spinoza's Ethics was too dangerous to publish in his lifetime. Hegel finished the Phenomenology as Napoleon's army fought outside Jena."
+    },
+    {
+      "id": "tl-science-1001",
+      "category": "science",
+      "difficulty": 2,
+      "prompt": "Four milestones in our picture of the heavens.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Copernicus publishes On the Revolutions of the Heavenly Spheres",
+          "year": 1543,
+          "month": null,
+          "day": null,
+          "dateLabel": "1543"
+        },
+        {
+          "id": "b",
+          "text": "Newton's Principia sets out the law of universal gravitation",
+          "year": 1687,
+          "month": 7,
+          "day": null,
+          "dateLabel": "July 1687"
+        },
+        {
+          "id": "c",
+          "text": "Galileo's Starry Messenger reports the moons of Jupiter",
+          "year": 1610,
+          "month": 3,
+          "day": null,
+          "dateLabel": "March 1610"
+        },
+        {
+          "id": "d",
+          "text": "William Herschel discovers the planet Uranus",
+          "year": 1781,
+          "month": 3,
+          "day": 13,
+          "dateLabel": "March 1781"
+        }
+      ],
+      "explanation": "Herschel, also a composer and oboist, first thought Uranus was a comet. It was the first planet discovered since antiquity."
+    },
+    {
+      "id": "tl-medicine-1001",
+      "category": "medicine",
+      "difficulty": 2,
+      "prompt": "Four turning points in the history of medicine.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Edward Jenner inoculates a boy with cowpox to protect against smallpox",
+          "year": 1796,
+          "month": 5,
+          "day": null,
+          "dateLabel": "May 1796"
+        },
+        {
+          "id": "b",
+          "text": "Alexander Fleming notices mould killing bacteria in a dish",
+          "year": 1928,
+          "month": 9,
+          "day": null,
+          "dateLabel": "September 1928"
+        },
+        {
+          "id": "c",
+          "text": "Vesalius publishes On the Fabric of the Human Body",
+          "year": 1543,
+          "month": null,
+          "day": null,
+          "dateLabel": "1543"
+        },
+        {
+          "id": "d",
+          "text": "Joseph Lister publishes his method of antiseptic surgery",
+          "year": 1867,
+          "month": null,
+          "day": null,
+          "dateLabel": "1867"
+        }
+      ],
+      "explanation": "Vesalius corrected many of Galen's errors by dissecting human bodies himself, in the same year that Copernicus published his astronomy."
+    },
+    {
+      "id": "tl-history-1001",
+      "category": "history",
+      "difficulty": 4,
+      "prompt": "The great age of Portuguese and Spanish voyages. Order these closely spaced events.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Columbus reaches the Caribbean",
+          "year": 1492,
+          "month": 10,
+          "day": 12,
+          "dateLabel": "October 1492"
+        },
+        {
+          "id": "b",
+          "text": "Pedro Álvares Cabral reaches the coast of Brazil",
+          "year": 1500,
+          "month": 4,
+          "day": 22,
+          "dateLabel": "April 1500"
+        },
+        {
+          "id": "c",
+          "text": "Vasco da Gama reaches Calicut in India",
+          "year": 1498,
+          "month": 5,
+          "day": 20,
+          "dateLabel": "May 1498"
+        },
+        {
+          "id": "d",
+          "text": "Magellan's fleet sets sail from Spain",
+          "year": 1519,
+          "month": 9,
+          "day": 20,
+          "dateLabel": "September 1519"
+        }
+      ],
+      "explanation": "Cabral was on his way to India, following da Gama's route, when he swung far out into the Atlantic and sighted Brazil."
+    },
+    {
+      "id": "tl-literature-1001",
+      "category": "literature",
+      "difficulty": 2,
+      "prompt": "Four landmarks of Russian literature.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Gogol publishes the first part of Dead Souls",
+          "year": 1842,
+          "month": null,
+          "day": null,
+          "dateLabel": "1842"
+        },
+        {
+          "id": "b",
+          "text": "Dostoevsky's Crime and Punishment is serialised",
+          "year": 1866,
+          "month": null,
+          "day": null,
+          "dateLabel": "1866"
+        },
+        {
+          "id": "c",
+          "text": "Tolstoy's Anna Karenina appears in book form",
+          "year": 1878,
+          "month": null,
+          "day": null,
+          "dateLabel": "1878"
+        },
+        {
+          "id": "d",
+          "text": "Pushkin's Eugene Onegin is published complete",
+          "year": 1833,
+          "month": null,
+          "day": null,
+          "dateLabel": "1833"
+        }
+      ],
+      "explanation": "Gogol burned the manuscript of the second part of Dead Souls shortly before his death in 1852."
+    },
+    {
+      "id": "tl-visual_arts-1001",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "prompt": "Four moments in Florentine Renaissance art.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Michelangelo's David is unveiled in the Piazza della Signoria",
+          "year": 1504,
+          "month": 9,
+          "day": 8,
+          "dateLabel": "September 1504"
+        },
+        {
+          "id": "b",
+          "text": "Florence Cathedral, crowned by Brunelleschi's dome, is consecrated",
+          "year": 1436,
+          "month": 3,
+          "day": 25,
+          "dateLabel": "March 1436"
+        },
+        {
+          "id": "c",
+          "text": "The Sistine Chapel ceiling is unveiled",
+          "year": 1512,
+          "month": 10,
+          "day": 31,
+          "dateLabel": "October 1512"
+        },
+        {
+          "id": "d",
+          "text": "Ghiberti wins the competition for the Baptistery doors",
+          "year": 1401,
+          "month": null,
+          "day": null,
+          "dateLabel": "1401"
+        }
+      ],
+      "explanation": "Brunelleschi lost the Baptistery doors competition to Ghiberti, then turned to architecture and built the dome."
+    },
+    {
+      "id": "tl-music-1001",
+      "category": "music",
+      "difficulty": 3,
+      "prompt": "Four premieres that remade the music of the twentieth century.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Schoenberg's Pierrot lunaire is first performed in Berlin",
+          "year": 1912,
+          "month": 10,
+          "day": null,
+          "dateLabel": "October 1912"
+        },
+        {
+          "id": "b",
+          "text": "Stravinsky's The Rite of Spring causes uproar in Paris",
+          "year": 1913,
+          "month": 5,
+          "day": 29,
+          "dateLabel": "May 1913"
+        },
+        {
+          "id": "c",
+          "text": "Shostakovich's Fifth Symphony is first performed in Leningrad",
+          "year": 1937,
+          "month": 11,
+          "day": null,
+          "dateLabel": "November 1937"
+        },
+        {
+          "id": "d",
+          "text": "Debussy's Prelude to the Afternoon of a Faun is first performed",
+          "year": 1894,
+          "month": 12,
+          "day": null,
+          "dateLabel": "December 1894"
+        }
+      ],
+      "explanation": "Pierre Boulez said that modern music was awakened by Debussy's faun. Shostakovich's Fifth followed his official disgrace of 1936."
+    },
+    {
+      "id": "tl-history-1002",
+      "category": "history",
+      "difficulty": 1,
+      "prompt": "Four revolutions of the Atlantic world.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Crowds storm the Bastille in Paris",
+          "year": 1789,
+          "month": 7,
+          "day": 14,
+          "dateLabel": "July 1789"
+        },
+        {
+          "id": "b",
+          "text": "Haiti declares its independence from France",
+          "year": 1804,
+          "month": 1,
+          "day": 1,
+          "dateLabel": "January 1804"
+        },
+        {
+          "id": "c",
+          "text": "The American Declaration of Independence is adopted",
+          "year": 1776,
+          "month": 7,
+          "day": 4,
+          "dateLabel": "July 1776"
+        },
+        {
+          "id": "d",
+          "text": "Revolutions break out across Europe in the Springtime of Peoples",
+          "year": 1848,
+          "month": 2,
+          "day": null,
+          "dateLabel": "1848"
+        }
+      ],
+      "explanation": "Haiti became the first nation founded by formerly enslaved people, and the second independent republic in the Americas."
+    },
+    {
+      "id": "tl-history-1003",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "From the new capital of Rome to the codification of its law.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Visigoths under Alaric sack Rome",
+          "year": 410,
+          "month": 8,
+          "day": 24,
+          "dateLabel": "410"
+        },
+        {
+          "id": "b",
+          "text": "Romulus Augustulus, the last Western emperor, is deposed",
+          "year": 476,
+          "month": null,
+          "day": null,
+          "dateLabel": "476"
+        },
+        {
+          "id": "c",
+          "text": "The first edition of Justinian's Code is issued",
+          "year": 529,
+          "month": 4,
+          "day": null,
+          "dateLabel": "529"
+        },
+        {
+          "id": "d",
+          "text": "Constantine dedicates Constantinople as his capital",
+          "year": 330,
+          "month": 5,
+          "day": 11,
+          "dateLabel": "330"
+        }
+      ],
+      "explanation": "The sack of Rome in 410 prompted Augustine to write The City of God."
+    },
+    {
+      "id": "tl-history-1004",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "Four turning points of the early Islamic world.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Prophet Muhammad and his followers migrate from Mecca to Medina",
+          "year": 622,
+          "month": null,
+          "day": null,
+          "dateLabel": "622"
+        },
+        {
+          "id": "b",
+          "text": "Charles Martel halts an Umayyad army between Tours and Poitiers",
+          "year": 732,
+          "month": 10,
+          "day": null,
+          "dateLabel": "732"
+        },
+        {
+          "id": "c",
+          "text": "The Fatimids found the city of Cairo",
+          "year": 969,
+          "month": null,
+          "day": null,
+          "dateLabel": "969"
+        },
+        {
+          "id": "d",
+          "text": "The Abbasid caliph al-Mansur founds Baghdad",
+          "year": 762,
+          "month": null,
+          "day": null,
+          "dateLabel": "762"
+        }
+      ],
+      "explanation": "The Hijra of 622 marks the beginning of the Islamic calendar. Al-Mansur's Baghdad was laid out as a perfect circle."
+    },
+    {
+      "id": "tl-history-1005",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four turning points in the history of Japan.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Japan defeats the Russian fleet at Tsushima",
+          "year": 1905,
+          "month": 5,
+          "day": 27,
+          "dateLabel": "May 1905"
+        },
+        {
+          "id": "b",
+          "text": "The Meiji Restoration returns power to the emperor",
+          "year": 1868,
+          "month": 1,
+          "day": 3,
+          "dateLabel": "January 1868"
+        },
+        {
+          "id": "c",
+          "text": "Tokugawa Ieyasu wins the Battle of Sekigahara",
+          "year": 1600,
+          "month": 10,
+          "day": 21,
+          "dateLabel": "October 1600"
+        },
+        {
+          "id": "d",
+          "text": "Commodore Perry's black ships arrive in Edo Bay",
+          "year": 1853,
+          "month": 7,
+          "day": 8,
+          "dateLabel": "July 1853"
+        }
+      ],
+      "explanation": "Tsushima was the first great modern victory of an Asian power over a European one."
+    },
+    {
+      "id": "tl-history-1006",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "The rise and fall of the Ming dynasty.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Zhu Yuanzhang founds the Ming dynasty",
+          "year": 1368,
+          "month": null,
+          "day": null,
+          "dateLabel": "1368"
+        },
+        {
+          "id": "b",
+          "text": "Rebels under Li Zicheng capture Beijing, and the last Ming emperor dies",
+          "year": 1644,
+          "month": 4,
+          "day": null,
+          "dateLabel": "1644"
+        },
+        {
+          "id": "c",
+          "text": "Zheng He sets out on his first great voyage",
+          "year": 1405,
+          "month": null,
+          "day": null,
+          "dateLabel": "1405"
+        },
+        {
+          "id": "d",
+          "text": "The Forbidden City in Beijing is completed",
+          "year": 1420,
+          "month": null,
+          "day": null,
+          "dateLabel": "1420"
+        }
+      ],
+      "explanation": "Zhu Yuanzhang was born a poor peasant and had been a Buddhist monk and a beggar before leading the rebellion against the Mongol Yuan."
+    },
+    {
+      "id": "tl-literature-1002",
+      "category": "literature",
+      "difficulty": 2,
+      "prompt": "Four landmarks of English letters.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Milton's Paradise Lost appears in ten books",
+          "year": 1667,
+          "month": null,
+          "day": null,
+          "dateLabel": "1667"
+        },
+        {
+          "id": "b",
+          "text": "Wordsworth and Coleridge publish Lyrical Ballads",
+          "year": 1798,
+          "month": null,
+          "day": null,
+          "dateLabel": "1798"
+        },
+        {
+          "id": "c",
+          "text": "Samuel Johnson's Dictionary of the English Language is published",
+          "year": 1755,
+          "month": 4,
+          "day": null,
+          "dateLabel": "April 1755"
+        },
+        {
+          "id": "d",
+          "text": "Shakespeare's First Folio is published",
+          "year": 1623,
+          "month": null,
+          "day": null,
+          "dateLabel": "1623"
+        }
+      ],
+      "explanation": "Without the First Folio, some eighteen of Shakespeare's plays, including Macbeth and The Tempest, might have been lost."
+    },
+    {
+      "id": "tl-science-1002",
+      "category": "science",
+      "difficulty": 3,
+      "prompt": "Four steps into the quantum world.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Rutherford proposes that the atom has a tiny, dense nucleus",
+          "year": 1911,
+          "month": null,
+          "day": null,
+          "dateLabel": "1911"
+        },
+        {
+          "id": "b",
+          "text": "Schrödinger publishes his wave equation",
+          "year": 1926,
+          "month": null,
+          "day": null,
+          "dateLabel": "1926"
+        },
+        {
+          "id": "c",
+          "text": "Niels Bohr publishes his model of the hydrogen atom",
+          "year": 1913,
+          "month": null,
+          "day": null,
+          "dateLabel": "1913"
+        },
+        {
+          "id": "d",
+          "text": "Max Planck introduces the quantum of energy",
+          "year": 1900,
+          "month": 12,
+          "day": 14,
+          "dateLabel": "December 1900"
+        }
+      ],
+      "explanation": "Planck later said he had introduced quanta as an act of desperation, to make his formula fit the data."
+    },
+    {
+      "id": "tl-science-1003",
+      "category": "science",
+      "difficulty": 2,
+      "prompt": "Four milestones in the understanding of life.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Watson and Crick publish the double helix structure of DNA",
+          "year": 1953,
+          "month": 4,
+          "day": 25,
+          "dateLabel": "April 1953"
+        },
+        {
+          "id": "b",
+          "text": "Mendel presents his experiments on pea plants in Brno",
+          "year": 1865,
+          "month": 2,
+          "day": 8,
+          "dateLabel": "February 1865"
+        },
+        {
+          "id": "c",
+          "text": "Darwin publishes On the Origin of Species",
+          "year": 1859,
+          "month": 11,
+          "day": 24,
+          "dateLabel": "November 1859"
+        },
+        {
+          "id": "d",
+          "text": "Linnaeus publishes the first edition of Systema Naturae",
+          "year": 1735,
+          "month": null,
+          "day": null,
+          "dateLabel": "1735"
+        }
+      ],
+      "explanation": "Darwin and Mendel were contemporaries, yet Darwin never learned of Mendel's work on heredity."
+    },
+    {
+      "id": "tl-music-1002",
+      "category": "music",
+      "difficulty": 3,
+      "prompt": "Four great premieres of Italian opera.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Puccini's La bohème premieres in Turin",
+          "year": 1896,
+          "month": 2,
+          "day": 1,
+          "dateLabel": "February 1896"
+        },
+        {
+          "id": "b",
+          "text": "Bellini's Norma premieres at La Scala",
+          "year": 1831,
+          "month": 12,
+          "day": 26,
+          "dateLabel": "December 1831"
+        },
+        {
+          "id": "c",
+          "text": "Verdi's La traviata premieres in Venice",
+          "year": 1853,
+          "month": 3,
+          "day": 6,
+          "dateLabel": "March 1853"
+        },
+        {
+          "id": "d",
+          "text": "Rossini's The Barber of Seville is first performed in Rome",
+          "year": 1816,
+          "month": 2,
+          "day": 20,
+          "dateLabel": "February 1816"
+        }
+      ],
+      "explanation": "La traviata and The Barber of Seville both failed at their first performances, and both became staples of the repertoire."
+    },
+    {
+      "id": "tl-architecture-1001",
+      "category": "architecture",
+      "difficulty": 2,
+      "prompt": "Four buildings across fourteen centuries.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Rebuilding of Chartres Cathedral begins after a fire",
+          "year": 1194,
+          "month": null,
+          "day": null,
+          "dateLabel": "1194"
+        },
+        {
+          "id": "b",
+          "text": "Justinian's Hagia Sophia is dedicated in Constantinople",
+          "year": 537,
+          "month": 12,
+          "day": 27,
+          "dateLabel": "537"
+        },
+        {
+          "id": "c",
+          "text": "Construction of the Taj Mahal begins",
+          "year": 1632,
+          "month": null,
+          "day": null,
+          "dateLabel": "1632"
+        },
+        {
+          "id": "d",
+          "text": "The Eiffel Tower is completed for the Universal Exposition",
+          "year": 1889,
+          "month": 3,
+          "day": null,
+          "dateLabel": "March 1889"
+        }
+      ],
+      "explanation": "At Chartres the fire spared the relic of the Virgin's tunic, which was taken as a sign to rebuild."
+    },
+    {
+      "id": "tl-history-1007",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "Four turning points in the history of the Americas.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Tenochtitlan is founded on an island in Lake Texcoco, according to tradition",
+          "year": 1325,
+          "month": null,
+          "day": null,
+          "dateLabel": "1325"
+        },
+        {
+          "id": "b",
+          "text": "Pizarro captures the Inca emperor Atahualpa at Cajamarca",
+          "year": 1532,
+          "month": 11,
+          "day": 16,
+          "dateLabel": "November 1532"
+        },
+        {
+          "id": "c",
+          "text": "Tenochtitlan falls to Cortés and his allies",
+          "year": 1521,
+          "month": 8,
+          "day": 13,
+          "dateLabel": "August 1521"
+        },
+        {
+          "id": "d",
+          "text": "Bolívar defeats the Spanish at the Battle of Boyacá",
+          "year": 1819,
+          "month": 8,
+          "day": 7,
+          "dateLabel": "August 1819"
+        }
+      ],
+      "explanation": "Atahualpa offered to fill a room once with gold and twice with silver for his release, but was executed in 1533."
+    },
+    {
+      "id": "tl-history-1008",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "Four moments in the history of Africa.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Ethiopia defeats an Italian army at Adwa",
+          "year": 1896,
+          "month": 3,
+          "day": 1,
+          "dateLabel": "March 1896"
+        },
+        {
+          "id": "b",
+          "text": "Ghana becomes independent, led by Kwame Nkrumah",
+          "year": 1957,
+          "month": 3,
+          "day": 6,
+          "dateLabel": "March 1957"
+        },
+        {
+          "id": "c",
+          "text": "Mansa Musa of Mali makes his pilgrimage to Mecca",
+          "year": 1324,
+          "month": null,
+          "day": null,
+          "dateLabel": "1324"
+        },
+        {
+          "id": "d",
+          "text": "Bartolomeu Dias rounds the Cape of Good Hope",
+          "year": 1488,
+          "month": null,
+          "day": null,
+          "dateLabel": "1488"
+        }
+      ],
+      "explanation": "Adwa preserved Ethiopia's independence through the Scramble for Africa."
+    },
+    {
+      "id": "tl-philosophy-1002",
+      "category": "philosophy",
+      "difficulty": 4,
+      "prompt": "Four lives of ancient wisdom. Before the Common Era, larger numbers are earlier.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Socrates is put to death in Athens",
+          "year": -399,
+          "month": null,
+          "day": null,
+          "dateLabel": "399 BCE"
+        },
+        {
+          "id": "b",
+          "text": "Confucius dies in the state of Lu",
+          "year": -479,
+          "month": null,
+          "day": null,
+          "dateLabel": "479 BCE"
+        },
+        {
+          "id": "c",
+          "text": "Aristotle is born in Stagira",
+          "year": -384,
+          "month": null,
+          "day": null,
+          "dateLabel": "384 BCE"
+        },
+        {
+          "id": "d",
+          "text": "Epicurus dies in Athens",
+          "year": -270,
+          "month": null,
+          "day": null,
+          "dateLabel": "270 BCE"
+        }
+      ],
+      "explanation": "Aristotle was born fifteen years after Socrates died, and studied for twenty years in Plato's Academy."
+    },
+    {
+      "id": "tl-history-1009",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four steps in the struggle for women's rights.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Mary Wollstonecraft publishes A Vindication of the Rights of Woman",
+          "year": 1792,
+          "month": null,
+          "day": null,
+          "dateLabel": "1792"
+        },
+        {
+          "id": "b",
+          "text": "The Seneca Falls Convention meets in New York State",
+          "year": 1848,
+          "month": 7,
+          "day": 19,
+          "dateLabel": "July 1848"
+        },
+        {
+          "id": "c",
+          "text": "New Zealand grants women the vote in national elections",
+          "year": 1893,
+          "month": 9,
+          "day": 19,
+          "dateLabel": "September 1893"
+        },
+        {
+          "id": "d",
+          "text": "Marie Curie wins the Nobel Prize in Chemistry",
+          "year": 1911,
+          "month": null,
+          "day": null,
+          "dateLabel": "1911"
+        }
+      ],
+      "explanation": "New Zealand was the first self-governing country to grant women the vote in national elections."
+    },
+    {
+      "id": "tl-visual_arts-1002",
+      "category": "visual_arts",
+      "difficulty": 2,
+      "prompt": "Four works of modern art.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Picasso paints Guernica",
+          "year": 1937,
+          "month": null,
+          "day": null,
+          "dateLabel": "1937"
+        },
+        {
+          "id": "b",
+          "text": "Salvador Dalí paints The Persistence of Memory",
+          "year": 1931,
+          "month": null,
+          "day": null,
+          "dateLabel": "1931"
+        },
+        {
+          "id": "c",
+          "text": "Edvard Munch paints The Scream",
+          "year": 1893,
+          "month": null,
+          "day": null,
+          "dateLabel": "1893"
+        },
+        {
+          "id": "d",
+          "text": "Marcel Duchamp submits a urinal titled Fountain to an exhibition",
+          "year": 1917,
+          "month": null,
+          "day": null,
+          "dateLabel": "1917"
+        }
+      ],
+      "explanation": "Fountain was rejected by the exhibition, though its rules said any artist who paid the fee could show."
+    },
+    {
+      "id": "tl-science-1004",
+      "category": "science",
+      "difficulty": 2,
+      "prompt": "Four inventions that changed communication and travel.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Samuel Morse sends a telegraph message from Washington to Baltimore",
+          "year": 1844,
+          "month": 5,
+          "day": 24,
+          "dateLabel": "May 1844"
+        },
+        {
+          "id": "b",
+          "text": "The Wright brothers make the first powered flights at Kitty Hawk",
+          "year": 1903,
+          "month": 12,
+          "day": 17,
+          "dateLabel": "December 1903"
+        },
+        {
+          "id": "c",
+          "text": "James Watt patents his separate condenser for the steam engine",
+          "year": 1769,
+          "month": null,
+          "day": null,
+          "dateLabel": "1769"
+        },
+        {
+          "id": "d",
+          "text": "Alexander Graham Bell is granted a patent for the telephone",
+          "year": 1876,
+          "month": 3,
+          "day": 7,
+          "dateLabel": "March 1876"
+        }
+      ],
+      "explanation": "Morse's message, chosen by a friend's daughter, was a verse from the Book of Numbers: What hath God wrought."
+    },
+    {
+      "id": "tl-mathematics-1001",
+      "category": "mathematics",
+      "difficulty": 3,
+      "prompt": "Four steps towards the computer.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The ENIAC computer is unveiled in Philadelphia",
+          "year": 1946,
+          "month": 2,
+          "day": null,
+          "dateLabel": "February 1946"
+        },
+        {
+          "id": "b",
+          "text": "George Boole publishes The Laws of Thought",
+          "year": 1854,
+          "month": null,
+          "day": null,
+          "dateLabel": "1854"
+        },
+        {
+          "id": "c",
+          "text": "Alan Turing publishes On Computable Numbers",
+          "year": 1936,
+          "month": null,
+          "day": null,
+          "dateLabel": "1936"
+        },
+        {
+          "id": "d",
+          "text": "Charles Babbage proposes his Difference Engine",
+          "year": 1822,
+          "month": null,
+          "day": null,
+          "dateLabel": "1822"
+        }
+      ],
+      "explanation": "Boole's algebra of logic, little used in his lifetime, became the basis of digital circuits."
+    },
+    {
+      "id": "tl-history-1010",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "From the Reformation to the end of the Wars of Religion.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Peace of Augsburg lets each prince choose his realm's religion",
+          "year": 1555,
+          "month": 9,
+          "day": null,
+          "dateLabel": "September 1555"
+        },
+        {
+          "id": "b",
+          "text": "Luther issues his Ninety-five Theses",
+          "year": 1517,
+          "month": 10,
+          "day": 31,
+          "dateLabel": "October 1517"
+        },
+        {
+          "id": "c",
+          "text": "The Defenestration of Prague",
+          "year": 1618,
+          "month": 5,
+          "day": 23,
+          "dateLabel": "May 1618"
+        },
+        {
+          "id": "d",
+          "text": "The Peace of Westphalia is signed",
+          "year": 1648,
+          "month": 10,
+          "day": 24,
+          "dateLabel": "October 1648"
+        }
+      ],
+      "explanation": "In Prague, two imperial governors and their secretary were thrown from a castle window and survived the fall."
+    },
+    {
+      "id": "tl-history-1011",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "Four turning points of Russian history.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Bolsheviks seize power in Petrograd",
+          "year": 1917,
+          "month": 11,
+          "day": 7,
+          "dateLabel": "November 1917"
+        },
+        {
+          "id": "b",
+          "text": "Peter the Great founds Saint Petersburg",
+          "year": 1703,
+          "month": 5,
+          "day": null,
+          "dateLabel": "May 1703"
+        },
+        {
+          "id": "c",
+          "text": "Napoleon's army enters Moscow",
+          "year": 1812,
+          "month": 9,
+          "day": 14,
+          "dateLabel": "September 1812"
+        },
+        {
+          "id": "d",
+          "text": "Alexander the Second emancipates the serfs",
+          "year": 1861,
+          "month": 3,
+          "day": null,
+          "dateLabel": "1861"
+        }
+      ],
+      "explanation": "Russia used the Julian calendar until 1918, which is why the revolution of November is called the October Revolution."
+    },
+    {
+      "id": "tl-theatre-1001",
+      "category": "theatre",
+      "difficulty": 5,
+      "prompt": "Four moments in the Athenian golden age.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Sophocles dies, aged about ninety",
+          "year": -406,
+          "month": null,
+          "day": null,
+          "dateLabel": "406 BCE"
+        },
+        {
+          "id": "b",
+          "text": "Aeschylus stages The Persians",
+          "year": -472,
+          "month": null,
+          "day": null,
+          "dateLabel": "472 BCE"
+        },
+        {
+          "id": "c",
+          "text": "Construction of the Parthenon begins",
+          "year": -447,
+          "month": null,
+          "day": null,
+          "dateLabel": "447 BCE"
+        },
+        {
+          "id": "d",
+          "text": "The Peloponnesian War breaks out",
+          "year": -431,
+          "month": null,
+          "day": null,
+          "dateLabel": "431 BCE"
+        }
+      ],
+      "explanation": "The Persians is the oldest surviving Greek play; Aeschylus had himself fought at Marathon."
+    },
+    {
+      "id": "tl-literature-1003",
+      "category": "literature",
+      "difficulty": 2,
+      "prompt": "Four great English novels of the nineteenth century.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Dickens begins serialising Great Expectations",
+          "year": 1860,
+          "month": 12,
+          "day": null,
+          "dateLabel": "December 1860"
+        },
+        {
+          "id": "b",
+          "text": "Jane Austen's Pride and Prejudice is published",
+          "year": 1813,
+          "month": 1,
+          "day": 28,
+          "dateLabel": "January 1813"
+        },
+        {
+          "id": "c",
+          "text": "Charlotte Brontë's Jane Eyre is published",
+          "year": 1847,
+          "month": 10,
+          "day": null,
+          "dateLabel": "October 1847"
+        },
+        {
+          "id": "d",
+          "text": "George Eliot's Middlemarch begins to appear in parts",
+          "year": 1871,
+          "month": 12,
+          "day": null,
+          "dateLabel": "December 1871"
+        }
+      ],
+      "explanation": "Jane Eyre appeared under the name Currer Bell, and many readers assumed the author was a man."
+    },
+    {
+      "id": "tl-literature-1004",
+      "category": "literature",
+      "difficulty": 3,
+      "prompt": "Four landmarks of French literature.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Victor Hugo's Les Misérables is published",
+          "year": 1862,
+          "month": null,
+          "day": null,
+          "dateLabel": "1862"
+        },
+        {
+          "id": "b",
+          "text": "Voltaire's Candide is published",
+          "year": 1759,
+          "month": 1,
+          "day": null,
+          "dateLabel": "January 1759"
+        },
+        {
+          "id": "c",
+          "text": "Racine's Phèdre is first performed",
+          "year": 1677,
+          "month": 1,
+          "day": 1,
+          "dateLabel": "January 1677"
+        },
+        {
+          "id": "d",
+          "text": "The first edition of Montaigne's Essays appears",
+          "year": 1580,
+          "month": null,
+          "day": null,
+          "dateLabel": "1580"
+        }
+      ],
+      "explanation": "Hugo, in exile on Guernsey, reportedly telegraphed his publisher a single question mark, and received a single exclamation mark in reply."
+    },
+    {
+      "id": "tl-science-1005",
+      "category": "science",
+      "difficulty": 1,
+      "prompt": "Four great feats of exploration.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Roald Amundsen reaches the South Pole",
+          "year": 1911,
+          "month": 12,
+          "day": 14,
+          "dateLabel": "December 1911"
+        },
+        {
+          "id": "b",
+          "text": "Charles Lindbergh flies alone across the Atlantic",
+          "year": 1927,
+          "month": 5,
+          "day": 21,
+          "dateLabel": "May 1927"
+        },
+        {
+          "id": "c",
+          "text": "The Soviet Union launches Sputnik",
+          "year": 1957,
+          "month": 10,
+          "day": 4,
+          "dateLabel": "October 1957"
+        },
+        {
+          "id": "d",
+          "text": "Apollo Eleven lands on the Moon",
+          "year": 1969,
+          "month": 7,
+          "day": 20,
+          "dateLabel": "July 1969"
+        }
+      ],
+      "explanation": "Amundsen beat Robert Falcon Scott's party to the Pole by about five weeks."
+    },
+    {
+      "id": "tl-history-1012",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four turning points of the Crusades and Byzantium.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Fourth Crusade sacks Constantinople",
+          "year": 1204,
+          "month": 4,
+          "day": 13,
+          "dateLabel": "April 1204"
+        },
+        {
+          "id": "b",
+          "text": "The First Crusade captures Jerusalem",
+          "year": 1099,
+          "month": 7,
+          "day": 15,
+          "dateLabel": "July 1099"
+        },
+        {
+          "id": "c",
+          "text": "Constantinople falls to the Ottomans",
+          "year": 1453,
+          "month": 5,
+          "day": 29,
+          "dateLabel": "May 1453"
+        },
+        {
+          "id": "d",
+          "text": "Acre, the last crusader stronghold, falls to the Mamluks",
+          "year": 1291,
+          "month": 5,
+          "day": 18,
+          "dateLabel": "May 1291"
+        }
+      ],
+      "explanation": "The Fourth Crusade never reached the Holy Land; it turned against Christian Constantinople."
+    },
+    {
+      "id": "tl-history-1013",
+      "category": "history",
+      "difficulty": 1,
+      "prompt": "Four landmarks of English history.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Spanish Armada is defeated",
+          "year": 1588,
+          "month": 8,
+          "day": null,
+          "dateLabel": "1588"
+        },
+        {
+          "id": "b",
+          "text": "King John seals Magna Carta",
+          "year": 1215,
+          "month": 6,
+          "day": 15,
+          "dateLabel": "June 1215"
+        },
+        {
+          "id": "c",
+          "text": "Henry Tudor wins the Battle of Bosworth",
+          "year": 1485,
+          "month": 8,
+          "day": 22,
+          "dateLabel": "August 1485"
+        },
+        {
+          "id": "d",
+          "text": "William of Normandy defeats Harold at Hastings",
+          "year": 1066,
+          "month": 10,
+          "day": 14,
+          "dateLabel": "October 1066"
+        }
+      ],
+      "explanation": "Bosworth ended the Wars of the Roses and the life of Richard the Third, whose remains were found under a car park in 2012."
+    },
+    {
+      "id": "tl-science-1006",
+      "category": "science",
+      "difficulty": 4,
+      "prompt": "Four steps in the birth of modern chemistry.",
+      "events": [
+        {
+          "id": "a",
+          "text": "August Kekulé proposes the ring structure of benzene",
+          "year": 1865,
+          "month": null,
+          "day": null,
+          "dateLabel": "1865"
+        },
+        {
+          "id": "b",
+          "text": "Henry Cavendish identifies hydrogen as a distinct substance",
+          "year": 1766,
+          "month": null,
+          "day": null,
+          "dateLabel": "1766"
+        },
+        {
+          "id": "c",
+          "text": "John Dalton publishes his atomic theory in A New System of Chemical Philosophy",
+          "year": 1808,
+          "month": null,
+          "day": null,
+          "dateLabel": "1808"
+        },
+        {
+          "id": "d",
+          "text": "Robert Boyle publishes The Sceptical Chymist",
+          "year": 1661,
+          "month": null,
+          "day": null,
+          "dateLabel": "1661"
+        }
+      ],
+      "explanation": "Kekulé later said the ring came to him in a reverie of a snake seizing its own tail."
+    },
+    {
+      "id": "tl-history-1014",
+      "category": "history",
+      "difficulty": 4,
+      "prompt": "Four moments of the Dutch Golden Age.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Dutch East India Company is founded",
+          "year": 1602,
+          "month": 3,
+          "day": 20,
+          "dateLabel": "March 1602"
+        },
+        {
+          "id": "b",
+          "text": "Rembrandt completes The Night Watch",
+          "year": 1642,
+          "month": null,
+          "day": null,
+          "dateLabel": "1642"
+        },
+        {
+          "id": "c",
+          "text": "Johannes Vermeer dies in Delft, deeply in debt",
+          "year": 1675,
+          "month": 12,
+          "day": null,
+          "dateLabel": "December 1675"
+        },
+        {
+          "id": "d",
+          "text": "Spinoza is expelled from Amsterdam's Jewish community",
+          "year": 1656,
+          "month": 7,
+          "day": 27,
+          "dateLabel": "July 1656"
+        }
+      ],
+      "explanation": "The East India Company is often described as the first company to issue shares traded on a stock exchange."
+    },
+    {
+      "id": "tl-religion-1001",
+      "category": "religion",
+      "difficulty": 3,
+      "prompt": "Four turning points in Jewish history.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Theodor Herzl convenes the First Zionist Congress in Basel",
+          "year": 1897,
+          "month": 8,
+          "day": 29,
+          "dateLabel": "August 1897"
+        },
+        {
+          "id": "b",
+          "text": "Roman forces destroy the Second Temple in Jerusalem",
+          "year": 70,
+          "month": null,
+          "day": null,
+          "dateLabel": "70 CE"
+        },
+        {
+          "id": "c",
+          "text": "The Bar Kokhba revolt against Rome begins",
+          "year": 132,
+          "month": null,
+          "day": null,
+          "dateLabel": "132 CE"
+        },
+        {
+          "id": "d",
+          "text": "Jews are expelled from Spain",
+          "year": 1492,
+          "month": null,
+          "day": null,
+          "dateLabel": "1492"
+        }
+      ],
+      "explanation": "After the Bar Kokhba revolt, Hadrian rebuilt Jerusalem as a pagan colony, Aelia Capitolina."
+    },
+    {
+      "id": "tl-music-1003",
+      "category": "music",
+      "difficulty": 3,
+      "prompt": "Four great ballet premieres.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Rite of Spring premieres in Paris",
+          "year": 1913,
+          "month": 5,
+          "day": 29,
+          "dateLabel": "May 1913"
+        },
+        {
+          "id": "b",
+          "text": "The Sleeping Beauty premieres at the Mariinsky Theatre",
+          "year": 1890,
+          "month": 1,
+          "day": 15,
+          "dateLabel": "January 1890"
+        },
+        {
+          "id": "c",
+          "text": "Tchaikovsky's Swan Lake premieres at the Bolshoi in Moscow",
+          "year": 1877,
+          "month": 3,
+          "day": 4,
+          "dateLabel": "March 1877"
+        },
+        {
+          "id": "d",
+          "text": "The Nutcracker premieres in Saint Petersburg",
+          "year": 1892,
+          "month": 12,
+          "day": 18,
+          "dateLabel": "December 1892"
+        }
+      ],
+      "explanation": "Swan Lake was poorly received at first; the revival choreographed by Petipa and Ivanov in 1895 made it a classic."
+    },
+    {
+      "id": "tl-film-1001",
+      "category": "film",
+      "difficulty": 2,
+      "prompt": "Four landmarks of cinema.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Lumière brothers hold their first public paid screening in Paris",
+          "year": 1895,
+          "month": 12,
+          "day": 28,
+          "dateLabel": "December 1895"
+        },
+        {
+          "id": "b",
+          "text": "The Jazz Singer brings synchronised speech to a feature film",
+          "year": 1927,
+          "month": 10,
+          "day": 6,
+          "dateLabel": "October 1927"
+        },
+        {
+          "id": "c",
+          "text": "Orson Welles releases Citizen Kane",
+          "year": 1941,
+          "month": null,
+          "day": null,
+          "dateLabel": "1941"
+        },
+        {
+          "id": "d",
+          "text": "Eisenstein's Battleship Potemkin is released",
+          "year": 1925,
+          "month": null,
+          "day": null,
+          "dateLabel": "1925"
+        }
+      ],
+      "explanation": "The Lumière programme lasted about twenty minutes and included workers leaving their factory in Lyon."
+    },
+    {
+      "id": "tl-literature-1005",
+      "category": "literature",
+      "difficulty": 4,
+      "prompt": "Four landmarks of literature in Spanish.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The anonymous picaresque novel Lazarillo de Tormes appears",
+          "year": 1554,
+          "month": null,
+          "day": null,
+          "dateLabel": "1554"
+        },
+        {
+          "id": "b",
+          "text": "García Márquez publishes One Hundred Years of Solitude",
+          "year": 1967,
+          "month": null,
+          "day": null,
+          "dateLabel": "1967"
+        },
+        {
+          "id": "c",
+          "text": "Sor Juana Inés de la Cruz writes her Reply to Sister Filotea",
+          "year": 1691,
+          "month": null,
+          "day": null,
+          "dateLabel": "1691"
+        },
+        {
+          "id": "d",
+          "text": "The second part of Don Quixote is published",
+          "year": 1615,
+          "month": null,
+          "day": null,
+          "dateLabel": "1615"
+        }
+      ],
+      "explanation": "Cervantes hurried the second part of Don Quixote after an impostor published an unauthorised sequel in 1614."
+    },
+    {
+      "id": "tl-literature-1006",
+      "category": "literature",
+      "difficulty": 4,
+      "prompt": "The early deaths of the Romantic poets.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Percy Bysshe Shelley drowns off the Italian coast",
+          "year": 1822,
+          "month": 7,
+          "day": 8,
+          "dateLabel": "July 1822"
+        },
+        {
+          "id": "b",
+          "text": "William Blake dies in London",
+          "year": 1827,
+          "month": 8,
+          "day": 12,
+          "dateLabel": "August 1827"
+        },
+        {
+          "id": "c",
+          "text": "John Keats dies in Rome",
+          "year": 1821,
+          "month": 2,
+          "day": 23,
+          "dateLabel": "February 1821"
+        },
+        {
+          "id": "d",
+          "text": "Lord Byron dies at Missolonghi in Greece",
+          "year": 1824,
+          "month": 4,
+          "day": 19,
+          "dateLabel": "April 1824"
+        }
+      ],
+      "explanation": "A volume of Keats's poems was found in Shelley's pocket when his body washed ashore."
+    },
+    {
+      "id": "tl-music-1004",
+      "category": "music",
+      "difficulty": 3,
+      "prompt": "The deaths of four great composers.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Chopin dies in Paris",
+          "year": 1849,
+          "month": 10,
+          "day": 17,
+          "dateLabel": "October 1849"
+        },
+        {
+          "id": "b",
+          "text": "Beethoven dies in Vienna",
+          "year": 1827,
+          "month": 3,
+          "day": 26,
+          "dateLabel": "March 1827"
+        },
+        {
+          "id": "c",
+          "text": "Mozart dies in Vienna",
+          "year": 1791,
+          "month": 12,
+          "day": 5,
+          "dateLabel": "December 1791"
+        },
+        {
+          "id": "d",
+          "text": "Schubert dies in Vienna",
+          "year": 1828,
+          "month": 11,
+          "day": 19,
+          "dateLabel": "November 1828"
+        }
+      ],
+      "explanation": "Schubert was a torchbearer at Beethoven's funeral, and was buried near him the following year, at his own request."
+    },
+    {
+      "id": "tl-philosophy-1003",
+      "category": "philosophy",
+      "difficulty": 2,
+      "prompt": "Four works of the Enlightenment.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Rousseau publishes The Social Contract",
+          "year": 1762,
+          "month": null,
+          "day": null,
+          "dateLabel": "1762"
+        },
+        {
+          "id": "b",
+          "text": "The first volume of the Encyclopédie appears",
+          "year": 1751,
+          "month": null,
+          "day": null,
+          "dateLabel": "1751"
+        },
+        {
+          "id": "c",
+          "text": "Newton publishes his Opticks",
+          "year": 1704,
+          "month": null,
+          "day": null,
+          "dateLabel": "1704"
+        },
+        {
+          "id": "d",
+          "text": "Kant answers the question: What is Enlightenment?",
+          "year": 1784,
+          "month": null,
+          "day": null,
+          "dateLabel": "1784"
+        }
+      ],
+      "explanation": "Kant's answer was dare to know: have the courage to use your own understanding."
+    },
+    {
+      "id": "tl-history-1015",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four moments in the rediscovery of ancient Egypt.",
+      "events": [
+        {
+          "id": "a",
+          "text": "French soldiers find the Rosetta Stone",
+          "year": 1799,
+          "month": 7,
+          "day": null,
+          "dateLabel": "July 1799"
+        },
+        {
+          "id": "b",
+          "text": "Howard Carter opens the tomb of Tutankhamun",
+          "year": 1922,
+          "month": 11,
+          "day": null,
+          "dateLabel": "November 1922"
+        },
+        {
+          "id": "c",
+          "text": "The Suez Canal opens",
+          "year": 1869,
+          "month": 11,
+          "day": 17,
+          "dateLabel": "November 1869"
+        },
+        {
+          "id": "d",
+          "text": "Champollion announces his decipherment of hieroglyphs",
+          "year": 1822,
+          "month": 9,
+          "day": null,
+          "dateLabel": "September 1822"
+        }
+      ],
+      "explanation": "On seeing the tomb by candlelight, Carter was asked if he could see anything, and replied: yes, wonderful things."
+    },
+    {
+      "id": "tl-history-1016",
+      "category": "history",
+      "difficulty": 4,
+      "prompt": "Four turning points in the history of Persia.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Ardashir defeats the Parthians and founds the Sasanian Empire",
+          "year": 224,
+          "month": null,
+          "day": null,
+          "dateLabel": "224 CE"
+        },
+        {
+          "id": "b",
+          "text": "Cyrus the Great conquers Babylon",
+          "year": -539,
+          "month": null,
+          "day": null,
+          "dateLabel": "539 BCE"
+        },
+        {
+          "id": "c",
+          "text": "Xerxes invades Greece",
+          "year": -480,
+          "month": null,
+          "day": null,
+          "dateLabel": "480 BCE"
+        },
+        {
+          "id": "d",
+          "text": "Alexander defeats Darius the Third at Gaugamela",
+          "year": -331,
+          "month": 10,
+          "day": 1,
+          "dateLabel": "331 BCE"
+        }
+      ],
+      "explanation": "The Cyrus Cylinder, describing the conquest of Babylon, records his restoration of temples and return of displaced peoples."
+    },
+    {
+      "id": "tl-history-1017",
+      "category": "history",
+      "difficulty": 3,
+      "prompt": "Four moments in the history of Habsburg Vienna.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Congress of Vienna opens",
+          "year": 1814,
+          "month": 9,
+          "day": null,
+          "dateLabel": "1814"
+        },
+        {
+          "id": "b",
+          "text": "Suleiman the Magnificent besieges Vienna for the first time",
+          "year": 1529,
+          "month": 9,
+          "day": null,
+          "dateLabel": "September 1529"
+        },
+        {
+          "id": "c",
+          "text": "Maria Theresa inherits the Habsburg lands",
+          "year": 1740,
+          "month": 10,
+          "day": null,
+          "dateLabel": "October 1740"
+        },
+        {
+          "id": "d",
+          "text": "A relief army under Jan Sobieski lifts the second Ottoman siege",
+          "year": 1683,
+          "month": 9,
+          "day": 12,
+          "dateLabel": "September 1683"
+        }
+      ],
+      "explanation": "Legend links the Battle of Vienna to the coffee houses of the city and the croissant, though both stories are doubtful."
+    },
+    {
+      "id": "tl-history-1018",
+      "category": "history",
+      "difficulty": 4,
+      "prompt": "From Dante to Lorenzo the Magnificent.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Lorenzo de' Medici dies in Florence",
+          "year": 1492,
+          "month": 4,
+          "day": 8,
+          "dateLabel": "April 1492"
+        },
+        {
+          "id": "b",
+          "text": "The Black Death strikes Florence",
+          "year": 1348,
+          "month": null,
+          "day": null,
+          "dateLabel": "1348"
+        },
+        {
+          "id": "c",
+          "text": "Petrarch is crowned poet laureate on the Capitoline Hill",
+          "year": 1341,
+          "month": 4,
+          "day": null,
+          "dateLabel": "April 1341"
+        },
+        {
+          "id": "d",
+          "text": "Dante dies in exile in Ravenna",
+          "year": 1321,
+          "month": 9,
+          "day": null,
+          "dateLabel": "1321"
+        }
+      ],
+      "explanation": "Boccaccio set the frame story of the Decameron during the plague of 1348."
+    },
+    {
+      "id": "tl-history-1019",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four turning points of American history.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The first transcontinental railroad is completed",
+          "year": 1869,
+          "month": 5,
+          "day": 10,
+          "dateLabel": "May 1869"
+        },
+        {
+          "id": "b",
+          "text": "The United States buys the Louisiana territory from France",
+          "year": 1803,
+          "month": null,
+          "day": null,
+          "dateLabel": "1803"
+        },
+        {
+          "id": "c",
+          "text": "Lincoln's Emancipation Proclamation takes effect",
+          "year": 1863,
+          "month": 1,
+          "day": 1,
+          "dateLabel": "January 1863"
+        },
+        {
+          "id": "d",
+          "text": "The Nineteenth Amendment gives American women the vote",
+          "year": 1920,
+          "month": 8,
+          "day": null,
+          "dateLabel": "August 1920"
+        }
+      ],
+      "explanation": "The Louisiana Purchase roughly doubled the size of the United States."
+    },
+    {
+      "id": "tl-mathematics-1002",
+      "category": "mathematics",
+      "difficulty": 4,
+      "prompt": "Four landmarks in the history of mathematics.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Fibonacci's Book of Calculation introduces Hindu-Arabic numerals to Europe",
+          "year": 1202,
+          "month": null,
+          "day": null,
+          "dateLabel": "1202"
+        },
+        {
+          "id": "b",
+          "text": "Descartes publishes La Géométrie, founding analytic geometry",
+          "year": 1637,
+          "month": null,
+          "day": null,
+          "dateLabel": "1637"
+        },
+        {
+          "id": "c",
+          "text": "Euler solves the problem of the seven bridges of Königsberg",
+          "year": 1736,
+          "month": null,
+          "day": null,
+          "dateLabel": "1736"
+        },
+        {
+          "id": "d",
+          "text": "Gauss publishes his Disquisitiones Arithmeticae",
+          "year": 1801,
+          "month": null,
+          "day": null,
+          "dateLabel": "1801"
+        }
+      ],
+      "explanation": "La Géométrie was published as an appendix to the Discourse on Method."
+    },
+    {
+      "id": "tl-history-1020",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four turning points in the history of India.",
+      "events": [
+        {
+          "id": "a",
+          "text": "India gains independence",
+          "year": 1947,
+          "month": 8,
+          "day": 15,
+          "dateLabel": "August 1947"
+        },
+        {
+          "id": "b",
+          "text": "Babur wins the first Battle of Panipat",
+          "year": 1526,
+          "month": 4,
+          "day": 21,
+          "dateLabel": "April 1526"
+        },
+        {
+          "id": "c",
+          "text": "Akbar becomes Mughal emperor at the age of thirteen",
+          "year": 1556,
+          "month": null,
+          "day": null,
+          "dateLabel": "1556"
+        },
+        {
+          "id": "d",
+          "text": "Robert Clive wins the Battle of Plassey",
+          "year": 1757,
+          "month": 6,
+          "day": 23,
+          "dateLabel": "June 1757"
+        }
+      ],
+      "explanation": "Plassey began the East India Company's rule over Bengal, and eventually much of the subcontinent."
+    },
+    {
+      "id": "tl-theatre-1002",
+      "category": "theatre",
+      "difficulty": 3,
+      "prompt": "Four plays that provoked their audiences.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Ibsen's A Doll's House premieres in Copenhagen",
+          "year": 1879,
+          "month": 12,
+          "day": 21,
+          "dateLabel": "December 1879"
+        },
+        {
+          "id": "b",
+          "text": "Molière's Tartuffe is first performed at Versailles",
+          "year": 1664,
+          "month": 5,
+          "day": null,
+          "dateLabel": "May 1664"
+        },
+        {
+          "id": "c",
+          "text": "Beaumarchais's The Marriage of Figaro opens in Paris",
+          "year": 1784,
+          "month": 4,
+          "day": null,
+          "dateLabel": "April 1784"
+        },
+        {
+          "id": "d",
+          "text": "Chekhov's The Cherry Orchard premieres in Moscow",
+          "year": 1904,
+          "month": 1,
+          "day": null,
+          "dateLabel": "January 1904"
+        }
+      ],
+      "explanation": "Napoleon later called The Marriage of Figaro the revolution already in action."
+    },
+    {
+      "id": "tl-geography-1001",
+      "category": "geography",
+      "difficulty": 2,
+      "prompt": "Four great natural disasters.",
+      "events": [
+        {
+          "id": "a",
+          "text": "An earthquake and tsunami destroy much of Lisbon",
+          "year": 1755,
+          "month": 11,
+          "day": 1,
+          "dateLabel": "November 1755"
+        },
+        {
+          "id": "b",
+          "text": "An earthquake and fire devastate San Francisco",
+          "year": 1906,
+          "month": 4,
+          "day": 18,
+          "dateLabel": "April 1906"
+        },
+        {
+          "id": "c",
+          "text": "The volcano Krakatoa erupts catastrophically",
+          "year": 1883,
+          "month": 8,
+          "day": 27,
+          "dateLabel": "August 1883"
+        },
+        {
+          "id": "d",
+          "text": "Mount Saint Helens erupts in Washington State",
+          "year": 1980,
+          "month": 5,
+          "day": 18,
+          "dateLabel": "May 1980"
+        }
+      ],
+      "explanation": "The Lisbon earthquake struck on All Saints' Day and shook the optimism of Enlightenment thinkers; Voltaire responded with Candide."
+    },
+    {
+      "id": "tl-visual_arts-1003",
+      "category": "visual_arts",
+      "difficulty": 4,
+      "prompt": "Four turning points of Netherlandish painting.",
+      "events": [
+        {
+          "id": "a",
+          "text": "Hieronymus Bosch dies in 's-Hertogenbosch",
+          "year": 1516,
+          "month": null,
+          "day": null,
+          "dateLabel": "1516"
+        },
+        {
+          "id": "b",
+          "text": "Pieter Bruegel the Elder paints The Hunters in the Snow",
+          "year": 1565,
+          "month": null,
+          "day": null,
+          "dateLabel": "1565"
+        },
+        {
+          "id": "c",
+          "text": "Jan van Eyck paints The Arnolfini Portrait",
+          "year": 1434,
+          "month": null,
+          "day": null,
+          "dateLabel": "1434"
+        },
+        {
+          "id": "d",
+          "text": "The Ghent Altarpiece is completed",
+          "year": 1432,
+          "month": null,
+          "day": null,
+          "dateLabel": "1432"
+        }
+      ],
+      "explanation": "The Hunters in the Snow belongs to a series of the seasons, of which five panels survive."
+    },
+    {
+      "id": "tl-science-1007",
+      "category": "science",
+      "difficulty": 3,
+      "prompt": "Four great expeditions of natural science.",
+      "events": [
+        {
+          "id": "a",
+          "text": "James Cook's Endeavour arrives in Tahiti to observe the transit of Venus",
+          "year": 1769,
+          "month": 4,
+          "day": null,
+          "dateLabel": "April 1769"
+        },
+        {
+          "id": "b",
+          "text": "The Challenger expedition begins its survey of the world's oceans",
+          "year": 1872,
+          "month": 12,
+          "day": null,
+          "dateLabel": "December 1872"
+        },
+        {
+          "id": "c",
+          "text": "Darwin sails from Plymouth aboard the Beagle",
+          "year": 1831,
+          "month": 12,
+          "day": 27,
+          "dateLabel": "December 1831"
+        },
+        {
+          "id": "d",
+          "text": "Alexander von Humboldt sets out for South America",
+          "year": 1799,
+          "month": 6,
+          "day": null,
+          "dateLabel": "June 1799"
+        }
+      ],
+      "explanation": "The Challenger expedition discovered thousands of new species and sounded the depths of the Mariana Trench."
+    },
+    {
+      "id": "tl-architecture-1002",
+      "category": "architecture",
+      "difficulty": 3,
+      "prompt": "Four modern buildings.",
+      "events": [
+        {
+          "id": "a",
+          "text": "The Crystal Palace opens for the Great Exhibition in London",
+          "year": 1851,
+          "month": 5,
+          "day": 1,
+          "dateLabel": "May 1851"
+        },
+        {
+          "id": "b",
+          "text": "The Bauhaus building in Dessau opens",
+          "year": 1926,
+          "month": 12,
+          "day": null,
+          "dateLabel": "December 1926"
+        },
+        {
+          "id": "c",
+          "text": "The Sydney Opera House is opened",
+          "year": 1973,
+          "month": 10,
+          "day": null,
+          "dateLabel": "October 1973"
+        },
+        {
+          "id": "d",
+          "text": "Gaudí begins work on the Sagrada Família",
+          "year": 1883,
+          "month": null,
+          "day": null,
+          "dateLabel": "1883"
+        }
+      ],
+      "explanation": "Jørn Utzon, the Opera House's architect, resigned in 1966 and never returned to see it completed."
+    }
+  ]
+}

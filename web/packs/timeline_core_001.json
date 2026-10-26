@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "packId": "timeline-core-001",
+  "game": "timeline",
+  "title": "The Timeline — Core Pack 1",
+  "language": "en",
+  "items": [
+    {
+      "id": "tl-music-0001",
+      "category": "music",
+      "difficulty": 3,
+      "prompt": "Four landmark premieres, from the birth of opera to the choral symphony.",
+      "events": [
+        { "id": "a", "text": "Monteverdi's L'Orfeo is first performed at the Gonzaga court in Mantua", "year": 1607, "month": 2, "day": 24, "dateLabel": "February 1607" },
+        { "id": "b", "text": "Bach's St Matthew Passion is first heard in Leipzig on Good Friday", "year": 1727, "month": 4, "day": 11, "dateLabel": "April 1727" },
+        { "id": "c", "text": "Mozart's Don Giovanni premieres in Prague", "year": 1787, "month": 10, "day": 29, "dateLabel": "October 1787" },
+        { "id": "d", "text": "Beethoven's Ninth Symphony is first performed in Vienna", "year": 1824, "month": 5, "day": 7, "dateLabel": "May 1824" }
+      ],
+      "explanation": "L'Orfeo is often called the first great opera. Bach's Passion was revived by Mendelssohn in 1829, Don Giovanni was written for Prague after the success of Figaro there, and the Ninth premiered when Beethoven was profoundly deaf."
+    },
+    {
+      "id": "tl-science-0001",
+      "category": "science",
+      "difficulty": 4,
+      "prompt": "Four works that reshaped natural philosophy into modern science.",
+      "events": [
+        { "id": "a", "text": "Lavoisier publishes his Elementary Treatise of Chemistry", "year": 1789, "month": null, "day": null, "dateLabel": "1789" },
+        { "id": "b", "text": "William Harvey describes the circulation of the blood in De Motu Cordis", "year": 1628, "month": null, "day": null, "dateLabel": "1628" },
+        { "id": "c", "text": "Mendeleev presents his periodic system of the elements", "year": 1869, "month": 3, "day": null, "dateLabel": "March 1869" },
+        { "id": "d", "text": "Robert Hooke's Micrographia coins the biological term 'cell'", "year": 1665, "month": 1, "day": null, "dateLabel": "January 1665" }
+      ],
+      "explanation": "Harvey overturned fifteen centuries of Galenic physiology; Hooke's microscope revealed the cell; Lavoisier's treatise founded modern chemical nomenclature, appearing the year the Bastille fell; Mendeleev left gaps for elements not yet discovered."
+    },
+    {
+      "id": "tl-literature-0001",
+      "category": "literature",
+      "difficulty": 2,
+      "prompt": "Four monuments of European literature.",
+      "events": [
+        { "id": "a", "text": "Joyce's Ulysses is published in Paris on the author's fortieth birthday", "year": 1922, "month": 2, "day": 2, "dateLabel": "February 1922" },
+        { "id": "b", "text": "Goethe publishes Faust, Part One", "year": 1808, "month": null, "day": null, "dateLabel": "1808" },
+        { "id": "c", "text": "The first part of Cervantes' Don Quixote appears in Madrid", "year": 1605, "month": 1, "day": null, "dateLabel": "1605" },
+        { "id": "d", "text": "Milton's Paradise Lost is published, in ten books", "year": 1667, "month": null, "day": null, "dateLabel": "1667" }
+      ],
+      "explanation": "Milton later revised Paradise Lost into twelve books in 1674. Goethe worked on Faust for some sixty years; Part Two appeared only after his death in 1832."
+    },
+    {
+      "id": "tl-art-0001",
+      "category": "visual_arts",
+      "difficulty": 3,
+      "prompt": "Four exhibitions and canvases on the road from academic painting to modernism.",
+      "events": [
+        { "id": "a", "text": "The first Impressionist exhibition opens in Nadar's former studio", "year": 1874, "month": 4, "day": 15, "dateLabel": "April 1874" },
+        { "id": "b", "text": "Picasso paints Les Demoiselles d'Avignon", "year": 1907, "month": null, "day": null, "dateLabel": "1907" },
+        { "id": "c", "text": "Manet's Le Déjeuner sur l'herbe causes a scandal at the Salon des Refusés", "year": 1863, "month": 5, "day": 15, "dateLabel": "May 1863" },
+        { "id": "d", "text": "Seurat shows A Sunday on La Grande Jatte at the eighth and final Impressionist exhibition", "year": 1886, "month": 5, "day": null, "dateLabel": "1886" }
+      ],
+      "explanation": "The Salon des Refusés was authorised by Napoleon III. Seurat's pointillist canvas at the last Impressionist show already signalled the movement's dissolution, and Picasso's Demoiselles prepared the ground for Cubism."
+    },
+    {
+      "id": "tl-history-0001",
+      "category": "history",
+      "difficulty": 2,
+      "prompt": "Four turning points of the ancient Mediterranean world.",
+      "events": [
+        { "id": "a", "text": "Julius Caesar is assassinated on the Ides of March", "year": -44, "month": 3, "day": 15, "dateLabel": "44 BCE" },
+        { "id": "b", "text": "Socrates drinks hemlock in Athens", "year": -399, "month": null, "day": null, "dateLabel": "399 BCE" },
+        { "id": "c", "text": "Athenian hoplites defeat the Persians at Marathon", "year": -490, "month": null, "day": null, "dateLabel": "490 BCE" },
+        { "id": "d", "text": "Alexander the Great dies in Babylon", "year": -323, "month": 6, "day": null, "dateLabel": "323 BCE" }
+      ],
+      "explanation": "Before the Common Era, larger numbers are earlier. Marathon preceded the death of Socrates by ninety-one years, and Alexander's death opened the Hellenistic age that Rome would absorb."
+    },
+    {
+      "id": "tl-mixed-0001",
+      "category": "general",
+      "difficulty": 5,
+      "prompt": "One remarkable year, 1905. Order these events by month.",
+      "events": [
+        { "id": "a", "text": "Debussy's La Mer receives its premiere in Paris", "year": 1905, "month": 10, "day": 15, "dateLabel": "October 1905" },
+        { "id": "b", "text": "Bloody Sunday in Saint Petersburg sets off revolution across the Russian Empire", "year": 1905, "month": 1, "day": 22, "dateLabel": "January 1905" },
+        { "id": "c", "text": "Richard Strauss's Salome premieres in Dresden", "year": 1905, "month": 12, "day": 9, "dateLabel": "December 1905" },
+        { "id": "d", "text": "Annalen der Physik receives Einstein's paper on the light quantum", "year": 1905, "month": 3, "day": 18, "dateLabel": "March 1905" }
+      ],
+      "explanation": "Einstein's photoelectric paper, the first of his miraculous year, later earned him the Nobel Prize. Bloody Sunday is dated by the Gregorian calendar; in Russia's Julian calendar it fell on the ninth of January."
+    }
+  ]
+}

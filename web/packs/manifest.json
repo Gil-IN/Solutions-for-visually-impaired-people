@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "file": "connections_core_001.json",
+      "game": "connections"
+    },
+    {
+      "file": "connections_core_002.json",
+      "game": "connections"
+    },
+    {
+      "file": "memory_core_001.json",
+      "game": "memory"
+    },
+    {
+      "file": "memory_core_002.json",
+      "game": "memory"
+    },
+    {
+      "file": "timeline_core_001.json",
+      "game": "timeline"
+    },
+    {
+      "file": "timeline_core_002.json",
+      "game": "timeline"
+    },
+    {
+      "file": "trivia_core_001.json",
+      "game": "trivia"
+    },
+    {
+      "file": "trivia_core_002.json",
+      "game": "trivia"
+    },
+    {
+      "file": "who_am_i_core_001.json",
+      "game": "who_am_i"
+    },
+    {
+      "file": "who_am_i_core_002.json",
+      "game": "who_am_i"
+    }
+  ]
+}
